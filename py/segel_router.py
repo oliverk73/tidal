@@ -51,6 +51,8 @@ MAX_KNOTEN_LANG = 360         # Mehrtagestoerns
 MAX_KM = 1000.0
 MAX_STUNDEN = 168             # Zeitfenster (Open-Meteo-Vorhersage reicht ~7 Tage mit Regionalmodell-Anschluss)
 DAEMMERUNG = -6.0             # Sonnenhoehe Ende/Anfang buergerliche Daemmerung
+UFER_KM = 0.15                # _durchs_wasser: Knoten naeher am Ufer ruecken zur Gewaessermitte (2.12.2026)
+UFER_SUCH_KM = 0.4
 FEIN = 3                      # Landraster feiner als das Gitter (Kantenpruefung)
 # 32 Richtungen: (Zeile, Spalte); Zeile waechst nach Sueden
 _BASIS = [(1, 0), (1, 1), (2, 1), (3, 1), (3, 2)]
@@ -262,6 +264,135 @@ def _fluss_naht(fluss, land):
     return fluss | (land & ndimage.binary_dilation(fluss, structure=st) & ndimage.binary_dilation(~land, structure=st))
 
 
+def _fluesse(s, n, w, e, ny, nx, land):
+    """OSM-Flussflaechen fuer den Router, ohne Verbreiterung (2.12.2026). Bis dahin wurde jede schmale Flaeche auf
+    ~3 Feinpixel verbreitert (fuer den NOK, 23.11.): Graeben und Marschbaeche der Elbmarsch wurden ~600 m breite
+    Wasserwege, Hamburg -> Cuxhaven lief quer ueber Land (Haseldorfer Marsch), Kiel -> Brunsbuettel 13 km neben dem
+    Kanal. Kanaele kommen seither ueber segel_kanaele (Mittellinie), die Verbreiterung wird nicht mehr gebraucht."""
+    return _fluss_naht(segel_fluesse.raster(s, n, w, e, ny, nx), land)
+
+
+def _durchs_wasser(punkte):
+    """Route auf ein feines Raster (~50 m) legen (2.12.2026). Das Routinggitter (0,3–1 km) ist fuer Fluesse zu grob:
+    Hamburg -> Cuxhaven lag auf 8 km mehr als 100 m neben der Elbe (bis 360 m, Asselersand, Luehe). Knoten auf Land
+    rutschen aufs naechste Wasser (<= 1 km), Teilstrecken ueber Land werden durch den kuerzesten Weg durchs Wasser
+    ersetzt (Kosten steigen zum Ufer hin, damit er in der Flussmitte bleibt), dann auf wenige Punkte vereinfacht."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import dijkstra
+    if len(punkte) < 3:
+        return punkte
+    la_ = [p["la"] for p in punkte]
+    lo_ = [p["lo"] for p in punkte]
+    s, n = min(la_) - 0.03, max(la_) + 0.03
+    kx = 111.2 * math.cos(math.radians((s + n) / 2))
+    w, e = min(lo_) - 0.03 * 111.2 / kx, max(lo_) + 0.03 * 111.2 / kx
+    r = max(0.05, max((n - s) * 111.2, (e - w) * kx) / 4000.0)        # km je Pixel, hoechstens 4000 Pixel je Achse
+    ny, nx = int(math.ceil((n - s) * 111.2 / r)), int(math.ceil((e - w) * kx / r))
+    land = segel_land.raster(s, n, w, e, ny, nx)
+    kanal = segel_kanaele.raster(s, n, w, e, ny, nx, breite_px=3)[0]
+    wasser = ~land | segel_fluesse.raster(s, n, w, e, ny, nx) | kanal
+    # Kanalstrecken liegen schon auf der Mittellinie (segel_kanaele.pfad): dort nichts verschieben
+    am_kanal = ndimage.binary_dilation(kanal, iterations=max(1, int(0.3 / r))) if kanal.any() else kanal
+    abst = ndimage.distance_transform_edt(wasser)                    # Pixel bis zum Ufer
+    _, (wi, wj) = ndimage.distance_transform_edt(~wasser, return_indices=True)
+
+    def pix(la, lo):
+        return min(max(int((n - la) / (n - s) * ny), 0), ny - 1), min(max(int((lo - w) / (e - w) * nx), 0), nx - 1)
+
+    def geo(i, j):
+        return n - (i + 0.5) / ny * (n - s), w + (j + 0.5) / nx * (e - w)
+
+    def frei(i0, j0, i1, j1):
+        k = max(abs(i1 - i0), abs(j1 - j0)) * 2 + 1
+        ii = np.round(np.linspace(i0, i1, k)).astype(int)
+        jj = np.round(np.linspace(j0, j1, k)).astype(int)
+        return bool(wasser[ii, jj].all())
+
+    # Knoten auf Land aufs naechste Wasser (nicht Start/Ziel: deren Versatz zeigt der Router gestrichelt)
+    for p in punkte[1:-1]:
+        i, j = pix(p["la"], p["lo"])
+        if not wasser[i, j] and math.hypot(wi[i, j] - i, wj[i, j] - j) * r <= 1.0:
+            i, j = int(wi[i, j]), int(wj[i, j])
+            p["la"], p["lo"] = (round(v, 5) for v in geo(i, j))
+        if wasser[i, j] and abst[i, j] * r < UFER_KM and p.get("modus") != "nacht" and not am_kanal[i, j]:
+            # dicht am Ufer: zur Mitte des Gewaessers (groesster Uferabstand im Umkreis UFER_SUCH_KM)
+            q_ = int(UFER_SUCH_KM / r) + 1
+            a0, b0 = max(i - q_, 0), max(j - q_, 0)
+            fen = abst[a0:i + q_ + 1, b0:j + q_ + 1]
+            ii, jj = np.mgrid[a0:a0 + fen.shape[0], b0:b0 + fen.shape[1]]
+            fen = np.where((ii - i) ** 2 + (jj - j) ** 2 <= q_ * q_, fen, 0)
+            k = int(np.argmax(fen))
+            i2, j2 = a0 + k // fen.shape[1], b0 + k % fen.shape[1]
+            if abst[i2, j2] > abst[i, j]:
+                p["la"], p["lo"] = (round(v, 5) for v in geo(i2, j2))
+    neu = [punkte[0]]
+    for p, q in zip(punkte[:-1], punkte[1:]):
+        i0, j0 = pix(p["la"], p["lo"])
+        i1, j1 = pix(q["la"], q["lo"])
+        ufer = min(abst[i0, j0], abst[i1, j1]) * r < UFER_KM and not (am_kanal[i0, j0] or am_kanal[i1, j1])
+        if p.get("modus") == "nacht" or (frei(i0, j0, i1, j1) and not ufer) or not (wasser[i0, j0] and wasser[i1, j1]):
+            neu.append(q)
+            continue
+        m = int(1.5 / r) + 2                                            # Fenster: Strecke + 1,5 km
+        a0, a1 = max(min(i0, i1) - m, 0), min(max(i0, i1) + m, ny - 1)
+        b0, b1 = max(min(j0, j1) - m, 0), min(max(j0, j1) + m, nx - 1)
+        W = wasser[a0:a1 + 1, b0:b1 + 1]
+        hh, ww = W.shape
+        kosten = 1.0 + 4.0 / (1.0 + abst[a0:a1 + 1, b0:b1 + 1])
+        idx = np.arange(hh * ww).reshape(hh, ww)
+        zeilen, spalten, gew = [], [], []
+        for di, dj in ((0, 1), (1, 0), (1, 1), (1, -1)):
+            ia0, ia1, ja0, ja1 = max(0, -di), hh - max(0, di), max(0, -dj), ww - max(0, dj)
+            A, ia = W[ia0:ia1, ja0:ja1], idx[ia0:ia1, ja0:ja1]
+            B, ib = W[ia0 + di:ia1 + di, ja0 + dj:ja1 + dj], idx[ia0 + di:ia1 + di, ja0 + dj:ja1 + dj]
+            ka = kosten.ravel()[ia]
+            kb = kosten.ravel()[ib]
+            ok = A & B
+            zeilen.append(ia[ok])
+            spalten.append(ib[ok])
+            gew.append(((ka + kb) / 2 * math.hypot(di, dj))[ok])
+        G = coo_matrix((np.concatenate(gew), (np.concatenate(zeilen), np.concatenate(spalten))), shape=(hh * ww,) * 2).tocsr()
+        start, ende = idx[i0 - a0, j0 - b0], idx[i1 - a0, j1 - b0]
+        dist, vor = dijkstra(G, directed=False, indices=start, return_predecessors=True)
+        if not np.isfinite(dist[ende]):
+            neu.append(q)
+            continue
+        weg, k = [], ende
+        while k != start and k >= 0:
+            weg.append(k)
+            k = vor[k]
+        weg.append(start)
+        weg = [(int(x // ww) + a0, int(x % ww) + b0) for x in weg[::-1]]
+        # vereinfachen: vom aktuellen Punkt den weitesten noch frei sichtbaren nehmen
+        zw, a = [], 0
+        while a < len(weg) - 1:
+            b = len(weg) - 1
+            while b > a + 1 and not frei(*weg[a], *weg[b]):
+                b -= 1
+            if b < len(weg) - 1:
+                zw.append(weg[b])
+            a = b
+        if zw:
+            pts = [(p["la"], p["lo"])] + [geo(*x) for x in zw] + [(q["la"], q["lo"])]
+            km = np.cumsum([0.0] + [_km(*u, *v) for u, v in zip(pts, pts[1:])])
+            for (la, lo), kk in zip(pts[1:-1], km[1:-1]):
+                z = dict(p)
+                z.pop("la_eingabe", None)
+                z.pop("lo_eingabe", None)
+                # Zeit nach Fahrt: eine Wartezeit der Kante (Tide) bleibt am Anfang, wo der Router sie hatte
+                v_ = float(p.get("sog") or 0.0)
+                t_ = q["t"] - (km[-1] - kk) / KN / v_ * 3600.0 if v_ > 0.05 else p["t"] + (q["t"] - p["t"]) * kk / km[-1]
+                z.update(la=round(la, 5), lo=round(lo, 5), t=round(min(max(t_, p["t"]), q["t"])))
+                neu.append(z)
+            for u in range(len(neu) - len(zw) - 1, len(neu)):                # Kurs ueber Grund je Teilstueck
+                v = neu[u + 1] if u + 1 < len(neu) else q
+                if neu[u].get("kurs_kg") is not None:
+                    neu[u]["kurs_kg"] = round(math.degrees(math.atan2((v["lo"] - neu[u]["lo"]) * math.cos(math.radians(neu[u]["la"])),
+                                                                      v["la"] - neu[u]["la"])) % 360)
+        neu.append(q)
+    return neu
+
+
 def _gebiet(la_a, lo_a, la_b, lo_b, rand, max_knoten):
     la0 = (la_a + la_b) / 2
     kx = 111.2 * math.cos(math.radians(la0))
@@ -282,7 +413,7 @@ def _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten):
         ny, nx = int(math.ceil((n - s) * 111.2 / h)), int(math.ceil((e - w) * kx / h))
         n, e = s + ny * h / 111.2, w + nx * h / kx
         land = segel_land.raster(s, n, w, e, ny * FEIN, nx * FEIN)
-        land &= ~_fluss_naht(segel_fluesse.raster(s, n, w, e, ny * FEIN, nx * FEIN, min_px=FEIN), land)
+        land &= ~_fluesse(s, n, w, e, ny * FEIN, nx * FEIN, land)
         land &= ~segel_kanaele.raster(s, n, w, e, ny * FEIN, nx * FEIN, breite_px=2 * FEIN + 2)[0]
         wasser = ~land[FEIN // 2::FEIN, FEIN // 2::FEIN][:ny, :nx]
         teile, anzahl = ndimage.label(wasser, structure=np.ones((3, 3)))
@@ -395,7 +526,7 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
     land_f = segel_land.raster(s, n, w, e, ny * FEIN, nx * FEIN)
     # Tidefluesse hinter der OSM-Kuestenlinie (23.11.2026: Loire ab Saint-Nazaire, Themse ab Gravesend, Elbe vor
     # Hamburg ... waren "Land"): OSM-Flussflaechen (py/segel_fluesse.py, gespeicherte Kacheln) sind Wasser
-    fluss_f = _fluss_naht(segel_fluesse.raster(s, n, w, e, ny * FEIN, nx * FEIN, min_px=FEIN), land_f) & land_f
+    fluss_f = _fluesse(s, n, w, e, ny * FEIN, nx * FEIN, land_f) & land_f
     land_f = land_f & ~fluss_f
     # Schifffahrtskanaele (23.11.2026, py/segel_kanaele.py): Mittellinie als Wasser, Regeln (nur Motor, Hoechstfahrt,
     # Schleusen-/Konvoizeit) in der Zone um die Linie
@@ -1078,6 +1209,7 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
             punkte[b] = ende
             a = b
         punkte = neu_p
+    punkte = _durchs_wasser(punkte)
     # Wartezeiten auf Wasser (Tide) sichtbar machen: Abfahrt = Ankunft am naechsten Punkt - Fahrzeit der Kante
     a = 0
     while a < len(punkte) - 1:
