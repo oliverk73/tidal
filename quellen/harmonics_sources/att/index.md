@@ -12,7 +12,7 @@ Band+Teil, Dateiname `np<Band>_<Edition>_<teil>_p<Seiten>.pdf`).
 | np202_2027_secondary_ports_p376-421.pdf | NP202 (Vol. 2, **2027**, Nordatlantik+Arktis) | Part II Secondary komplett (Färöer/Island … Grönland, Azoren), Notes S.420–421; 600 dpi Farbe |
 | np202_2027_standard_ports_p424-439.pdf | NP202 (2027) | Part III Harmonic Constants komplett, je Seite mit „Seasonal changes in mean level“ |
 | np202_2027_streams_p442.pdf | NP202 (2027) | Part IIIa Tidal Streams (1 Seite; aus Olivers Scan np202_partiiia_s442.pdf S.17, S.1–16 dort = Part III doppelt) |
-| np202_2027_table4.pdf / _table5.pdf / _table6.pdf | NP202 (2027) | Table IV (2 S.), Table V (15 S.), Table VI (1 S.) |
+| np202_2027_table4.pdf / _table5.pdf / _table6.pdf | NP202 (2027) | Table IV (2 S.), Table V (15 S.), Table VI (1 S.); Table V Part 1 S.xxxviii + xl nachgescannt: np202_2027_table5_pxxxviii.pdf, _pxl.pdf |
 | np203_2015_secondary_ports_p222-238.pdf | NP203 (Vol. 3, 2015) | Part II Secondary (Indischer Ozean, Golf, Ostafrika) |
 | np203_2015_standard_ports_p240-253.pdf | NP203 (Vol. 3, 2015) | Part III Harmonic Constants (S.240–249, 252, 253; 250/251 sind Leer-/Überschriftseiten) |
 | np203_2015_table5_pxxx-xxxvii.pdf | NP203 (Vol. 3, 2015) | Table V Part 1 (Tidal Levels Standardhäfen, S.xxx–xxxii) + Part 2 (HAT Sekundärhäfen, S.xxxiii–xxxvii) |
