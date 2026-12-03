@@ -1,0 +1,4 @@
+datei,name,fehler_prozent,begruendung
+harmonics/utide/harmonics_utide_tidetables.txt,"Danmarks Havn, Greenland",46,"NMDIS T446: M2/S2 28-29 Grad, K1/O1 18-23 Grad zu frueh (~1 h Zeitfehler); NP202 2027 Nr. 3452 und FES2022 einig dagegen; richtiger Satz Danmarkshavn 2,1 km daneben (0,3 Grad). Py/np202_2027_zeugen.py"
+harmonics/utide/harmonics_utide_tidetables.txt,"Danmarks O (Scoresby Sund), Greenland",46,"NMDIS T444: M2/S2 29-31 Grad, K1/O1 16-18 Grad zu frueh (~1 h Zeitfehler); NP202 2027 Nr. 3446 und FES2022 einig dagegen; richtiger Satz Ujuaagajiip Nunaa (Danmark O) am selben Ort (0,3 Grad). Py/np202_2027_zeugen.py"
+harmonics/classic/harmonics-2004-06-14_mod.txt,"Foulk Fiord, Greenland",47,"Kanada-Classic: M2 34 Grad, S2 25 Grad daneben; NP202 2027 Nr. 3417 (Port Foulke) und FES2022 einig dagegen; richtiger Satz Foulke Havn 0,75 km daneben passt auf 0,1 Grad. Py/np202_2027_zeugen.py"
