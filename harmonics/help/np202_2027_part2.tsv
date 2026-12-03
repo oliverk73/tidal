@@ -1151,3 +1151,552 @@ seite	nr	name	lat	lon	zone	hw1	hw2	lw1	lw2	mhws	mhwn	mlwn	mlws	z0	marke	gebiet
 405	2694	Great Wicomico River Light	37 48	-76 16	+0500	+0252		+0253		-0.5	-0.4	0.0	0.0	0.15		
 405	2696	Watts Island	37 48	-75 54	+0500	+0315		+0319		-0.3	-0.2	0.0	0.0	0.27		
 405	2698	Holland Island Bar Light	38 04	-76 06	+0500	+0401		+0403		-0.3	-0.3	0.0	0.0	0.24		
+406	2700	Point Lookout	38 02	-76 19	+0500	-0528		-0537		0.0	0.0	0.0	0.0	0.24		Potomac River; Bezug Baltimore MHW/MLW
+406	2700a	Lewisetta	38 00	-76 28	+0500	-0533		-0532		0.0	0.0	0.0	0.0	0.23		Potomac River
+406	2701	Piney Point	38 08	-76 32	+0500	-0516		-0515		+0.1	0.0	0.0	0.0	0.24		Potomac River
+406	2701a	Colonial Beach	38 15	-76 58	+0500	-0415		-0415		+0.2	+0.1	0.0	0.0	0.29		Potomac River
+406	2702	Liverpool Point	38 28	-77 16	+0500	+0030		-0006		0.0	0.0	0.0	0.0	0.21		Potomac River
+406	2703	Washington	38 52	-77 01	+0500	+0109		+0152		+0.5	+0.4	0.0	0.0	0.47	U	Potomac River
+406	2705	Hooper Island Light	38 15	-76 15	+0500	-0527		-0526		+0.1	0.0	+0.1	0.0	0.27		
+406	2706	Solomons Island	38 19	-76 27	+0500	-0438		-0446		0.0	0.0	0.0	0.0	0.23		Patuxent River
+406	2707	Benedict	38 31	-76 40	+0500	-0354		-0354		+0.2	+0.1	+0.1	+0.1	0.25		Patuxent River
+406	2709	Cambridge	38 34	-76 04	+0500	-0242		-0228		+0.2	+0.1	0.0	0.0	0.31		
+406	2709b	Chesapeake Beach	38 41	-76 32	+0500	-0247		-0305		0.0	-0.1	0.0	0.0	0.21		
+406	2710	Rhode River	38 53	-76 32	+0500	-0207		-0217		0.0	-0.1	0.0	0.0	0.21		
+406	2710a	Gingerville Creek	38 58	-76 33	+0500	-0201		-0206		0.0	-0.1	0.0	0.0	0.23		
+406	2711	Thomas Point Shoal Light	38 54	-76 26	+0500	-0156		-0211		-0.1	-0.1	0.0	0.0	0.18		
+406	2712	Annapolis	38 59	-76 29	+0500	-0130		-0144		0.0	-0.1	0.0	0.0	0.22		
+406	2713	Love Point	39 02	-76 18	+0500	-0025		-0041		0.0	0.0	0.0	0.0	0.26		
+406	2716	BALTIMORE	39 16	-76 35	+0500	STANDARD PORT								0.24		Patapsco River; See Table V
+406	2718	Tolchester Beach	39 13	-76 15	+0500	+0018		+0011		0.0	0.0	0.0	0.0	0.25		
+406	2719	Havre de Grace	39 32	-76 05	+0500	+0313		+0327		+0.3	+0.2	0.0	+0.1	0.35		
+406	2721	Chesapeake City	39 32	-75 49	+0500	+0350		+0405		+0.6	+0.5	+0.1	0.0	0.51		
+406	2723	Wachapreague	37 36	-75 41	+0500	+0105		+0041		-0.2	-0.2	0.0	0.0	0.66		Atlantic Ocean; Bezug Sandy Hook MHW/MLW
+406	2723a	Chincoteague Channel	37 54	-75 24	+0500	+0034		+0032		-0.9	-0.7	-0.1	0.0	0.36		Atlantic Ocean
+406	2724	Ocean City	38 20	-75 05	+0500	-0005		-0015		-0.4	-0.3	0.0	0.0	0.56	U	Atlantic Ocean
+406	2724a	Ocean City Inlet	38 20	-75 06	+0500	+0026		-0003		-0.9	-0.7	-0.1	0.0	0.37		Atlantic Ocean
+406	2726	Indian River Inlet (Coast Guard Station)	38 37	-75 04	+0500	+0043		+0033		-0.7	-0.6	-0.1	0.0	0.43		Atlantic Ocean
+406	2727	Lewes (Breakwater Harbour)	38 47	-75 07	+0500	+0102		+0045		-0.2	-0.1	0.0	0.0	0.67	U	Delaware Bay
+406	2727a	Brandywine Shoal Light	38 59	-75 07	+0500	+0101		+0108		+0.1	+0.1	0.0	0.0	0.80		Delaware Bay
+406	2728a	Leipsic	39 15	-75 31	+0500	+0428		+0419		-0.6	-0.4	0.0	0.0	0.55		Delaware Bay
+406	2729	Ship John Shoal	39 18	-75 23	+0500	+0212		+0222		+0.3	+0.3	-0.1	0.0	0.91		Delaware Bay
+406	2730	Reedy Point	39 34	-75 34	+0500	+0310		+0339		+0.1	0.0	0.0	0.0	0.87	U	Delaware River; Bezug Charleston MHW/MLW
+406	2730a	Delaware City	39 35	-75 35	+0500	+0320		+0351		0.0	0.0	0.0	0.0	0.86		Delaware River
+406	2730b	Salem Canal Entrance	39 41	-75 31	+0500	+0346		+0431		0.0	0.0	0.0	0.0	0.90		Delaware River
+406	2731	MARCUS HOOK	39 49	-75 25	+0500	STANDARD PORT								0.96		Delaware River; See Table V
+406	2731a	PAULSBORO (BILLINGSPORT)	39 50	-75 14	+0500	STANDARD PORT								0.99		Delaware River; See Table V
+406	2732	Philadelphia	39 56	-75 08	+0500	+0539		+0620		+0.2	+0.2	0.0	0.0	1.01	U	Delaware River
+406	2732a	Tacony-Palmyra Bridge	40 01	-75 03	+0500	+0614		+0650		+0.4	+0.3	0.0	+0.1	1.09		Delaware River
+406	2732b	Burlington	40 05	-74 53	+0500	+0637		+0729		+0.7	+0.5	0.0	+0.1	1.17		Delaware River
+406	2732c	Newbold	40 08	-74 45	+0500	+0648		+0739		+0.8	+0.7	+0.1	0.0	1.26		Delaware River
+406	2733	Trenton	40 11	-74 45	+0500	+0655		+0810		+0.8	+0.7	0.0	0.0	1.31		Delaware River
+406	2734	Cape May Ferry Terminal	38 58	-74 58	+0500	+0054		+0041		0.0	+0.1	0.0	0.0	0.79		Bezug Sandy Hook MHW/MLW
+406	2734a	Cape May Harbour	38 57	-74 53	+0500	+0017		-0007		-0.1	-0.1	0.0	0.0	0.74		
+406	2734b	Tuckahoe	39 18	-74 45	+0500	+0156		+0214		-0.5	-0.3	-0.1	0.0	0.59		
+406	2735	Longport	39 18	-74 32	+0500	+0010		+0006		-0.3	-0.2	0.0	0.0	0.62		
+406	2736	Atlantic City	39 21	-74 25	+0500	-0016		-0026		-0.2	-0.2	0.0	0.0	0.66	U	
+406	2737	Barnegat Inlet	39 46	-74 07	+0500	-0012		+0002		-0.8	-0.7	0.0	0.0	0.37		
+406	2737a	Manasquan Inlet	40 06	-74 02	+0500	-0012		-0024		-0.2	-0.2	0.0	0.0	0.67		
+406	2738	Shark River Island	40 11	-74 02	+0500	-0013		-0008		-0.1	-0.1	+0.1	0.0	0.71		
+406	2740	SANDY HOOK	40 28	-74 01	+0500	STANDARD PORT								0.77		New York Bay; See Table V
+407	2741	South Amboy	40 29	-74 17	+0500	-0004		+0008		+0.1	+0.1	0.0	0.0	0.84		Raritan River; Bezug Sandy Hook MHW/MLW
+407	2741a	Bergen Point West Reach	40 38	-74 09	+0500	+0027		+0037		+0.1	+0.1	0.0	-0.1	0.82		Arthur Kill
+407	2741b	Port Ivory	40 39	-74 11	+0500	+0027		+0039		+0.1	+0.1	+0.1	0.0	0.85		Arthur Kill
+407	2741c	Port Elizabeth (Newark Bay)	40 40	-74 08	+0500	+0034		+0043		+0.1	+0.1	0.0	-0.1	0.83		Arthur Kill
+407	2742	Port Newark Terminal	40 41	-74 08	+0500	+0031		+0049		+0.2	+0.2	0.0	0.0	0.82		Passaic River
+407	2742a	Fort Wadsworth	40 36	-74 03	+0500	+0006		+0006		-0.1	0.0	0.0	0.0	0.76		Hudson River
+407	2742b	Constable Hook	40 39	-74 05	+0500	+0010		+0020		0.0	0.0	0.0	0.0	0.77		Hudson River
+407	2743	FORT HAMILTON	40 37	-74 02	+0500	STANDARD PORT								0.76		Hudson River; See Table V
+407	2743a	THE BATTERY	40 42	-74 01	+0500	STANDARD PORT								0.75		Hudson River; See Table V
+407	2743b	Weehawken	40 46	-74 01	+0500	+0040		+0043		-0.1	-0.1	+0.1	0.0	0.73		Hudson River
+407	2744	Spuyten Duyvil Creek Entrance	40 53	-73 56	+0500	+0120		+0116		-0.3	-0.2	0.0	0.0	0.67		Hudson River
+407	2744a	Riverdale	40 54	-73 55	+0500	+0116		+0117		-0.3	-0.2	0.0	0.0	0.65		Hudson River
+407	2746	Tivoli	42 04	-73 56	+0500	+0618		+0632		-0.2	-0.2	+0.1	0.0	0.58		Hudson River
+407	2747	Albany	42 39	-73 45	+0500	+0942		+0933		-0.1	0.0	0.0	0.0	0.76	U	Hudson River
+407	2747a	Williamsburg Bridge	40 43	-73 58	+0500	+0115		+0058		-0.1	-0.1	0.0	-0.1	0.70		East River
+407	2748	Horns Hook	40 47	-73 57	+0500	+0313		+0252		0.0	0.0	0.0	0.0	0.77		East River
+407	2749	College Point	40 47	-73 51	+0500	+0357		+0347		+0.8	+0.7	0.0	-0.1	1.13		East River
+407	2751	Norton Point	40 35	-74 00	+0500	+0000		+0003		0.0	+0.1	0.0	0.0	0.79		Long Island (Atlantic)
+407	2753	Jones Inlet	40 35	-73 35	+0500	-0019		-0027		-0.4	-0.3	0.0	0.0	0.61		Long Island (Atlantic)
+407	2753a	Bay Shore	40 43	-73 14	+0500	+0215		+0227		-1.3	-1.0	-0.1	0.0	0.17		Long Island (Atlantic)
+407	2754	Fire Island Coast Guard Station	40 38	-73 16	+0500	-0016		-0003		-0.9	-0.7	-0.1	0.0	0.34		Long Island (Atlantic)
+407	2755	Moriches Inlet	40 46	-72 45	+0500	-0057		-0109		-0.6	-0.5	-0.1	0.0	0.46		Long Island (Atlantic)
+407	2755a	Shinnecock Inlet	40 50	-72 29	+0500	-0039		-0104		-0.5	-0.4	0.0	0.0	0.55		Long Island (Atlantic)
+407	2756	Montauk	41 03	-71 58	+0500	+0130		+0120		-0.9	-0.7	0.0	0.0	0.37	U	Long Island (Atlantic)
+407	2757	Montauk Point Light	41 04	-71 51	+0500	-0005		-0015		-0.7	-0.6	-0.1	0.0	0.43		Long Island (Atlantic)
+407	2758	South Jamesport	40 56	-72 35	+0500	+0414		+0432		-0.7	-0.5	0.0	0.0	0.48		Peconic Bay
+407	2759	Greenport	41 06	-72 22	+0500	+0246		+0241		-0.8	-0.6	0.0	0.0	0.43		Long Island Sound; Shelter Island Sound
+407	2761	Little Gull Island	41 12	-72 06	+0500	+0154		+0130		-0.8	-0.6	0.0	0.0	0.40		Long Island Sound
+407	2762	Plum Island	41 10	-72 12	+0500	-0118		-0118		-2.2	-1.9	-0.2	0.0	0.46		Long Island Sound; Bezug Boston MHW/MLW
+407	2763	Mattituck Inlet	41 01	-72 34	+0500	+0004		-0004		-1.4	-1.2	-0.2	0.0	0.85		Long Island Sound
+407	2765	Port Jefferson	40 57	-73 05	+0500	+0007		+0007		-0.9	-0.9	-0.1	0.0	1.07		Long Island Sound
+407	2767	Lloyd Harbour	40 55	-73 26	+0500	-0001		+0007		-0.8	-0.7	-0.1	0.0	1.14		Long Island Sound
+407	2768	Kings Point	40 49	-73 46	+0500	+0005		+0020		-0.6	-0.6	-0.2	-0.1	1.18	U	Long Island Sound
+407	2769	Willets Point	40 48	-73 47	+0500	+0004		+0020		-0.6	-0.6	-0.1	-0.1	1.18		Long Island Sound
+407	2771	Stamford	41 02	-73 33	+0500	+0007		+0008		-0.6	-0.6	-0.1	-0.1	1.19		Long Island Sound
+407	2772	Bridgeport	41 10	-73 11	+0500	+0000		+0000		-0.9	-0.8	-0.1	0.0	1.10	U	Long Island Sound
+407	2773	NEW HAVEN HARBOUR	41 17	-72 55	+0500	STANDARD PORT								1.01		Long Island Sound; See Table V
+407	2773a	Sachem Head	41 15	-72 43	+0500	-0012		-0012		-1.3	-1.2	-0.2	0.0	0.88		Long Island Sound
+408	2775	Saybrook Jetty	41 16	-72 21	+0500	+0303		+0254		-0.4	-0.3	0.0	0.0	0.61		Connecticut River; Bezug Sandy Hook MHW/MLW
+408	2776	New London	41 22	-72 06	+0500	+0141		+0152		-0.7	-0.6	-0.1	0.0	0.45	U	River Thames
+408	2777	Watch Hill Point	41 18	-71 52	+0500	+0046		+0052		-0.6	-0.6	-0.1	0.0	0.43		Atlantic Ocean
+408	2779	Block Island (Old Harbour)	41 10	-71 37	+0500	-0012		-0012		-0.6	-0.5	0.0	0.0	0.47		Atlantic Ocean
+408	2780	Point Judith	41 22	-71 29	+0500	+0004		+0008		-0.5	-0.4	0.0	0.0	0.50		Narragansett Bay
+408	2781	Newport	41 30	-71 20	+0500	+0005		-0024		-0.4	-0.3	0.0	0.0	0.57	U	Narragansett Bay
+408	2782	Quonset Point	41 35	-71 25	+0500	+0014		-0023		-0.3	-0.3	0.0	0.0	0.57		Narragansett Bay
+408	2782a	Conimicut Light	41 43	-71 21	+0500	+0020		-0025		-0.2	-0.2	0.0	0.0	0.64		Narragansett Bay
+408	2783	Providence	41 48	-71 24	+0500	+0018		+0024		0.0	0.0	0.0	0.0	0.73		Narragansett Bay
+408	2784	Bristol	41 40	-71 17	+0500	+0018		-0024		-0.2	-0.2	0.0	0.0	0.67		Narragansett Bay
+408	2784a	Fall River	41 42	-71 09	+0500	+0026		-0025		0.0	0.0	+0.1	0.0	0.74		Narragansett Bay
+408	2785	Sakonnet	41 28	-71 12	+0500	-0018		-0025		-0.5	-0.4	0.0	0.0	0.52		Narragansett Bay
+408	2786	New Bedford	41 38	-70 55	+0500	+0012		-0017		-0.3	-0.3	0.0	0.0	0.58		Buzzards Bay
+408	2787	Cape Cod Canal W. Entrance	41 44	-70 37	+0500	+0125		+0152		-0.3	-0.3	0.0	0.0	0.58	*	Buzzards Bay
+408	2790	Woods Hole (Great Harbour)	41 31	-70 40	+0500	+0041		+0125		-1.0	-0.8	-0.1	0.0	0.30	U	Nantucket Sound
+408	2791	Hyannis Port	41 38	-70 18	+0500	+0445		+0400		-0.6	-0.4	-0.1	0.0	0.56		Nantucket Sound
+408	2794	Gay Head	41 21	-70 50	+0500	-0001		+0021		-0.5	-0.5	0.0	0.0	0.46		
+408	2798	Great Point	41 23	-70 03	+0500	+0041		+0026		-2.1	-1.8	-0.3	0.0	0.49		Nantucket Island; Bezug Boston MHW/MLW
+408	2799	Nantucket	41 17	-70 06	+0500	+0104		+0042		-2.1	-1.8	-0.3	0.0	0.52	U	Nantucket Island
+408	2800	Muskeget Island	41 20	-70 18	+0500	+0023		+0013		-2.4	-2.1	-0.3	0.0	0.34		Nantucket Island
+408	2802	Chatham	41 41	-69 57	+0500	+0108		+0157		-1.6	-1.4	-0.3	0.0	0.74		
+408	2803	Provincetown	42 03	-70 11	+0500	+0016		+0018		-0.2	-0.1	0.0	0.0	1.46		
+408	2805	Cape Cod Canal E. Entrance	41 46	-70 30	+0500	+0000		+0000		-0.3	-0.3	-0.1	-0.1	1.40		
+408	2806	Plymouth Harbour	41 58	-70 40	+0500	+0004		+0018		+0.1	+0.1	0.0	0.0	1.59		
+408	2807	Cohasset Harbour	42 15	-70 47	+0500	+0004		-0002		-0.2	-0.2	0.0	0.0	1.43		
+408	2809	BOSTON	42 21	-71 03	+0500	STANDARD PORT								1.55		See Table V
+408	2810	Lynn Harbour	42 27	-70 57	+0500	+0001		-0003		-0.1	-0.1	0.0	0.0	1.50		
+408	2811	Salem	42 31	-70 53	+0500	+0002		-0005		-0.2	-0.2	0.0	0.0	1.46		
+408	2812	Gloucester Harbour	42 37	-70 40	+0500	+0000		-0004		-0.2	-0.2	-0.1	0.0	1.44		
+408	2812a	Rockport	42 40	-70 37	+0500	-0009		-0008		-0.2	-0.2	-0.1	0.0	1.44		
+408	2813	Newburyport	42 49	-70 52	+0500	+0016		+0057		-0.5	-0.5	-0.1	-0.1	1.28		
+408	2814	Seavey Island	43 05	-70 45	+0500	+0005		+0004		-0.4	-0.4	-0.1	-0.1	1.34		
+408	2814a	York Harbour	43 08	-70 39	+0500	-0012		-0001		-0.2	-0.2	-0.1	0.0	1.40		
+408	2814b	Wells	43 19	-70 34	+0500	-0009		-0012		-0.2	-0.2	-0.1	0.0	1.44		
+408	2815	Cape Porpoise	43 22	-70 26	+0500	-0003		+0000		-0.2	-0.2	0.0	-0.1	1.43		
+408	2815a	Biddeford	43 30	-70 27	+0500	-0003		+0012		-0.1	-0.1	-0.1	0.0	1.48		
+408	2816	Portland	43 39	-70 15	+0500	-0015		-0014		-0.1	-0.1	-0.1	-0.1	1.49	U	
+408	2817	Peaks Island	43 39	-70 12	+0500	-0019		-0022		-0.1	-0.1	-0.1	-0.1	1.46		
+408	2818	Potts Harbour	43 44	-70 01	+0500	-0013		-0013		-0.1	-0.2	0.0	-0.1	1.46		
+408	2819	Fort Popham	43 45	-69 47	+0500	-0002		-0005		-0.3	-0.3	-0.1	-0.1	1.37		Kennebec River
+408	2820	Bath	43 55	-69 49	+0500	+0050		+0108		-1.0	-0.9	-0.1	0.0	1.04		Kennebec River
+408	2823	Boothbay Harbour	43 51	-69 38	+0500	-0021		-0022		-0.1	-0.1	-0.1	0.0	1.43		
+408	2824	Monhegan Island	43 46	-69 19	+0500	-0025		-0018		-0.2	-0.2	0.0	-0.1	1.43		
+408	2825	Tenants Harbour	43 58	-69 13	+0500	-0022		-0020		0.0	0.0	0.0	-0.1	1.52		
+408	2827	Matinicus Harbour	43 52	-68 53	+0500	-0033		-0052		-0.1	-0.2	-0.1	-0.1	1.46		Penobscot Bay
+408	2828	Vinalhaven	44 03	-68 50	+0500	-0029		-0025		-0.1	-0.1	-0.1	-0.1	1.52		Penobscot Bay
+408	2829	Pulpit Harbour	44 09	-68 53	+0500	-0025		-0025		+0.1	+0.2	+0.2	-0.1	1.62		Penobscot Bay
+408	2831	Rockland	44 06	-69 06	+0500	-0024		-0024		+0.2	+0.2	-0.1	-0.1	1.61		Penobscot Bay
+408	2832	Belfast	44 26	-69 00	+0500	-0026		-0025		+0.3	+0.2	0.0	-0.1	1.68		Penobscot Bay
+408	2833	Bangor (Penobscot River)	44 48	-68 46	+0500	-0046		-0012		+1.3	+1.1	-0.1	-0.1	2.14		Penobscot Bay
+409	2835	Centre Harbour	44 16	-68 35	+0500	-0029		-0023		+0.2	+0.1	0.0	-0.1	1.65		Bezug Boston MHW/MLW
+409	2837	Blue Hill Harbour	44 24	-68 34	+0500	-0100		-0100		-4.6	-4.1	-1.4	-0.9	1.65		Bezug Saint John MHW/MLW
+409	2838	Bar Harbour	44 23	-68 12	+0500	-0107		-0110		-4.4	-3.8	-1.4	-0.9	1.73	U	
+409	2840	Prospect Harbour	44 24	-68 01	+0500	-0105		-0108		-4.4	-3.9	-1.4	-0.8	1.74		
+409	2842	Head Harbour Island	44 30	-67 33	+0500	-0105		-0105		-4.1	-3.6	-1.3	-0.9	1.89		
+409	2842a	Cutler Naval Base	44 39	-67 18	+0500	-0108		-0109		-3.7	-3.3	-1.3	-0.9	2.06		
+409	2843	Cutler (Little River)	44 39	-67 13	+0500	-0110		-0115		-3.4	-3.1	-1.3	-0.9	2.16		
+409	2846	Eastport	44 54	-66 59	+0500	-0102		-0054		-1.0	-0.8	-0.2	-0.1	3.85	U*	
+409	2847	Outer Wood Island	44 36	-66 48	+0400	-0027		-0029		-2.4	-2.2	-0.3	-0.1	3.09	d	Bay of Fundy; Grand Manan Island
+409	2849	North Head	44 46	-66 45	+0400	-0004		-0007		-1.4	-1.3	-0.3	-0.2	3.56	d	Bay of Fundy; Grand Manan Island
+409	2853	Welshpool	44 53	-66 57	+0400	+0005		+0007		-1.2	-0.9	-0.5	-0.2	3.70		Bay of Fundy
+409	2858	St. Andrews	45 04	-67 03	+0400	+0011		+0018		-0.8	-0.7	-0.2	-0.1	3.90	d	Bay of Fundy; Passamaquoddy Bay
+409	2860	Back Bay	45 03	-66 52	+0400	-0003		-0007		-1.1	-1.0	0.0	+0.1	3.85	d	Bay of Fundy
+409	2862	Lepreau Bay	45 07	-66 29	+0400	-0001		+0003		-0.7	-0.5	-0.3	0.0	4.0	dx	Bay of Fundy
+409	2863	West Dipper Harbour	45 06	-66 26	+0400	-0002		+0002		-0.9	-0.7	-0.2	0.0	3.96		Bay of Fundy
+409	2864	SAINT JOHN, N.B.	45 16	-66 04	+0400	STANDARD PORT								4.42		Bay of Fundy; See Table V
+409	2866	St. Martins	45 21	-65 32	+0400	+0011		+0007		+1.6	+1.5	+0.4	+0.2	5.28		Bay of Fundy
+409	2869	Herring Cove	45 34	-64 58	+0400	+0013		+0016		+2.5	+2.4	+0.5	+0.2	5.81	d	Chignecto Bay
+409	2871	Grindstone Island	45 43	-64 37	+0400	+0016		+0025		+4.0	+3.6	+0.7	+0.2	6.56	d	Chignecto Bay
+409	2872	Hopewell Cape	45 51	-64 35	+0400	+0010		+0029		+4.8	+4.2	+1.0	+0.3	6.94	*	Chignecto Bay; River Petitcodiac
+409	2874	Moncton	46 05	-64 46	+0400	+0045										o*
+409	2875	Salisbury	45 59	-65 05	+0400	+0130										o*
+409	2877	Amherst Harbour	45 50	-64 17	+0400	+0035		+0045		+5.7	+5.0	+0.8	+0.4	7.4	dx	Chignecto Bay; Cumberland Basin
+409	2878	Joggins	45 41	-64 28	+0400	+0014		+0026		+4.3	+3.9	+0.6	+0.2	6.61		Chignecto Bay
+409	2880	Cape Capstan	45 28	-64 51	+0400	+0011		+0013		+2.6	+2.3	+0.5	+0.2	5.75	d	Chignecto Bay
+409	2881	Ile Haute	45 15	-65 00	+0400	+0005		+0003		+2.7	+2.7	+0.6	+0.5	6.04		Minas Basin and Channel
+409	2883	West Advocate	45 21	-64 49	+0400	+0000		+0000		+2.6	+2.3	+0.5	+0.2	5.76	d	Minas Basin and Channel
+409	2883a	Cape D'or	45 17	-64 46	+0400	+0010		+0012		+3.4	+3.1	+0.8	+0.5	6.27		Minas Basin and Channel
+409	2884	Port Greville	45 24	-64 33	+0400	+0029		+0031		+3.6	+3.3	+0.7	+0.3	6.35		Minas Basin and Channel
+409	2884a	Diligent River	45 24	-64 27	+0400	+0037		+0031		+4.4	+4.0	+0.8	+0.3	6.75		Minas Basin and Channel
+409	2885	Parrsboro	45 22	-64 20	+0400	+0050		+0043		+4.6	+4.1	+0.6	+0.1	6.70		Minas Basin and Channel
+409	2886	Five Islands	45 23	-64 07	+0400	+0057		+0057		+5.7	+5.1	+0.9	+0.3	7.38		Minas Basin and Channel
+409	2888	Truro	45 22	-63 20	+0400	+0135				+0.2	-0.5				o	Minas Basin and Channel; MLW, MLWN, MLWS, ML: no data
+409	2891	Burntcoat Head	45 18	-63 48	+0400	+0105		+0110		+6.1	+5.4	+0.9	+0.3	7.53		Minas Basin and Channel
+409	2893	Hantsport	45 04	-64 10	+0400	+0103		+0114		+6.1	+5.4	+0.8	+0.1	7.49		Minas Basin and Channel; Avon River
+409	2894	Windsor	45 00	-64 08	+0400	+0103										o
+409	2897	Scots Bay	45 19	-64 26	+0400	+0016		+0014		+3.7	+3.4	+0.5	+0.1	6.36		Minas Basin and Channel
+409	2899	Margaretsville	45 03	-65 04	+0400	-0009		-0009		+1.8	+2.0	+0.2	+0.3	5.41		Bay of Fundy
+409	2900	Parkers Cove	44 48	-65 32	+0400	-0016		-0016		+0.9	+0.8	+0.1	0.0	4.85		Bay of Fundy
+410	2901	Digby	44 38	-65 45	+0400	-0018		-0020		+0.3	+0.3	+0.1	0.0	4.54		Annapolis Basin; Bezug Saint John MHW/MLW
+410	2902	Annapolis Royal	44 45	-65 30	+0400	+0006		+0010		+0.8	+0.9	0.0	+0.1	4.8	dx	Annapolis Basin
+410	2904	Tiverton	44 23	-66 13	+0400	-0044		-0045		-2.4	-2.1	-0.5	-0.1	3.06		St. Mary Bay
+410	2905	Westport	44 16	-66 21	+0400	-0035		-0035		-2.4	-2.0	-0.7	-0.3	3.02		St. Mary Bay
+410	2906	Meteghan	44 12	-66 10	+0400	-0051		-0054		-2.5	-2.2	-0.5	-0.1	3.01		St. Mary Bay
+410	2907	Weymouth	44 25	-66 00	+0400	-0023		-0017		-2.1	-1.6	-0.4	-0.2	3.2	dx	St. Mary Bay
+410	2910	Yarmouth	43 50	-66 07	+0400	-0108		-0111		-3.5	-3.0	-0.7	-0.3	2.47	C	
+410	2912	Woods Harbour	43 32	-65 44	+0400	-0206		-0238		-4.7	-4.1	-0.9	-0.2	1.85		
+410	2913	Flat Island	43 30	-66 00	+0400	-0132		-0146		-4.3	-3.7	-0.8	-0.2	2.05		
+410	2913a	Seal Island	43 24	-66 00	+0400	-0129		-0137		-4.6	-4.0	-0.9	-0.3	1.90		
+410	2914	Clark's Harbour	43 27	-65 38	+0400	+0133		+0056		+1.1	+1.0	+0.2	0.0	1.58		Atlantic Ocean; Bezug Halifax MHW/MLW
+410	2915	Barrington Passage	43 32	-65 37	+0400	+0047		+0029		+0.4	+0.5	+0.1	+0.1	1.33		Atlantic Ocean
+410	2917	Shelburne	43 45	-65 19	+0400	+0029		+0012		+0.4	+0.4	+0.3	+0.2	1.39		Atlantic Ocean
+410	2919	Lockeport	43 42	-65 07	+0400	+0025		+0005		+0.4	+0.4	+0.3	+0.2	1.37		Atlantic Ocean
+410	2922	Port Mouton	43 56	-64 51	+0400	+0020		+0005		+0.1	+0.1	+0.2	+0.1	1.15		Atlantic Ocean
+410	2923	Liverpool	44 03	-64 43	+0400	+0012		+0001		+0.1	+0.1	+0.1	0.0	1.10		Atlantic Ocean
+410	2926	Krout Point	44 17	-64 21	+0400	+0020		+0015		+0.2	+0.2	+0.1	0.0	1.2	dx	Atlantic Ocean; Lahave River
+410	2927	Bridgewater	44 23	-64 31	+0400	+0025		+0020		+0.3	+0.3	+0.2	+0.3	1.30		Atlantic Ocean; Lahave River
+410	2928	Lunenburg	44 22	-64 19	+0400	-0005		-0002		+0.3	+0.3	+0.3	+0.2	1.29		Atlantic Ocean
+410	2929	Mahone Harbour	44 27	-64 22	+0400	-0001		-0001		+0.3	+0.3	+0.3	+0.2	1.3	dx	Atlantic Ocean; Mahone Bay
+410	2930	Chester	44 33	-64 15	+0400	-0003		-0004		+0.2	+0.2	0.0	-0.1	1.16	d	Atlantic Ocean; Mahone Bay
+410	2932	Indian Harbour	44 31	-63 57	+0400	+0002		+0003		+0.4	+0.4	+0.4	+0.3	1.37		Atlantic Ocean
+410	2933	Sambro	44 29	-63 36	+0400					+0.3	+0.4	-0.1	-0.1	1.20	o	Atlantic Ocean; Zeiten: no data
+410	2934	Bedford Institute	44 41	-63 37	+0400					+0.4	+0.4	-0.1	-0.2	1.10	o	Atlantic Ocean; Zeiten: no data
+410	2935	HALIFAX	44 40	-63 35	+0400	STANDARD PORT								1.02		Atlantic Ocean; See Table V
+410	2939	Jeddore Harbour	44 46	-63 03	+0400	-0001		+0019		+0.3	+0.2	+0.2	+0.1	1.22	d	Atlantic Ocean
+410	2940	Murphy Cove	44 47	-62 46	+0400	-0020		-0013		+0.1	+0.2	+0.2	+0.2	1.18		Atlantic Ocean
+410	2942	Sheet Harbour	44 55	-62 32	+0400	-0009		-0003		+0.1	+0.2	+0.2	+0.1	1.16		Atlantic Ocean
+410	2946	Sonora	45 03	-61 55	+0400	-0012		+0002		+0.1	+0.1	+0.1	+0.1	1.10		Atlantic Ocean
+410	2948	Isaac's Harbour	45 11	-61 40	+0400	-0020		-0009		+0.2	+0.1	+0.3	+0.1	1.21		Atlantic Ocean
+410	2950	Larry's River	45 13	-61 23	+0400	-0037		+0014		-0.4	-0.3	-0.2	-0.1	1.13		Bezug Argentia MHW/MLW
+410	2952	Sable Island	43 56	-59 54	+0400	-0008		+0030		-0.7	-0.5	-0.3	-0.1	1.01		
+410	2954	Canso Harbour	45 20	-61 00	+0400	-0020		+0010		-0.5	-0.4	-0.3	-0.2	1.07		
+410	2956	Guysborough	45 23	-61 30	+0400	-0020		+0050		-0.9	-0.8	-0.5	-0.4	0.8	dx	
+410	2958	Port Hastings	45 39	-61 24	+0400	-0032		+0014		-0.6	-0.5	-0.4	-0.3	0.92		Cape Breton Island; Strait of Canso
+410	2958a	Port Hawkesbury	45 37	-61 22	+0400	-0022		+0022		-0.3	-0.1	-0.1	+0.1	1.30		Cape Breton Island; Strait of Canso
+410	2959	POINT TUPPER	45 36	-61 22	+0400	STANDARD PORT								0.89		Cape Breton Island; Strait of Canso; See Table V
+410	2959a	Sand Point	45 31	-61 16	+0400	-0035		+0012		-0.7	-0.5	-0.5	-0.3	0.90		Cape Breton Island; Strait of Canso
+410	2960	Arichat	45 31	-61 02	+0400	-0037		+0002		-0.7	-0.6	-0.5	-0.3	0.86		Cape Breton Island
+410	2961	Cannes	45 38	-60 58	+0400	-0032		+0034		-0.9	-0.7	-0.6	-0.4	0.73		Cape Breton Island
+410	2964	Gabarus	45 50	-60 09	+0400	+0000		+0000		-0.8	-0.7	-0.4	-0.3	0.9	dx	Cape Breton Island
+410	2965	Louisburg	45 55	-59 58	+0400	-0030		+0005		-0.7	-0.6	-0.4	-0.2	0.91	t	Cape Breton Island
+410	2968	Glace Bay	46 12	-59 57	+0400	-1220		-1245		-0.6	-0.6	-0.1	-0.1	0.7	dx	Cape Breton Island; Bezug Halifax MHW/MLW
+410	2969	North Sydney	46 13	-60 15	+0400	-1211		-1233		-0.6	-0.6	-0.1	-0.1	0.69	C	Cape Breton Island
+410	2972	St Anns Harbour	46 16	-60 36	+0400	-1205		-1215		-0.5	-0.4	0.0	0.0	0.8	dx	Cape Breton Island
+411	2974	Ingonish Island	46 41	-60 20	+0400	+0432		+0429		+0.1	+0.1	+0.1	0.0	0.82	d	Bezug Port of Spain; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2976	Dingwall	46 54	-60 28	+0400	*		*		0.0	0.0	+0.1	+0.1	0.79	*	Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+411	2977	St. Paul Island	47 12	-60 09	+0400	+0440		+0435		0.0	0.0	0.0	0.0	0.72	t	Cabot Strait; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2980	Grande Entree	47 33	-61 33	+0400	-0052		-0045		-0.8	-0.7	-0.4	-0.2	0.67		Gulf of St. Lawrence; Magdalen Islands; Bezug Pictou; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2983	Cap-aux-Meules	47 23	-61 52	+0400	-0100		-0057		-0.7	-0.6	-0.3	-0.1	0.73		Gulf of St. Lawrence; Magdalen Islands; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2984	Havre Aubert	47 14	-61 50	+0400	-0057		-0051		-0.8	-0.6	-0.4	-0.2	0.69		Gulf of St. Lawrence; Magdalen Islands; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2986	La Pointe	46 36	-61 03	+0400	-0125		-0057		-0.7	-0.7	-0.3	-0.1	0.72		Gulf of St. Lawrence; Cape Breton Islands; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2988	Broad Cove Marsh	46 18	-61 16	+0400	-0116		-0047		-0.5	-0.6	-0.2	-0.1	0.81		Gulf of St. Lawrence; Cape Breton Islands; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2990	Port Hood	46 01	-61 32	+0400	-0052		-0029		-0.7	-0.7	-0.5	-0.3	0.65		Gulf of St. Lawrence; Cape Breton Islands; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2992	AULDS COVE	45 39	-61 26	+0400	STANDARD PORT								0.74		Strait of Canso; See Table V
+411	2993	Cape Jack	45 42	-61 34	+0400	-0112		-0102		-0.4	-0.4	-0.3	-0.1	0.85		St. George's Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2994	Antigonish	45 40	-61 55	+0400	-0031		-0016		-0.5	-0.5	-0.2	-0.1	0.85		St. George's Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2995	Ballantynes Cove	45 52	-61 55	+0400	-0051		-0033		-0.3	-0.3	-0.2	0.0	0.94		St. George's Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	2997	PICTOU	45 41	-62 42	+0400	STANDARD PORT								1.19		Northumberland Strait; See Table V
+411	3001	Pugwash Harbour	45 51	-63 41	+0400	+0134		+0118		+0.5	+0.7	0.0	0.0	1.47		Northumberland Strait; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3003	Cape Tormentine	46 08	-63 46	+0400	+0115		+0115		+0.4	+0.5	+0.4	+0.4	1.61		Northumberland Strait; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3005	Shediac Bay	46 15	-64 32	+0400	*		*		-0.4	-0.2	+0.2	+0.1	1.05	C*	Northumberland Strait; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+411	3010	Summerside	46 23	-63 47	+0400	+0110		+0100		+0.2	+0.4	+0.1	0.0	1.34	t	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3011	Borden	46 15	-63 42	+0400	+0104		+0101		+0.4	+0.5	+0.3	+0.2	1.50		Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3014	Charlottetown	46 13	-63 08	+0400	+0042		+0031		+0.8	+0.9	+0.3	+0.2	1.74	C	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3017	Murray Harbour	46 01	-62 29	+0400	-0021		+0000		-0.1	-0.1	-0.2	-0.1	1.03		Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3018	Georgetown	46 11	-62 32	+0400	-0051		-0045		-0.1	-0.1	-0.1	0.0	1.09		Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3019	Souris	46 21	-62 15	+0400	-0117		-0100		-0.2	-0.1	-0.1	0.0	1.08		Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3021	Savage Harbour	46 26	-62 51	+0400	*		*		-0.7	-0.7	-0.2	-0.3	0.27	*	Prince Edward Island; Bezug Pointe St. Pierre; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+411	3023	Rustico	46 28	-63 17	+0400	+0345		+0430		-0.4	-0.4	0.0	-0.1	0.52	Ct	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3025	Malpeque	46 32	-63 42	+0400	+0430		+0520		-0.5	-0.3	0.0	0.0	0.54	t	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3026	Alberton	46 48	-64 04	+0400	+0345		+0445		-0.4	-0.4	0.0	0.0	0.53	t	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3027	Tignish	46 57	-64 00	+0400	+0240		+0310		-0.3	-0.4	-0.1	0.0	0.53	t	Prince Edward Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3030	Richibucto Cape	46 39	-64 42	+0400	*		*		-0.4			+0.2	0.67	*T	Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes; MLHW/MHLW Dreieck (Tide meist eintaegig)
+411	3032	Escuminac	47 05	-64 53	+0400	+0232		+0255		0.0	-0.1	+0.1	0.0	0.79	C	Miramichi Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3035	Portage Island	47 10	-65 03	+0400	+0309		+0328		-0.1	-0.2	0.0	-0.1	0.67		Miramichi Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3036	Neguac	47 15	-65 04	+0400	+0303		+0324		-0.1	-0.1	+0.1	0.0	0.72		Miramichi Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3038	Shippegan Gully	47 43	-64 40	+0400	+0151		+0212		-0.2	-0.2	-0.1	-0.1	0.57		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3038a	Shippegan	47 45	-64 42	+0400	+0150		+0149		+0.2	+0.1	0.0	+0.1	0.85		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3038b	Miscou	47 54	-64 35	+0400	+0152		+0139		+0.2	+0.1	0.0	0.0	0.80		Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3039	Caraquet	47 48	-64 56	+0400	+0134		+0133		+0.1	0.0	-0.1	-0.1	0.73		Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3039a	Stonehaven	47 45	-65 22	+0400	+0132		+0119		+0.5	+0.4	0.0	0.0	0.97		Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3040	Bathurst	47 37	-65 39	+0400	+0153		+0223		+0.4	+0.4	0.0	0.0	0.93		Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3041	Belledune	47 54	-65 51	+0400	+0130		+0117		+0.9	+0.8	+0.3	+0.4	1.33	C	Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+411	3042	Dalhousie	48 04	-66 23	+0400	+0140		+0128		+1.3	+1.1	+0.4	+0.4	1.55		Gulf of St. Lawrence; Chaleur Bay; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3043	Campbellton	48 01	-66 40	+0400	+0215		+0222		+1.6	+1.5	+0.7	+0.7	1.85		Bezug Pointe St. Pierre; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3052	Pointe Heath	49 05	-61 42	+0400	*		*		-2.7	-2.1	-0.9	-0.3	0.73	*	Ile d'Anticosta; Bezug Pointe-au-Pere MHW/MLW; Zeiten siehe Notes
+412	3045	Paspebiac	48 01	-65 15	+0500	+0025		+0020		+0.5	+0.4	+0.1	+0.1	0.98		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3046	Port Daniel	48 11	-64 57	+0500	+0030		+0025		+0.2	+0.2	0.0	+0.1	0.85		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3047	Grande Riviere	48 24	-64 30	+0500	+0030		+0035		+0.1	0.0	+0.1	+0.2	0.85		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3047a	Cap D'espoir	48 25	-64 20	+0500	+0010		+0010		-0.1	-0.1	-0.1	0.0	0.68		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3048	POINTE ST. PIERRE	48 38	-64 10	+0500	STANDARD PORT								0.76		See Table V
+412	3049	Gaspe	48 50	-64 29	+0500	-0010		-0015		+0.3	+0.2	+0.2	+0.2	0.96		Zeiten HHW/LLW, Hoehen MHHW..MLLW
+412	3054	Pointe du Sud Ouest	49 24	-63 36	+0500	-0105		-0105		-2.2	-1.7	-0.7	-0.2	1.04	t	Ile d'Anticosta; Bezug Pointe-au-Pere MHW/MLW
+412	3055	Port Menier	49 49	-64 22	+0500	-0038		-0040		-2.1	-1.7	-0.8	-0.4	1.01		Ile d'Anticosta
+412	3057	Riviere-au-Renard	49 00	-64 23	+0500	*		*		-2.1	-1.8	-0.9	-0.1	1.04	*	Zeiten siehe Notes
+412	3059	Grande Vallee	49 14	-65 08	+0500	-0023		-0011		-1.8	-1.4	-0.6	-0.2	1.29		
+412	3060	Mont Louis	49 14	-65 44	+0500	-0022		-0026		-1.4	-1.1	-0.5	-0.2	1.46		
+412	3062	Ste. Anne des Monts	49 08	-66 29	+0500	-0012		-0016		-1.1	-0.8	-0.4	-0.2	1.62		
+412	3064	Matane	48 51	-67 32	+0500	-0011		-0020		-0.5	-0.3	-0.3	-0.1	1.98		
+412	3067	POINTE-AU-PERE	48 31	-68 28	+0500	STANDARD PORT								2.26		St. Lawrence Estuary; See Table V
+412	3068	Les Escoumins	48 21	-69 23	+0500	+0008		+0008		+0.2	+0.1	-0.2	-0.2	2.22		St. Lawrence Estuary
+412	3069	Trois-Pistoles	48 08	-69 11	+0500	+0008		+0003		+0.2	+0.2	+0.1	+0.1	2.38		St. Lawrence Estuary
+412	3070	Tadoussac	48 08	-69 43	+0500	+0028		+0022		+0.6	+0.3	-0.1	-0.2	2.38	*	St. Lawrence Estuary; Saguenay River
+412	3071	PORT ALFRED	48 20	-70 52	+0500	STANDARD PORT								2.77	*	St. Lawrence Estuary; Saguenay River; See Table V
+412	3071a	St. Fulgence	48 27	-70 54	+0500	+0045		+0046		+2.1	+1.3	-0.2	-0.4		o*	St. Lawrence Estuary; Saguenay River; ML: no data
+412	3072	Chicoutimi	48 26	-71 05	+0500	+0039		+0135		+0.6	+0.4	-0.1	-0.2	2.44	C*	St. Lawrence Estuary; Saguenay River
+412	3074	Riviere du Loup	47 51	-69 34	+0500	+0048		+0051		+0.8	+0.6	+0.2	+0.1	2.66		St. Lawrence Estuary
+412	3076	Pointe au Pic	47 37	-70 08	+0500	+0114		+0123		+1.5	+1.3	+0.4	0.0	3.11		St. Lawrence Estuary
+412	3078	Pointe aux Orignaux	47 29	-70 02	+0500	+0136		+0138		+1.4	+1.5	+0.3	+0.5	3.20		St. Lawrence Estuary
+412	3080	St. Joseph de la Rive	47 27	-70 22	+0500	+0202		+0140		+1.8	+1.9	+0.7	+0.4	3.40		St. Lawrence Estuary
+412	3082	St. Jean Port Joli	47 13	-70 16	+0500	-0128		-0210		-0.1	+0.3	+0.5	+0.5	2.90	C	St. Lawrence Estuary; Bezug Quebec (Lauzon) MHW/MLW
+412	3083	Sault-au-Cochon	47 12	-70 38	+0500	-0118		-0201		+0.2	+0.6	+0.2	0.0	2.83	*	St. Lawrence Estuary
+412	3084	Chenal de Beaujeu	47 05	-70 29	+0500	-0105		-0123		+0.5	+0.4	+0.3	+0.3	2.9	*x	St. Lawrence Estuary
+412	3087	La Grosse Ile	47 01	-70 40	+0500	-0057		-0123		+0.1	+0.6	-0.1	-0.2	2.68	*	St. Lawrence Estuary
+412	3089	St. Francois	47 00	-70 49	+0500	-0043		-0055		+0.7	+0.6	+0.4	+0.4	3.02	C*	St. Lawrence Estuary
+412	3089a	Berthier-sur-Mer	46 56	-70 44	+0500	-0038		-0052		+0.4	+0.3	+0.3	+0.3	2.86	*	St. Lawrence Estuary
+412	3090	St. Laurent	46 52	-71 00	+0500	-0008		-0015		+0.2	+0.3	-0.2	0.0	2.53	*	St. Lawrence Estuary
+412	3092	QUEBEC (LAUZON)	46 50	-71 10	+0500	STANDARD PORT								2.62	*	St. Lawrence Estuary; See Table V
+412	3095	Neuville	46 42	-71 34	+0500	+0109		+0133		-0.5	-0.4			2.47	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3095a	Portneuf	46 41	-71 53	+0500	+0144		+0224		-0.5	-0.3			2.59	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3095b	Grondines	46 35	-72 02	+0500	+0240		+0335		-1.7	-0.9			2.30	Co*	St. Lawrence River; MLWN/MLWS: no data
+412	3095c	Deschaillons	46 34	-72 06	+0500	+0303		+0359		-2.1	-1.6			1.95	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3096	Batiscan	46 30	-72 15	+0500	+0405		+0506		-3.4	-2.3			1.39	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3096a	Champlain	46 26	-72 21	+0500	+0438		+0546		-3.5	-2.4			1.32	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3096b	Trois-Rivieres	46 20	-72 33	+0500	+0509		+0632		-3.9	-2.7			1.20	o*	St. Lawrence River; MLWN/MLWS: no data
+412	3098	BAIE COMEAU	49 15	-68 08	+0500	STANDARD PORT								1.83		Gulf of St. Lawrence; See Table V
+412	3099	Pointe des Monts	49 20	-67 22	+0500	-0015		-0015		-0.6	-0.5	-0.3	-0.2	1.9	x	Gulf of St. Lawrence; Bezug Pointe-au-Pere MHW/MLW
+413	3100	Iles du Caouis	49 50	-67 00	+0500	-0025		-0025		-1.1	-0.9	-0.4	-0.2	1.6	x	Bezug Pointe-au-Pere MHW/MLW
+413	3101	Port Cartier	50 02	-66 47	+0500	-0030		-0027		-1.2	-0.9	-0.6	-0.2	1.40		
+413	3102	Sept Iles	50 13	-66 24	+0500	-0034		-0036		-1.2	-1.0	-0.5	-0.1	1.49	C	
+413	3103	Rivierre-au-Tonnerre	50 16	-64 47	+0500	-0054		-0053		-1.6	-1.4	-0.5	-0.3	1.25		
+413	3107	Havre St. Pierre	50 14	-63 37	+0500	+0106		+0119		-0.2	-0.1	-0.2	-0.1	0.94		Bezug Harrington Harbour MHW/MLW
+413	3108	Baie-Johan-Beetz	50 17	-62 48	+0500	+0015		+0042		-0.2	-0.2	0.0	0.0	0.94		
+413	3110	Natashquan	50 11	-61 50	+0500	-0008		+0005		-0.4	-0.3	-0.2	-0.1	0.82		
+413	3112	La Romaine	50 13	-60 41	+0400	+0044		+0043		-0.3	-0.2	+0.1	+0.2	0.98		
+413	3114	HARRINGTON HARBOUR	50 30	-59 29	+0400	STANDARD PORT								1.07		See Table V
+413	3117	Mistanoque	51 16	-58 12	+0400	-0015		-0015		-0.2	-0.2	-0.1	-0.1	0.91		
+413	3120	Blanc Sablon	51 25	-57 07	+0400	-0052		-0034		-0.1	0.0	+0.1	+0.1	1.07		
+413	3121	Forteau Bay	51 28	-56 56	+0330	-0023		-0023		-0.4	-0.3	-0.1	0.0	0.85		Strait of Belle Isle
+413	3122	Pinware Bay	51 37	-56 38	+0330	-0100				-0.4	-0.2			0.8	dxo	Strait of Belle Isle; MLW, MLWN, MLWS: no data
+413	3123	Red Bay, Canada	51 43	-56 25	+0330	-0205		-0205		-0.7	-0.5	-0.2	0.0	0.68		Strait of Belle Isle
+413	3127	Savage Cove	51 20	-56 42	+0330	+0001		-0002		-0.5	-0.3	-0.1	0.0	0.82		Newfoundland
+413	3130	Port Saunders	50 39	-57 18	+0330	+0000		-0001		-0.1	0.0	-0.1	0.0	1.00		Newfoundland; Ingornachoix Bay
+413	3131	Portland Cove	50 11	-57 36	+0330	+0010		+0015		-0.2	-0.2	-0.1	-0.1	0.9	x	Newfoundland
+413	3132	Trading Wharf	49 29	-57 55	+0330	+0004		+0003		0.0	0.0	0.0	+0.1	1.07		Newfoundland; Bonne Bay
+413	3134	Corner Brook	48 57	-57 57	+0330	+0016		+0011		+0.1	+0.1	+0.2	+0.2	1.25		Newfoundland; Bay of Islands
+413	3135	Lark Harbour	49 06	-58 22	+0330	+0007		+0009		-0.1	0.0	0.0	+0.1	1.04		Newfoundland; Bay of Islands
+413	3136	Fox Island	48 44	-58 42	+0330	+0005		-0002		-0.4	-0.3	-0.3	-0.2	0.79		Newfoundland
+413	3137	St. George's Harbour	48 26	-58 29	+0330	-0022		-0021		-0.5	-0.3	-0.1	+0.1	0.85		Newfoundland
+413	3140	Port aux Basques	47 35	-59 09	+0330	+0110		+0130		-0.6	-0.5	-0.1	+0.1	1.13	Ct	Newfoundland; Atlantic Ocean; Bezug Argentia MHW/MLW
+413	3141	La Poile Bay	47 41	-58 24	+0330	+0115				-0.7	-0.6			1.0	dxo	Newfoundland; Atlantic Ocean; MLW, MLWN, MLWS: no data
+413	3142	Connoire Bay	47 40	-57 58	+0330	+0045		+0110		-0.8	-0.7	-0.5	-0.4	0.82		Newfoundland; Atlantic Ocean
+413	3143	Grey River	47 34	-57 07	+0330	+0045				-0.6	-0.5			1.1	dxo	Newfoundland; Atlantic Ocean; MLW, MLWN, MLWS: no data
+413	3144	Rencontre Bay	47 37	-56 41	+0330	+0029		+0058		-0.6	-0.6	-0.3	-0.1		o	Newfoundland; Atlantic Ocean; ML: no data
+413	3145	Pushthrough	47 38	-56 10	+0330	+0040		+0050		-0.4	-0.3	-0.1	-0.1	1.19		Newfoundland; Bay d'Espoir
+413	3146	St. Alban's	47 52	-55 50	+0330	+0053		+0107		-0.2	-0.2	-0.1	0.0	1.28		Newfoundland; Bay d'Espoir
+413	3147	Hermitage	47 34	-55 56	+0330	+0035		+0048		-0.2	-0.2	-0.1	0.0	1.28		Newfoundland
+413	3147a	Harbour Breton	47 28	-55 48	+0330	+0033		+0046		-0.2	-0.1	0.0	0.0	1.31		Newfoundland
+413	3148	Belloram	47 32	-55 25	+0330	+0037		+0045		-0.1	-0.1	0.0	0.0	1.32		Newfoundland; Fortune Bay
+413	3149	Terrenceville	47 40	-54 44	+0330	+0043		+0107		-0.3	-0.4	-0.2	-0.1		o	Newfoundland; Fortune Bay; ML: no data
+414	3150	Port de St. Pierre	46 47	-56 10	+0300	+0107		+0112		-0.3	-0.2	-0.1	0.0	1.26	F	St. Pierre; Bezug Argentia MHW/MLW
+414	3152	Great St. Lawrence Harbour	46 55	-55 22	+0330	+0009		+0013		-0.3	-0.2	-0.1	0.0	1.27		Newfoundland
+414	3153	Burin	47 02	-55 09	+0330	-0005		+0021		-0.2	-0.3	-0.1	-0.1		o	Newfoundland; ML: no data
+414	3156	Tacks Beach	47 35	-54 12	+0330	+0013		-0001		-0.3	-0.3	-0.3	-0.2	1.12		Newfoundland; Placentia Bay
+414	3157	Woody Island	47 47	-54 12	+0330	+0028		+0020		-0.2	-0.2	-0.2	-0.1	1.22		Newfoundland; Placentia Bay
+414	3158	Come by Chance	47 49	-54 01	+0330	-0010		-0003		0.0	0.0	0.0	0.0	1.37		Newfoundland; Placentia Bay
+414	3158a	Arnold's Cove	47 45	-54 00	+0330	+0008		-0002		0.0	0.0	-0.1	0.0	1.40		Newfoundland; Placentia Bay
+414	3158b	Long Harbour	47 26	-53 49	+0330	+0009		+0003		+0.2	+0.1	+0.1	0.0	1.51		Newfoundland; Placentia Bay
+414	3159	ARGENTIA	47 18	-53 59	+0330	STANDARD PORT								1.37		Newfoundland; Placentia Bay; See Table V
+414	3161	St. Bride's	46 55	-54 11	+0330	+0004		+0002		-0.2	-0.3	-0.2	-0.2	1.19		Newfoundland; Placentia Bay
+414	3162	Trepassey Harbour	46 44	-53 22	+0330	-0030		-0010		-0.7	-0.6	-0.4	-0.4	0.86		Newfoundland
+414	3163	Fermeuse Harbour	46 58	-52 58	+0330	+0000		+0000		0.0	0.0	-0.1	-0.2	0.70		Newfoundland; Bezug St. John's Harbour MHW/MLW
+414	3164	Bay Bulls	47 19	-52 48	+0330	-0020		-0025		0.0	0.0	0.0	-0.1	0.8	x	Newfoundland
+414	3165	ST. JOHN'S HARBOUR	47 34	-52 42	+0330	STANDARD PORT								0.76		Newfoundland; See Table V
+414	3167	Holyrood	47 24	-53 07	+0330	-0005		-0010		-0.2	-0.2	-0.1	-0.2	0.58		Newfoundland
+414	3168	Harbour Grace	47 41	-53 13	+0330	-0025		-0025		-0.1	-0.1	-0.1	-0.1	0.7	x	Newfoundland
+414	3169	Heart's Content	47 52	-53 22	+0330	-0017		-0017		-0.1	-0.1	0.0	-0.1	0.70		Newfoundland; Trinity Bay
+414	3170	Bull Island	47 46	-53 47	+0330	-0010				-0.2	-0.2			0.6	dxo	Newfoundland; Trinity Bay; MLW, MLWN, MLWS: no data
+414	3171	Randomhead Harbour	48 06	-53 34	+0330	-0020				-0.2	-0.1			0.7	dxo	Newfoundland; Trinity Bay; MLW, MLWN, MLWS: no data
+414	3171a	Clarenville	48 10	-53 58	+0330	-0020		-0015		-0.1	-0.2	0.0	-0.1	0.70		Newfoundland; Trinity Bay
+414	3172	Port Union	48 30	-53 05	+0330	-0015		-0017		-0.2	-0.2	0.0	-0.1	0.64	d	Newfoundland
+414	3173	King's Cove	48 34	-53 20	+0330	-0013				-0.3	-0.2			0.6	dxo	Newfoundland; MLW, MLWN, MLWS: no data
+414	3174	Newman Sound	48 35	-53 57	+0330	-0028		-0031		-0.4	-0.3	-0.2	-0.2	0.50		Newfoundland; Bonavista Bay
+414	3177	Freshwater Bay, Newfoundland	48 49	-54 03	+0330	+0005				-0.1	-0.1			0.7	dxo	Newfoundland; Bonavista Bay; MLW, MLWN, MLWS: no data
+414	3178	Valleyfield	49 07	-53 37	+0330	-0020		-0023		-0.3	-0.3	-0.1	-0.2	0.57		Newfoundland; Bonavista Bay
+414	3180	Funk Island	49 46	-53 11	+0330	-0028				-0.5	-0.4			0.5	dxo	Newfoundland; MLW, MLWN, MLWS: no data
+414	3181	Carmanville	49 24	-54 17	+0330	+0000		-0016		-0.1	-0.1	+0.1	-0.1	0.73		Newfoundland
+414	3181a	Tilting Harbour	49 42	-54 04	+0330	-0011		-0015		-0.1	-0.1	+0.1	0.0	0.79		Newfoundland
+414	3182	Fogo Harbour	49 44	-54 17	+0330	-0012		-0022		+0.1	+0.1	+0.3	+0.2	0.95		Newfoundland
+414	3183	Twillingate Harbour	49 39	-54 46	+0330	-0001		-0010		+0.1	+0.1	+0.2	+0.1	0.87		Newfoundland
+414	3185	Botwood	49 09	-55 20	+0330	-0005		-0015		+0.3	+0.2	+0.4	+0.2	1.05		Newfoundland; Bay of Exploits
+414	3186	Exploits Upper Harbour	49 31	-55 04	+0330	-0005		-0020		-0.2	-0.2	-0.1	-0.2	0.63		Newfoundland; Bay of Exploits
+414	3189	Little Bay Arm	49 36	-55 55	+0330	-0004		-0022		-0.2	-0.2	0.0	-0.2	0.64		Newfoundland
+414	3191	Tilt Cove	49 53	-55 37	+0330	-0003		-0012		-0.1	-0.1	0.0	-0.2	0.67		Newfoundland
+414	3192	La Scie	49 58	-55 36	+0330	-0033		-0022		-0.1	-0.1	0.0	-0.1	0.70		Newfoundland
+414	3193	Baie Verte	49 57	-56 11	+0330	-0012		-0027		-0.1	-0.1	0.0	-0.1	0.70		Newfoundland
+414	3194	Seal Cove	49 56	-56 22	+0330	-0016		-0031		-0.2	-0.2	-0.1	-0.2	0.63		Newfoundland; White Bay
+414	3194a	Hampden	49 34	-56 52	+0330	-0013		-0042		0.0	0.0	+0.1	-0.1	0.80		Newfoundland; White Bay
+414	3195	Sops Island	49 50	-56 46	+0330	-0026		-0029		-0.2	-0.3	-0.1	-0.3	0.55		Newfoundland; White Bay
+414	3196	Orange Bay	50 26	-56 30	+0330	-0042		-0055		+0.1	0.0	+0.1	0.0		o	Newfoundland; ML: no data
+414	3197	Wild Cove	50 42	-56 10	+0330	-0052		-0103		+0.1	0.0	+0.1	-0.1		o	Newfoundland; ML: no data
+414	3198	Croque Harbour	51 03	-55 48	+0330	-0015				+0.1	+0.1			0.8	dxo	Newfoundland; MLW, MLWN, MLWS: no data
+414	3199	Ariege Bay	51 10	-56 00	+0330	-0015				+0.1	0.0	-0.1	-0.3	0.7	dxo	Newfoundland; MLW: no data
+414	3200	St. Anthony	51 22	-55 35	+0330	-0027		-0037		0.0	0.0	+0.1	0.0	0.81		Newfoundland
+414	3200a	Quirpon Harbour	51 36	-55 26	+0330	-0033		-0105		-0.3	-0.4	-0.1	-0.3		o	Newfoundland; ML: no data
+414	3201	Ship Cove	51 36	-55 38	+0330	-0013		-0023		-0.4	-0.4	-0.1	-0.2	0.49		Newfoundland
+414	3202	South Point	51 53	-55 21	+0330	-0020				-0.4	-0.2			0.6	dxo	Newfoundland; Belle Isle; MLW, MLWN, MLWS: no data
+415	3204	Battle Harbour	52 16	-55 36	+0400	-0149		-0137		-0.9	-0.8	-0.2	-0.1	0.94	d	Labrador; Bezug Argentia MHW/MLW
+415	3205	Port Marnham	52 23	-55 44	+0400	-0138		-0119		-1.0	-0.9	-0.3	-0.3	0.76		Labrador
+415	3206	Port Hope Simpson	52 33	-56 18	+0400	-0201		-0135		-1.0	-0.9	-0.4	-0.2	0.80		Labrador
+415	3214	Cartwright	53 42	-57 02	+0400	-0130		-0058		-0.5	-0.5	-0.2	-0.2	1.04		Labrador
+415	3216	Cabot Point	53 43	-59 02	+0400	+0242		+0301		-1.7	-1.4	-0.6	-0.3	0.43		Labrador
+415	3217	Jordans Point	54 13	-58 15	+0400	-0137		-0029		-0.1	-0.1	+0.3	+0.3	1.52		Labrador; Hamilton Inlet and Lake Melville
+415	3220	Terrington Basin	53 21	-60 24	+0400	+0414		+0515		-1.6	-1.3	-0.5	-0.3	0.47		Labrador; Hamilton Inlet and Lake Melville
+415	3220a	North West River	53 31	-60 09	+0400	+0256		+0321		-1.4	-1.1	-0.3	0.0	0.68		Labrador; Hamilton Inlet and Lake Melville
+415	3221	Smokey	54 28	-57 15	+0400	-0142		-0124		-0.7	-0.7	-0.3	-0.3	0.93		Labrador
+415	3225	Makkovik	55 05	-59 10	+0400	-0143		-0118		-0.3	-0.4	-0.1	-0.1	1.19		Labrador
+415	3226	Hopedale	55 27	-60 13	+0400	-0149		-0119		-0.3	-0.3	-0.1	-0.1	1.19		Labrador
+415	3228	Davis Inlet	55 53	-60 54	+0400	-0137		-0110		-0.1	-0.1	+0.1	+0.1	1.40		Labrador
+415	3231	Nain	56 32	-61 41	+0400	-0115		-0050		+0.2	0.0	0.0	+0.1	1.43	C	Labrador
+415	3242	Williams Harbour	60 00	-64 16	+0400	-0226		-0257		-9.4	-7.4	-3.2	-1.4	1.98		Labrador; Bezug Punta Loyola (Puerto Gallegos)
+415	3244	Button Islands	60 37	-64 44	+0400	-0210				-7.4	-6.0			2.9	dxo	Ungava Bay; MLW, MLWN, MLWS: no data
+415	3245	Port Burwell	60 25	-64 51	+0400	-0210		-0240		-6.8	-5.6	-2.8	-1.9	3.05	t	Ungava Bay
+415	3248	Riviere Koksoak Entrance	58 32	-68 12	+0500	-0230		-0255		-0.8	-1.0	-0.7	-1.3	6.40	t	Ungava Bay
+415	3249	Fort Chimo	58 06	-68 21	+0500	-0114				-6.3	-5.5			3.00	do	Ungava Bay; MLW, MLWN, MLWS: no data
+415	3250	Lac Aux Feuilles	58 44	-69 50	+0500	-0140		-0215		+1.6	+1.4	+1.1	+0.6	8.50	t	Ungava Bay
+415	3251	Hopes Advance Bay	59 21	-69 38	+0500	-0240		-0305		-0.7	-0.7	-0.2	-0.5	6.81	t	Ungava Bay
+415	3252	Basking Island	59 59	-70 05	+0500	-0155		-0150		-2.8	-2.3	-1.0	-0.8	5.62	t	Hudson Strait (South); Payne Bay
+415	3252a	Pikyulik Island	60 00	-69 55	+0500	-0200		-0155		-3.2	-2.6	-1.1	-0.8	5.43	t	Hudson Strait (South); Payne Bay
+415	3252b	Agvik Island	60 01	-69 42	+0500	-0240		-0305		-1.5	-1.3	-0.3	-0.4	6.46	t	Hudson Strait (South); Payne Bay
+415	3254	Quaqtaq (Koartac)	60 52	-70 04	+0500	-0245		-0305		-3.3	-2.8	-1.0	-0.8	5.36	Ct	Hudson Strait (South)
+415	3256	Stupart Bay	61 35	-71 32	+0500	-0240		-0305		-4.0	-3.4	-1.3	-1.0	4.88	t	Hudson Strait (South)
+415	3256a	Doctor Island	61 41	-71 34	+0500	-0220		-0220		-4.5	-4.5	-0.6	-0.9	4.71		Hudson Strait (South)
+415	3257	Wakeham Bay	61 36	-72 15	+0500	-0225		-0245		-1.8	-2.6	-0.3	-1.4	5.80	d	Hudson Strait (South)
+415	3258	Douglas Harbour	61 55	-72 37	+0500	-0230		-0250		-4.7	-4.1	-1.7	-1.3	4.37	t	Hudson Strait (South)
+415	3260	Deception Bay	62 09	-74 45	+0500	-0200		-0211		-7.3	-6.1	-2.6	-1.6	2.90		Hudson Strait (South)
+415	3260a	Sugluk	62 13	-75 39	+0500	-0143		-0143		-7.7	-6.3	-2.6	-1.5	2.81		Hudson Strait (South)
+415	3261	Digges Harbour	62 34	-77 52	+0500	-0055		-0106		-9.4	-7.7	-3.2	-1.8	1.84		Hudson Strait (South)
+415	3262	Port de Boucherville	63 12	-77 33	+0500	-0108		-0130		-8.3	-6.9	-3.0	-1.9	2.30		Hudson Strait (South); Nottingham Island
+415	3263	Cape Acadia	61 35	-79 50	+0500	+0008		-0006		-11.4	-9.2	-3.9	-2.0	0.7	x	Hudson Bay; Mansel Island
+415	3265	Inoucdjouac	58 27	-78 06	+0500	*		*		-1.3	-1.0	-0.2	0.0	0.39	*	Hudson Bay; Bezug Halifax MHW/MLW; Zeiten siehe Notes
+415	3266	Tukarak Island	56 19	-78 50	+0500	*		*		-0.7	-0.7	-0.3	-0.4	0.50	*	Hudson Bay; Belcher Islands; Zeiten siehe Notes
+415	3266a	Innetalling Island	55 54	-79 04	+0500	*		*		-0.3	-0.3	-0.1	-0.2	0.80	*	Hudson Bay; Belcher Islands; Zeiten siehe Notes
+415	3267	Great Whale Island	55 16	-77 46	+0500	*		*		-0.1	-0.1	-0.1	-0.2	0.91	*	Hudson Bay; Zeiten siehe Notes
+416	3267a	Cape Jones	54 38	-79 44	+0500	*		*		+0.2	+0.1	+0.2	0.0	1.19	*	James Bay; Bezug Halifax MHW/MLW; Zeiten siehe Notes
+416	3268	Fort George	53 50	-79 02	+0500	*		*		+0.2	+0.2	+0.2	+0.1	1.19	*	James Bay; Zeiten siehe Notes
+416	3270	Eastmain River	52 15	-78 33	+0500	+0620		+0540		-0.8	-0.6	-0.1	-0.1	0.64	t	James Bay
+416	3271	Stag Island	51 38	-79 02	+0500	+0730		+0640		+0.9	+0.9	+0.4	+0.2	1.65	t	James Bay
+416	3272	Charlton Island	51 58	-79 18	+0500	+0615		+0545		+0.2	+0.2	+0.2	+0.1	1.22	t	James Bay
+416	3273	Sand Head	51 25	-80 21	+0500	+0630		+0630		+1.4	+1.3	+0.8	+0.6	2.05	Ct	James Bay
+416	3274	Government Wharf	51 17	-80 38	+0500	+0742		+0837		+0.6	+0.6	+0.6	+0.5	1.57		James Bay
+416	3276	Fort Albany	52 07	-81 22	+0500	+0555		+0532		+0.6	+0.5	+0.2	-0.1	1.34	a	James Bay
+416	3277	Bear Island	54 21	-81 05	+0500	*		*		+0.6	+0.6	0.0	-0.2	1.28	*	James Bay; Zeiten siehe Notes
+416	3278	Winisk	55 17	-85 06	+0500	-0745		-0750		-9.7	-7.8	-3.7	-2.1	1.48	t	Hudson Bay; Bezug Punta Loyola (Puerto Gallegos)
+416	3281	Port Nelson	57 00	-92 30	+0600	-1306		-1153		-8.7	-7.0	-3.7	-2.3	1.91		Hudson Bay
+416	3284	Churchill	58 47	-94 12	+0600	+0913		+0849		-8.1	-6.4	-2.9	-1.7	2.60	C	Hudson Bay; MLWN-Vorzeichen im Scan undeutlich
+416	3285	Eskimo Point	61 07	-94 01	+0600	+0738		+0714		-9.0	-7.1	-3.3	-1.7	2.07		Hudson Bay
+416	3286	Rankin Inlet	62 49	-92 04	+0600	+0615		+0545		-8.4	-6.8	-2.9	-1.6	2.38	t	Hudson Bay
+416	3287	Marble Island Harbour	62 41	-91 12	+0600	+0550		+0530		-9.1	-7.4	-3.3	-2.0	1.90	t	Hudson Bay
+416	3288	Chesterfield Inlet	63 20	-90 42	+0600	+0525		+0505		-8.3	-6.8	-2.8	-1.5	2.50	t	Hudson Bay
+416	3291	Repulse Bay	66 32	-86 15	+0600	+0235		+0215		-7.0	-5.8	-2.5	-1.6	3.11	t	Hudson Bay
+416	3293	Coral Harbour	64 08	-83 10	+0500	+0135		+0145		-9.6	-7.7	-3.3	-1.8	1.80	t	Hudson Bay
+416	3295	Cape Welsford	65 28	-84 20	+0500	-0053				+1.6	+1.3			3.2	dxo	Foxe Basin; Bezug Pointe-au-Pere MHW/MLW; MLW, MLWN, MLWS: no data
+416	3296	Winter Harbour	66 11	-83 10	+0500	-0106				+0.4	+0.3			2.4	dxo	Foxe Basin; MLW, MLWN, MLWS: no data
+416	3298	Hall Beach	68 45	-81 13	+0500	*		*		-0.5	-0.8	-0.5	-0.2	0.70	C*	Foxe Basin; Bezug Pictou; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+416	3299	Igloolik	69 22	-81 48	+0500	*		*		+0.6	+0.3	-0.1	+0.1	1.40	*	Foxe Basin; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+416	3299a	Bouverie Islands	69 39	-82 02	+0500	*		*		+1.0	+0.6	0.0	+0.5	1.7	*x	Foxe Basin; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+416	3299b	Bonne Island	69 49	-82 49	+0500	*		*		+1.0	+0.3	+0.1	+0.6	1.7	*x	Foxe Basin; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+416	3304	King Charles Cape	64 22	-77 52	+0500	+0030		+0020		-7.0	-5.9	-3.0	-2.2	2.80	t	Baffin Island Hudson Strait (North); Bezug Punta Loyola (Puerto Gallegos)
+416	3307	Ashe Inlet	62 33	-70 35	+0500	-0230		-0255		-2.3	-2.1	-0.8	-1.0	5.79	t	Baffin Island Hudson Strait (North)
+416	3307a	Lake Harbour	62 51	-69 53	+0500	-0234		-0246		-1.4	-1.0	-0.1	-0.4	6.60		Baffin Island Hudson Strait (North)
+416	3308a	Acadia Cove	61 21	-64 54	+0500	-0314		-0314		-5.9	-5.1	-2.0	-1.5	3.70	a	Baffin Island Hudson Strait (North)
+416	3309	Resor Island	63 13	-68 03	+0500	-0348		-0357		-1.6	-1.4	0.0	-0.2	6.56		Baffin Island; Frobisher Bay
+416	3310	Frobisher's Farthest	63 29	-68 02	+0500	-0402		-0416		-2.5	-2.1	-0.9	-0.9	5.74		Baffin Island; Frobisher Bay
+416	3310a	Lewis Bay	63 36	-68 04	+0500	-0344		-0353		-3.4	-3.0	-1.0	-1.0	5.23		Baffin Island
+416	3310b	Iqaluit (Frobisher Bay)	63 43	-68 32	+0500	-0355		-0406		-2.1	-1.9	-0.8	-0.9	5.94	C	Baffin Island; Koojesse Inlet
+416	3311	Brevoort Harbour	63 19	-64 09	+0500	-0508		-0522		-6.9	-5.7	-2.3	-1.4	3.26		Canadian Arctic
+416	3312	Cumberland Sound	66 36	-67 19	+0500	-0525		-0540		-6.1	-5.2	-2.4	-1.8	3.47		Canadian Arctic
+416	3313	Cape Dyer	66 33	-61 40	+0500	-0608		-0622		-10.1	-8.1	-3.6	-1.9	1.43		Canadian Arctic
+417	3313a	Broughton Island	67 31	-64 04	+0500	-0555		-0555		-0.5	-0.5	-0.3	-0.2	0.79	Ct	Canadian Arctic; Bezug Pictou; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+417	3313b	Kivitoo	67 56	-64 56	+0500	*		*		-0.8	-0.7	-0.5	-0.3	0.58	*	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3314	Cape Hooper	68 23	-66 45	+0500	*		*		-0.9	-0.8	-0.5	-0.3	0.55	*	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3319	Arctic Bay	73 02	-85 10	+0500	*		*		+0.2	+0.1	-0.4	0.0	1.17	*	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3322	Baffin	69 59	-84 17	+0500	*		*		+1.2	+0.4	+0.4	+0.8	1.9	*x	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3322a	Purfur Cove	69 50	-84 13	+0500	*		*		+0.7	-0.2	-0.2	+0.1	1.30	*	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3322b	Entrance Island	69 55	-85 36	+0500	*		*		+1.1	+0.2	+0.3	+0.7	1.8	*x	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3322c	Crown Prince Frederick Island	69 58	-86 45	+0500	*		*		+0.6	-0.1	+0.1	+0.5	1.5	*x	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3323	Dundas Harbour	74 31	-82 26	+0500	*		*		+0.7	+0.4	-0.1	+0.3	1.50	*	Canadian Arctic; North Devon Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3324	Rigby Bay	74 33	-90 10	+0600	*		*		+0.6	+0.3	0.0	0.0	1.39	*	Canadian Arctic; North Devon Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3324a	Radstock Bay	74 43	-91 05	+0600	*		*		+0.4	+0.2	-0.2	0.0	1.29	*	Canadian Arctic; North Devon Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3325	Erebus Bay	74 44	-91 55	+0600	*		*		+0.4	+0.1	-0.3	0.0	1.22	*	Canadian Arctic; North Devon Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3328	Northumberland Sound	76 52	-96 42	+0600	*		*		-1.2	-1.1	-0.9	-0.5	0.27	*	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3334	Resolute	74 41	-94 54	+0600	*		*		-0.1	-0.2	-0.3	-0.1	1.00	C*	Canadian Arctic; Cornwallis Island; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Zeiten siehe Notes
+417	3338	Driftwood Bay	76 05	-97 44	+0600	*		*		-0.2	-0.2	-0.2	-0.3	0.58	*	Canadian Arctic; Bezug St. John's Harbour MHW/MLW; Zeiten siehe Notes
+417	3340	Cape Capel	75 14	-97 59	+0600	*		*		0.0	0.0	0.0	-0.1	0.77	*	Canadian Arctic; Zeiten siehe Notes
+417	3341	Byam Martin Island	75 05	-103 50	+0700	+0540				+0.3	+0.2			0.9	dxo	Canadian Arctic; MLW, MLWN, MLWS: no data
+417	3343	Dealy Island	74 56	-108 55	+0700	+0615				+0.1	-0.1			0.8	dxo	Canadian Arctic; Melville Island; MLW, MLWN, MLWS: no data
+417	3344	Winter Harbour	74 47	-110 48	+0700	+0650		+0645		0.0	-0.2	0.0	-0.2	0.70	t	Canadian Arctic; Melville Island
+417	3377	Herschel Island	69 34	-138 55	+0700	-0855		-0855		-1.2	-0.9	-0.3	+0.1	0.50		Canadian Arctic
+417	3356	Fort Ross	72 01	-94 14	+0600	*		*		+0.3	+0.2	+0.2	+0.2	1.28	*	Canadian Arctic; North Somerset Island; Bezug Harrington Harbour MHW/MLW; Zeiten siehe Notes
+417	3360	False Strait	71 59	-95 10	+0600	*		*		-0.6	-0.4	+0.1	+0.4	0.93	C*	Canadian Arctic; North Somerset Island; Zeiten siehe Notes
+417	3362	Shepherd Bay	68 46	-93 34	+0600	+0052		+0051		-1.3	-0.9	-0.3	0.0	0.43	a	Canadian Arctic; Boothia Peninsula
+417	3372	Chamisso Island	66 14	-161 45	+1100	-0450		-0505		-1.0	-0.8	-0.5	-0.3	0.40	t	Alaska (North)
+417	3374	Point Barrow	71 24	-156 18	+1000	-1048		-1046		-1.7	-1.3	-0.7	-0.3	0.06		Alaska (North)
+417	3375	Prudhoe Bay	70 24	-148 32	+1000	-1027		-1027		-1.6	-1.3	-0.6	-0.3	0.10	U	Alaska (North)
+417	3375a	Prudhoe Bay (Dock No 2)	70 23	-148 31	+1000	-0957		-0957		-1.6	-1.3	-0.6	-0.3	0.11		Alaska (North)
+417	3375b	Prudhoe Bay (Dock No 1)	70 16	-148 16	+1000	-1124		-1125		-1.5	-1.2	-0.6	-0.3	0.14		Alaska (North)
+417	3375c	Cross Island	70 30	-147 57	+1000	-1014		-1014		-1.6	-1.3	-0.7	-0.3	0.09		Alaska (North)
+417	3376	Flaxman Island	70 11	-145 50	+1000	-1055		-1100		-1.6	-1.3	-0.6	-0.3	0.09	t	Alaska (North)
+418	3378	Tuktoyaktuk	69 27	-133 00	+0700	-0722		-0721		-1.2	-0.9	-0.4	-0.1	0.40	C	Canadian Arctic; Esquimaux; Bezug Harrington Harbour MHW/MLW
+418	3379	Paulatuk	69 21	-124 04	+0700	+0930		+0915		-1.0	-0.8	-0.6	-0.2	0.52		Canadian Arctic; Bezug Pictou; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+418	3380	Pearce Point	69 49	-122 40	+0700	+0935		+0923		-1.1	-1.0	-0.7	-0.3	0.43		Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+418	3381	Bernard Harbour	68 47	-114 47	+0700	+1100		+1050		-0.5	-0.4	-0.1	+0.2	0.98	t	Canadian Arctic; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+418	3384	Cambridge Bay	69 07	-105 04	+0700	+0411		+0411		-0.6	-0.4	-0.1	0.0	0.50	Ct	Canadian Arctic; Victoria Island; Bezug St. John's Harbour MHW/MLW
+418	3389	Princess Royal Island	72 46	-117 43	+0700	+0550				-0.3	-0.3			0.5	dxo	Canadian Arctic; Victoria Island; MLW, MLWN, MLWS: no data
+418	3393	Cape Kellett	72 00	-125 44	+0700	+0330				-1.0	-0.8			0.2	dxo	Canadian Arctic; Banks Island; MLW, MLWN, MLWS: no data
+418	3395	Mercy Bay	74 02	-118 50	+0700	+0635				-0.6	-0.5			0.4	dxo	Canadian Arctic; Banks Island; MLW, MLWN, MLWS: no data
+418	3396	Mould Bay	76 17	-119 28	+0700	+0730		+0730		-0.7	-0.5	-0.2	-0.1	0.38	t	Canadian Arctic
+418	3398	Isachsen	78 47	-103 32	+0700	+0325		+0325		-1.4	-1.0	-0.5	-0.1	0.30	t	Canadian Arctic; Bezug Harrington Harbour MHW/MLW
+418	3400	Eureka	79 59	-85 57	+0500	*		*		-1.5	-1.1	-0.4	0.0	0.32	*	Canadian Arctic; Ellesmere Island; Zeiten siehe Notes
+418	3402	Pim Island	78 40	-74 10	+0500	*		*		+2.1	+1.5	+0.8	+0.2	2.21	*	Canadian Arctic; Ellesmere Island; Zeiten siehe Notes
+418	3404	Cape Lawrence	80 21	-69 17	+0500	-0005				+0.3	+0.1			1.2	dxo	Canadian Arctic; Ellesmere Island; MLW, MLWN, MLWS: no data
+418	3406	Discovery Harbour	81 44	-64 44	+0400	+0110		+0110		+0.1	0.0	0.0	-0.1	1.07	t	Canadian Arctic; Ellesmere Island
+418	3407	Cape Sheridan	82 27	-61 30	+0400	+0849		+0849		-3.1	-2.6	-1.1	-0.5	0.40		Canadian Arctic; Bezug Pointe-au-Pere MHW/MLW
+418	3407a	Alert	82 30	-62 20	+0400	+0850		+0846		-3.1	-2.5	-1.0	-0.4	0.49	C	Canadian Arctic
+418	3408	Cape Columbia	83 07	-69 40	+0400	+0700		+0654		-3.6	-2.9	-1.3	-0.6	0.15		Canadian Arctic
+418	3413	Cape Bryant	82 21	-54 30	+0300	p		p		-1.3	-1.1	-0.5	-0.3	0.2	x	Greenland West Coast; Bezug Harrington Harbour MHW/MLW
+418	3414	Thank God Harbour	81 37	-61 40	+0300	+0230		+0228		0.0	-0.1	0.0	-0.1	1.00	G	Greenland West Coast
+418	3416	Renselaer Bay	78 37	-70 53	+0300	+0232		+0231		+1.6	+1.1	+0.6	+0.1	1.89		Greenland West Coast
+418	3417	Port Foulke	78 18	-72 40	+0300	+0235		+0235		+1.8	+1.2	+0.6	+0.1	1.99	Gt	Greenland West Coast
+418	3419	North Star Bay	76 32	-68 54	+0300	+0149		+0147		+0.7	+0.5	+0.2	0.0	1.37	G	Greenland West Coast
+418	3422	Upernavik	72 47	-56 09	+0300	+0110				+0.4	+0.3			1.3	xo	Greenland West Coast; MLW, MLWN, MLWS: no data
+418	3423	Quamarujuk	71 09	-51 14	+0300	p		p		0.0	-0.4	-0.5	-0.2	0.94	G	Greenland West Coast; Bezug Pictou; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+418	3423a	Uummannaq	70 40	-52 08	+0300	p		p		+0.1	-0.3	-0.3	-0.1	1.03	G	Greenland West Coast; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+418	3423b	Sarqaq	70 00	-51 47	+0300	-0120		-0120		+0.5	-0.1	-0.2	-0.3	1.0	dx	Greenland West Coast; Bezug Harrington Harbour MHW/MLW
+418	3424	Godhavn	69 15	-53 33	+0300	-0140		-0142		+0.2	+0.1	+0.1	0.0	1.14	G	Greenland West Coast
+418	3424a	Jakobshavn	69 13	-51 06	+0300	-0132		-0134		+0.5	+0.4	+0.3	+0.2	1.40	G	Greenland West Coast
+418	3425	Kronprinsens Ejland	68 59	-53 21	+0300	-0155		-0155		+0.1	-0.1	0.0	-0.1	1.02	Gt	Greenland West Coast
+418	3426	Egedesminde	68 43	-52 53	+0300	-0150		-0145		+0.4	+0.3	+0.2	0.0	1.27	Gt	Greenland West Coast
+419	3428	Rifkol Island	67 57	-53 47	+0300	-0056		-0057		+0.8	+0.6	+0.3	+0.1	1.49	Gt	Greenland West Coast; Bezug Harrington Harbour MHW/MLW
+419	3429	Holsteinsborg	66 56	-53 45	+0300	+0604		+0600		-0.1	-0.2	+0.1	0.0	2.23	Gd	Greenland West Coast; Bezug Pointe-au-Pere MHW/MLW
+419	3430	Manitsoq	65 25	-52 54	+0300	+0530		+0535		+0.1	0.0	+0.1	0.0	2.29	G	Greenland West Coast
+419	3431	Godthaab (Nuuk)	64 11	-51 45	+0300	+0510		+0510		+0.4	+0.2	+0.2	0.0	2.46	Gt	Greenland West Coast
+419	3432	Faeringehavn	63 42	-51 33	+0300	+0510		+0505		-0.5	-0.5	-0.4	-0.4	1.80	Gt	Greenland West Coast
+419	3433	Frederikshaab	62 00	-49 40	+0300	+0443		+0440		-0.9	-0.8	-0.4	-0.4	1.65	Gd	Greenland West Coast
+419	3434	Gronnedal	61 13	-48 07	+0300	+0445		+0445		-1.1	-1.0	-0.5	-0.4	1.52	Gt	Greenland West Coast
+419	3434b	Narsaq	60 54	-46 00	+0300	+0406		+0403		-1.0	-0.9	-0.3	-0.2	1.62	G	Greenland West Coast
+419	3435	Julianehaab	60 43	-46 02	+0300	+0425		+0421		-1.0	-0.9	-0.3	-0.2	1.64	G	Greenland West Coast
+419	3437	Nanortalik	60 08	-45 15	+0300	+0350		+0345		-1.3	-1.2	-0.5	-0.5	1.38	Gt	Greenland West Coast
+419	3438	Frederiksdal	60 00	-44 40	+0300	+0310				-1.3	-1.3			1.3	Gdxo	Greenland West Coast; MLW, MLWN, MLWS: no data
+419	3439	Cape Farewell	59 46	-43 53	+0300	+0245				-1.3	-1.3			1.3	dxo	Greenland West Coast; MLW, MLWN, MLWS: no data
+419	3441	Finnsbu	63 24	-41 17	+0300	-0634		-0636		+0.8	+0.5	+0.2	-0.1	1.4	x	Greenland East Coast; Bezug Harrington Harbour MHW/MLW
+419	3443	Ammassalik	65 37	-37 37	+0300	-0700		-0700		+1.4	+1.0	+0.5	+0.1	1.83	G	Greenland East Coast
+419	3446	Danmark Island	70 27	-26 12	+0300	-1253		-1254		-0.6	-0.6	-0.2	-0.2	0.65	G	Greenland East Coast
+419	3447	Cape Tobin	70 25	-21 58	+0300	-1240		-1250		-0.8	-0.7	-0.3	-0.2	0.56	Gt	Greenland East Coast
+419	3447a	Nyhavn	72 14	-23 55	+0300	-1350		-1355		-0.4	-0.3	-0.2	-0.1	0.81	Gt	Greenland East Coast
+419	3448	Finsch Island	73 59	-21 08	+0300	-1400		-1400		-0.3	-0.3	-0.1	-0.1	0.84	G	Greenland East Coast
+419	3449	Zackenberg	74 27	-20 45	+0300	-1400		-1405		-0.2	-0.2	-0.1	0.0	0.93	G	Greenland East Coast
+419	3450	Little Pendulum Island	74 40	-18 30	+0300	-1430				-0.3	-0.3			0.9	dxo	Greenland East Coast; MLW, MLWN, MLWS: no data
+419	3451	Cape Borgen	75 26	-18 03	+0300	-1415				-0.3	-0.3			0.9	dxo	Greenland East Coast; MLW, MLWN, MLWS: no data
+419	3452	Danmarks Havn	76 46	-18 46	+0300	-1425		-1420		-0.2	-0.2	-0.1	-0.1	0.88	Gt	Greenland East Coast
+419	3454	Kap Holbaek	80 40	-23 30	+0300	p		p		-1.1	-0.8	-0.3	0.0	0.5	ax	Greenland East Coast
+419	3455	Jorgen Bronlund Fjord	82 11	-30 30	+0300	p		p		-1.2	-0.8	-0.3	0.0	0.5	x	Greenland East Coast
+419	3456	Kap Morris Jesup	83 39	-33 50	+0300	p		p		-1.4	-1.1	-0.4	-0.1	0.3	ax	Greenland East Coast
+419	3459	Porto da Casa	39 40	-31 06	+0100	-0005		-0005		-0.2	-0.1	0.0	+0.1	1.00		Azores; Corvo; Bezug Ponta Delgada MHW/MLW
+419	3460	Lajes (Flores)	39 23	-31 10	+0100	-0005		-0007		-0.2	-0.1	0.0	+0.1	1.00		Azores; Flores
+419	3460a	Santa Cruz (Flores)	39 27	-31 07	+0100	-0008		-0008		-0.1	-0.1	+0.1	+0.2	1.00	P	Azores; Flores
+419	3462	Horta	38 32	-28 37	+0100	+0003		-0003		-0.1	0.0	0.0	+0.1	1.00	P*	Azores; Faial
+419	3465	Santa Cruz	39 05	-28 00	+0100	+0000		+0000		-0.1	0.0	0.0	0.0	1.00		Azores; Graciosa
+419	3466	Angra do Heroismo	38 39	-27 13	+0100	+0000		+0000		-0.1	0.0	0.0	+0.1	1.00	P	Azores; Terceira
+419	3466a	Praia da Vitoria	38 44	-27 04	+0100	+0007		+0006		0.0	0.0	0.0	0.0	1.00		Azores; Terceira
+419	3467	PONTA DELGADA	37 44	-25 40	+0100	STANDARD PORT								1.00		Azores; San Miguel; See Table V
+419	3469	Vila do Porto	36 57	-25 09	+0100	+0002		+0002		0.0	0.0	0.0	0.0	1.00	P	Azores; Santa Maria
