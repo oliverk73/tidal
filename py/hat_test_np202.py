@@ -27,6 +27,7 @@ HARM = '/home/oliver/weather/harmonics'
 TCD = f'{HARM}/binary/harmonics_att_np202_secondary.tcd'
 TXT = f'{HARM}/att/harmonics_att_np202_secondary.txt'
 TAB = f'{HARM}/help/np202_2015_table5_part2_hat.tsv'
+TAB_2027 = f'{HARM}/help/np202_2027_table5_part2_hat.tsv'   # --2027: Ausgabe 2027 (Spalten seite, nr, name, hat)
 OBEN, UNTEN = 0.30, -1.00
 
 # unsere att-Nummer -> Nummer im Buch. Nur die Faelle, wo beide auseinander
@@ -85,11 +86,12 @@ def norm(s):
 def buchtabelle():
     """(nr -> hat, normierter Name -> [nr]) aus der Transkription."""
     hat, nach_name = {}, {}
-    for l in open(TAB, encoding='utf-8'):
-        if l.startswith('#') or not l.strip():
+    for l in open(TAB_2027 if '--2027' in sys.argv else TAB, encoding='utf-8'):
+        if l.startswith('#') or not l.strip() or l.startswith('seite\t'):
             continue
-        nr, name, h = l.rstrip('\n').split('\t')
-        hat[nr] = None if h == '-' else float(h)
+        f = l.rstrip('\n').split('\t')
+        nr, name, h = f[-3:]
+        hat[nr] = None if h in ('-', '') else float(h)
         nach_name.setdefault(norm(name), []).append(nr)
     return hat, nach_name
 

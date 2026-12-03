@@ -1,0 +1,113 @@
+# ATT NP202, Ausgabe 2027 -- TABLE V PART 1 "Tidal levels in metres at Standard Port"
+# Quelle: tide_tables/att/np202_2027_table5_pxxxviii.pdf + table5.pdf (Fortsetzung), am 03.12.2026 am Bild gelesen.
+# Spalten wie np202_2015_table5_part1_standard.tsv; Hoehen ueber Kartennull. typ=gemischt: MLLW/MHLW/MLHW/MHHW
+# stehen in mlws/mlwn/mhwn/mhws. Leere Zelle = im Buch Delta bzw. "-".
+hafen	typ	lat_cd	mlws	mlwn	msl	mhwn	mhws	hat	beob	konst	vorh	methode	jahre
+Torshavn	halbtaegig	0.0	0.0	+0.1	+0.2	+0.2	+0.3	+0.5	D	D	D	H	1977
+Reykjavik	halbtaegig	-0.3	+0.2	+1.3	+2.2	+3.0	+4.0	+4.6	I	I	I	H	1956-89
+Arkhangel'sk	halbtaegig	+0.6	+0.7	+0.8	+1.0	+1.2	+1.3	+1.4	R	R	Hyd	H	1922 (3 months)
+Port of Kem'	halbtaegig	+0.1	+0.4	+0.6	+1.2	+1.6	+1.9	+2.1	R	R	Hyd	H	1910
+Ostrov Yekaterininskiy	halbtaegig	-0.1	+0.5	+1.3	+2.1	+3.0	+3.7	+4.2	R	G	Hyd	H	1906-07
+Kirkenes	halbtaegig	0.0	+0.6	+1.2	+2.0	+2.8	+3.4	+3.9	Nor	Nor	Nor	H	1980
+Hammerfest	halbtaegig	0.0	+0.5	+1.1	+1.7	+2.3	+2.8	+3.2	Nor	Nor	Nor	H	1991-97
+Tromso	halbtaegig	0.0	+0.5	+1.0	+1.6	+2.2	+2.7	+3.2	Nor	Nor	Nor	H	1989-97
+Narvik	halbtaegig	0.0	+0.5	+1.2	+1.8	+2.5	+3.2	+3.8	Nor	Nor	Nor	H	1990-97
+Trondheim	halbtaegig	0.0	+0.4	+1.0	+1.6	+2.2	+2.9	+3.5	Nor	Nor	Nor	H	1990-97
+Alesund	halbtaegig	0.0	+0.4	+0.8	+1.2	+1.6	+2.0	+2.4	Nor	Nor	Nor	H	1987-97
+Bergen	halbtaegig	0.0	+0.3	+0.6	+0.9	+1.2	+1.5	+1.8	Nor	Nor	Nor	H	1989-97
+Hauskjevagen (Haugesund)	halbtaegig	0.0	+0.3	+0.5	+0.6	+0.8	+1.0	+1.2	Nor	Nor	Nor	H	2014 (5 months)
+Stavanger	halbtaegig	+0.2	+0.4	+0.6	+0.7	+0.7	+0.9	+1.1	Nor	Nor	Nor	H	1987-97
+Oslo	halbtaegig	+0.3	+0.5	+0.6	+0.7	+0.8	+0.8	+1.0	Nor	Nor	Nor	H	1992-97
+Esbjerg	halbtaegig	0.0	+0.4	+0.8	+1.2	+1.8	+2.2	+2.5	D	D	D	H	1901-92 (89)
+Helgoland, Binnenhafen	halbtaegig	+0.1	+0.5	+0.9	+1.9	+2.8	+3.2	+3.5	WSA	G	G	NH	2018-22
+Cuxhaven, Steubenhoft	halbtaegig	0.0	+0.5	+0.9	+2.2	+3.3	+3.7	+4.1	WSA	G	G	NH	2018-22
+Brunsbuttel East	halbtaegig	+0.1	+0.5	+0.8	+2.1	+3.2	+3.6	+3.9	WSA	G	G	NH	2018-22
+Hamburg, St. Pauli	halbtaegig	0.0	+0.1	+0.4	+2.3	+3.9	+4.2	+4.6	WSA	G	G	NH	2018-22
+Bremerhaven, Old Lighthouse	halbtaegig	0.0	+0.5	+1.2	+2.6	+4.3	+4.7	+5.3	WSA	G	G	NH	2018-22
+Wilhelmshaven Alter Vorhafen	halbtaegig	-0.1	+0.5	+1.1	+2.7	+4.2	+4.7	+5.1	WSA	G	G	NH	2018-22
+Emden, Grosse Seeschleuse	halbtaegig	-0.1	+0.4	+1.0	+2.5	+3.7	+4.0	+4.4	WSA	G	G	NH	2018-22
+Eemshaven Waddenzee	halbtaegig	-0.4	0.0	+0.9	+1.8	+2.6	+3.3	+3.6	N	N	N	H	2011-20
+Den Helder	halbtaegig	-0.1	+0.3	+0.5	+1.3	+1.7	+1.9	+2.3	N	N	N	H	1999-02
+IJmuiden	halbtaegig	-0.1	+0.3	+0.4	+1.1	+1.7	+2.1	+2.6	N	N	N	H	1999-02
+Scheveningen	halbtaegig	-0.1	+0.3	+0.4	+1.1	+1.8	+2.2	+2.7	N	N	N	H	1999-02
+Hoek van Holland	halbtaegig	-0.1	+0.2	+0.3	+1.0	+1.8	+2.2	+2.7	N	N	N	H	2003-07
+Maassluis	halbtaegig	-0.2	+0.3	+0.4	+1.0	+1.8	+2.2	+2.4	N	N	N	H	2009-12
+Vlaardingen	halbtaegig	-0.2	+0.3	+0.4	+1.0	+1.8	+2.2	+2.5	N	N	N	H	2015-18
+Rotterdam	halbtaegig	-0.2	+0.3	+0.4	+0.9	+1.7	+2.2	+2.5	N	N	N	H	2003-07
+Europahaven	halbtaegig	-0.2	+0.3	+0.6	+1.1	+1.8	+2.4	+3.0	N	N	N	H	2010-12
+Vlissingen (Flushing)	halbtaegig	-0.2	+0.5	+1.1	+2.6	+4.1	+5.0	+5.7	N	N	N	H	2015-18
+Terneuzen	halbtaegig	-0.2	+0.5	+1.1	+2.8	+4.4	+5.3	+6.2	N	N	N	H	1999-02
+Antwerp (Prosperpolder)	halbtaegig	-0.3	+0.5	+1.1	+3.2	+5.2	+6.2	+7.0	B	POL	Hyd	H	1986-87
+Zeebrugge	halbtaegig	-0.3	+0.5	+1.2	+2.5	+4.0	+4.8	+5.7	B	B	B	H	1983
+Oostende	halbtaegig	-0.1	+0.6	+1.3	+2.8	+4.3	+5.2	+5.9	B	B	B	H	1981-89
+Dunkerque	halbtaegig	0.0	+0.6	+1.5	+3.2	+5.0	+6.0	+6.5	HA	F	F	H	1956-83
+Calais	halbtaegig	+0.2	+0.8	+2.1	+4.0	+6.0	+7.3	+7.8	HA	F	F	H	1998-01
+Boulogne-sur-Mer	halbtaegig	+0.4	+1.1	+2.6	+4.9	+7.2	+8.8	+9.6	HA	F	F	H	1975-82
+Dieppe	halbtaegig	0.0	+0.9	+2.7	+5.1	+7.5	+9.5	+10.3	HA	F	F	H	1957-85
+Le Havre	halbtaegig	+0.4	+1.2	+2.9	+5.0	+6.7	+8.0	+8.5	HA	F	F	H	1972-83
+Cherbourg	halbtaegig	+0.4	+1.1	+2.6	+3.9	+5.1	+6.4	+7.1	F	F	F	H	1978-89
+Saint-Malo	halbtaegig	+0.1	+1.5	+4.3	+6.8	+9.3	+12.2	+13.4	F	F	F	H	1996-2000
+Brest	halbtaegig	+0.3	+1.1	+2.7	+4.1	+5.5	+7.0	+7.9	F	F	F	H	1846-2005
+Lorient (Commercial Port)	halbtaegig	+0.2	+0.8	+2.0	+3.1	+3.9	+5.0	+5.7	F	F	F	H	1942-44
+Montoir de Bretagne	halbtaegig	-0.1	+0.7	+2.2	+3.7	+4.8	+6.1	+6.8	F	F	F	H	2011-18
+La Rochelle - La Pallice	halbtaegig	+0.2	+1.0	+2.5	+3.9	+4.9	+6.1	+6.7	F	F	F	H	1942-73 (5)
+Pointe de Grave	halbtaegig	+0.4	+1.1	+2.1	+3.3	+4.3	+5.3	+5.9	HA	F	F	H	1981-89
+Punta Loyola (Puerto Gallegos)	halbtaegig	0.0	+2.2	+4.4	+6.8	+10.1	+12.6	+13.3	Ar	Ar	Hyd	H	1965
+Georgetown (Guyana)	halbtaegig	0.0	+0.5	+1.2	+1.8	+2.4	+3.0	+3.3	HA	Hyd	Hyd	H	1974-75 (2)
+Bermuda (Saint George's Island)	halbtaegig	+0.1	+0.2	+0.4	+0.7	+0.9	+1.1	+1.4	HA	Hyd	Hyd	H	1987-89 (3)
+Miami Harbour	halbtaegig	-0.3	0.0	+0.1	+0.4	+0.7	+0.8	+1.1	US	US	US	H	
+Port of West Palm Beach	halbtaegig	-0.3	0.0	+0.1	+0.5	+0.8	+0.9	+1.3	US	US	US	H	2008-10
+Savannah River Entrance (Fort Pulaski)	halbtaegig	-0.6	-0.1	+0.2	+1.3	+2.2	+2.5	+3.0	US	US	US	H	1980
+Charleston	halbtaegig	-0.5	0.0	+0.2	+0.9	+1.5	+1.7	+2.2	US	US	US	H	1926-39 (4)
+Hampton Roads	halbtaegig	-0.2	0.0	+0.1	+0.4	+0.7	+0.8	+1.1	US	US	US	H	1995-1999 (5)
+Baltimore	halbtaegig	-0.2	0.0	+0.1	+0.2	+0.4	+0.4	+0.7	US	US	US	H	1907, 25, 38, 40
+Marcus Hook	halbtaegig	-0.3	0.0	+0.2	+1.0	+1.6	+1.9	+2.2	US	US	US	H	2002-18 (13)
+Paulsboro (Billingsport)	halbtaegig	-0.4	0.0	+0.3	+0.9	+1.6	+1.8	+2.3	US	US	US	H	1978 (8 mths)
+Sandy Hook (New York Bay)	halbtaegig	-0.4	0.0	+0.2	+0.8	+1.3	+1.6	+2.0	US	US	US	H	1940 (3)
+Fort Hamilton	halbtaegig	-0.4	0.0	+0.2	+0.8	+1.3	+1.6	+2.0	US	US	US	H	1900-28 (3)
+The Battery	halbtaegig	-0.5	-0.1	+0.2	+0.7	+1.3	+1.5	+1.9	US	US	US	H	1986-90
+New Haven Harbour	halbtaegig	-0.4	0.0	+0.3	+1.0	+1.8	+2.0	+2.5	US	US	US	H	1999-2019 (18)
+Boston	halbtaegig	-0.7	0.0	+0.4	+1.6	+2.7	+3.1	+3.8	US	US	US	H	1978-83 (6)
+Saint John N.B.	halbtaegig	-0.2	+0.8	+1.8	+4.4	+6.9	+7.9	+8.9	C	C	C	H	(e)
+Halifax	halbtaegig	-0.1	+0.3	+0.5	+1.0	+1.5	+1.8	+2.1	C	C	C	H	(e)
+Point Tupper	halbtaegig	-0.1	+0.2	+0.4	+0.9	+1.3	+1.7	+2.0	C	C	C	H	1997
+Pointe-au-Pere	halbtaegig	-0.1	+0.6	+1.4	+2.3	+3.1	+3.9	+4.9	C	C	C	H	(e)
+Port Alfred	halbtaegig	-0.3	+0.4	+1.6	+2.8	+4.0	+5.4	+6.4	C	C	C	H	1975
+Quebec (Lauzon)	halbtaegig	-0.2	+0.3	+1.0	+2.6	+3.9	+5.2	+6.0	C	C	C	NH	(e)
+Baie Comeau	halbtaegig	-0.3	+0.5	+1.0	+1.8	+2.6	+3.3	+4.4	C	C	C	H	1970
+Harrington Harbour	halbtaegig	0.0	+0.3	+0.7	+1.1	+1.4	+1.8	+2.3	C	C	C	H	(e)
+Argentia	halbtaegig	+0.1	+0.5	+0.9	+1.4	+1.9	+2.3	+2.7	C	C	C	H	(e)
+St. John's Harbour (Newfoundland)	halbtaegig	0.0	+0.3	+0.5	+0.8	+1.0	+1.3	+1.6	C	C	C	H	(e)
+Ponta Delgada	halbtaegig	+0.1	+0.3	+0.7	+1.0	+1.3	+1.7	+2.0	P	P	P	H	1978
+Port of Spain	gemischt	0.0	+0.3	+0.5	+0.7	+1.0	+1.1	+1.4	HA	Hyd	Hyd	H	1986-88 (3)
+Lisas Point	gemischt	0.0	+0.2	+0.5	+0.8	+1.1	+1.2	+1.5	HA	Hyd	Hyd	H	1961 (1 month)
+Puerto la Guaira	gemischt	+0.2	+0.3		+0.5		+0.6	+0.8	US	US	Hyd	H	1948
+Amuay	gemischt	-0.2	0.0	+0.2	+0.2	+0.3	+0.4	+0.5	US	US	Hyd	H	1960
+Malecon (Isla Zapara)	gemischt	-0.1	+0.3	+0.5	+0.8	+1.2	+1.3	+1.6	HA	US	Hyd	H	1958
+Santa Marta	gemischt	-0.2	0.0	0.0	+0.1	+0.1	+0.3	+0.5	UHC	Hyd	Hyd	H	2012-18
+Cartagena	gemischt	-0.1	0.0	+0.1	+0.1	+0.3	+0.4	+0.5	US	US	Hyd	H	1951
+Puerto Covenas	gemischt				+0.1	+0.2	+0.3	+0.6			Hyd	NH	
+Punta Yarumal	gemischt				+0.2	+0.2	+0.5	+1.2			Hyd	NH	
+Colon	gemischt	-0.1	0.0	+0.1	+0.2	+0.2	+0.3	+0.5	US	US	US	H	1950 (1)
+Bridgetown	gemischt	-0.2	+0.2	+0.4	+0.5	+0.7	+0.8	+1.2	HA	Hyd	Hyd	H	1990
+Castries	gemischt	+0.2	+0.3	+0.4	+0.5	+0.5	+0.6	+0.8	HA	US	Hyd	H	1956
+Saint Croix (Limetree Bay)	gemischt	-0.2	0.0		+0.1		+0.2	+0.3	HA	US	Hyd	H	1995-97
+Santo Domingo	gemischt	-0.1	0.0		+0.1		+0.2	+0.4	HA	US	Hyd	H	1900-28
+La Habana	gemischt	0.0	+0.3	+0.3	+0.3	+0.4	+0.7	+0.7	HA	US	Hyd	H	1947
+Progreso	gemischt	-0.3	+0.1		+0.3		+0.5	+0.8	HA	US	Hyd	H	1946
+Campeche	gemischt	-0.5	-0.2	+0.4	+0.3	+0.5	+0.6	+0.8	HA	US	Hyd	H	1900 (3 months)
+Dos Bocas	gemischt	-0.4	0.0		+0.3		+0.5	+0.8	M	M	Hyd	H	2013
+Vera Cruz	gemischt	-0.3	0.0		+0.3		+0.5	+0.8	HA	US	Hyd	H	1954
+Tuxpan	gemischt	0.0	+0.2	+0.5	+0.5	+0.6	+0.7	+0.8	M	M	Hyd	H	1968
+Tampico	gemischt	-0.3	0.0	+0.3	+0.2	+0.3	+0.4	+0.7	HA	US	Hyd	H	1942
+Matamoros	gemischt	-0.2	0.0	+0.3	+0.2	+0.3	+0.4	+0.6	M	M	Hyd	H	1965
+Corpus Christi	gemischt	-0.4	0.0		+0.3		+0.5	+0.8	US	US	US	H	1986-2018 (33)
+Galveston	gemischt	-0.4	0.0	+0.3	+0.3	+0.4	+0.4	+0.6	US	US	US	H	1939 (1)
+Manchester	gemischt	-0.4	0.0	+0.3	+0.3	+0.3	+0.5	+0.7	US	US	US	H	1998-2018 (8)
+Sabine Pass	gemischt	-0.4	0.0	+0.3	+0.3	+0.4	+0.5	+0.7	US	US	US	H	1985-2001 (17)
+Mobile	gemischt	-0.4	0.0		+0.2		+0.5	+0.7	US	US	US	H	1985-86
+St. Petersburg	gemischt	-0.4	0.0	+0.3	+0.4	+0.4	+0.7	+0.9	US	US	US	H	1990-93
+Mckay Bay Entrance	gemischt	-0.4	0.0	+0.4	+0.4	+0.6	+0.8	+1.1	US	US	US	H	1999-2019 (14)
+Aulds Cove	gemischt	-0.1	+0.3	+0.6	+0.7	+0.9	+1.1	+1.4	C	C	C	H	1955 (2 months)
+Pictou	gemischt	0.0	+0.5	+1.0	+1.2	+1.5	+1.7	+2.1	C	C	C	H	(e)
+Pointe St. Pierre	gemischt	0.0	+0.3	+0.4	+0.8	+0.9	+1.3	+1.9	C	C	C	H	(e)
