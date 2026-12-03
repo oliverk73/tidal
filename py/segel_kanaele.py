@@ -80,6 +80,21 @@ KANAELE = [
     ("crinan", "Crinan Canal", (56.00, -5.60, 56.10, -5.40), "Crinan",
      dict(motor=True, max_kn=3.5, warte_h=4.0, tiefe_m=2.9, laenge_km=14, nur_tag=True,
           hinweis="Crinan Canal: 15 locks, daytime only, 4 mph (about 4 h for the locks included, nights at canal berths).")),
+    # Goeta kanal (3.12.2026): Mem (Slaetbaken) - Sjoetorp (Vaenern), 190 km, davon 87 km gegraben, 58 Schleusen, Seen
+    # Roxen/Boren/Vaettern/Viken (in OSM-Landpolygonen Land -> luecke_km ueberbrueckt sie gerade). Max 5 kn (gotakanal.se,
+    # TSFS 2019:140), Tiefgang max ~2,8 m; Saison 2026: 6.5.-27.9., Schleusen nur tagsueber, Durchfahrt meist 4-6 Tage.
+    ("gota", "Göta Canal (Göta kanal)", (58.30, 13.90, 58.95, 16.50), "Göta kanal|Göta Canal",
+     dict(motor=True, max_kn=5.0, warte_h=20.0, tiefe_m=2.8, laenge_km=190, luecke_km=40, nur_tag=True, osm_rel=8548623,
+          hinweis="Göta Canal: 58 locks, max 5 kn, max draught about 2.8 m, daytime only (nights at canal berths, "
+                  "about 20 h for the locks included); open to pleasure craft only in season (2026: 6 May - 27 Sep), "
+                  "booking recommended; planned under engine also across lakes Roxen, Boren and Vättern.")),
+    # --- Flussfahrwasser (3.12.2026): schmale schiffbare Fluesse, die auf dem Routinggitter (0,3-1 km) zerfallen
+    # (OSM-Flussflaechen 150-200 m breit). Mittellinie wie bei Kanaelen als durchgehendes Wasser, aber motor=False:
+    # Segeln erlaubt, keine Wartezeit, Tiefe = Solltiefe der Fahrrinne. Le Havre -> Rouen scheiterte ohne.
+    ("seine", "Seine (Seine maritime, Honfleur - Rouen)", (49.25, 0.05, 49.50, 1.12), "^La Seine$",
+     dict(motor=False, max_kn=None, warte_h=0.0, tiefe_m=10.0, laenge_km=120, osm_typ="river",
+          hinweis="Seine maritime: commercial fairway to Rouen (ships have priority, strong tidal stream and bore "
+                  "risk at springs); depth taken as the maintained channel depth.")),
 ]
 _L = {}
 
@@ -94,6 +109,10 @@ def laden(argv=()):
         bb = "%s,%s,%s,%s" % (s, w, n, e)
         q = ('[out:json][timeout:90];(way["waterway"="canal"]["name"~"%s"](%s);way["waterway"="canal"]["name:en"~"%s"]'
              '(%s););out geom;' % (muster, bb, muster, bb))
+        if _.get("osm_typ") == "river":   # Flussfahrwasser (3.12.2026): Mittellinie waterway=river
+            q = ('[out:json][timeout:90];way["waterway"="river"]["name"~"%s"](%s);out geom;' % (muster, bb))
+        if _.get("osm_rel"):          # Goeta kanal (3.12.2026): Teilstuecke meist ohne Namen -> Mitglieder der Wasserweg-Relation
+            q = '[out:json][timeout:90];rel(%d);way(r);out geom;' % _["osm_rel"]
         for versuch in range(8):
             try:
                 r = requests.post(api, data={"data": q}, timeout=120, headers={"User-Agent": "tide-research-script"})
@@ -193,8 +212,9 @@ def _enden(L):
     return aus
 
 
-def raster(s, n, w, e, ny, nx, breite_px=1, zone_km=None):
-    """(wasser, zone): wasser = Mittellinien (breite_px Pixel breit), zone = 1 + Kanalindex im Umkreis ZONE_KM."""
+def raster(s, n, w, e, ny, nx, breite_px=1, zone_km=None, motor=None):
+    """(wasser, zone): wasser = Mittellinien (breite_px Pixel breit), zone = 1 + Kanalindex im Umkreis ZONE_KM.
+    motor: None alle, True nur Kanaele mit Motorpflicht, False nur Fahrwasser ohne (Routing ohne Motor)."""
     wasser = np.zeros((ny, nx), bool)
     zone = np.zeros((ny, nx), np.int8)
     sx, sy = nx / (e - w), ny / (n - s)
@@ -202,6 +222,8 @@ def raster(s, n, w, e, ny, nx, breite_px=1, zone_km=None):
     zb = max(breite_px, int(round(2 * (zone_km or ZONE_KM) / km_px)) + 1)
     for idx, (kurz, _, (ks, kw, kn, ke), _, _) in enumerate(KANAELE):
         if ks > n or kn < s or kw > e or ke < w:
+            continue
+        if motor is not None and bool(KANAELE[idx][4].get("motor")) != motor:
             continue
         L = _linien()[idx]
         if L and KANAELE[idx][4].get("luecke_km"):

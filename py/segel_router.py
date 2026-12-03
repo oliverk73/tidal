@@ -272,7 +272,7 @@ def _fluesse(s, n, w, e, ny, nx, land):
     return _fluss_naht(segel_fluesse.raster(s, n, w, e, ny, nx), land)
 
 
-def _durchs_wasser(punkte):
+def _durchs_wasser(punkte, h=0.5):
     """Route auf ein feines Raster (~50 m) legen (2.12.2026). Das Routinggitter (0,3–1 km) ist fuer Fluesse zu grob:
     Hamburg -> Cuxhaven lag auf 8 km mehr als 100 m neben der Elbe (bis 360 m, Asselersand, Luehe). Knoten auf Land
     rutschen aufs naechste Wasser (<= 1 km), Teilstrecken ueber Land werden durch den kuerzesten Weg durchs Wasser
@@ -283,9 +283,10 @@ def _durchs_wasser(punkte):
         return punkte
     la_ = [p["la"] for p in punkte]
     lo_ = [p["lo"] for p in punkte]
-    s, n = min(la_) - 0.03, max(la_) + 0.03
+    rd = max(0.03, 4.5 * h / 111.2)                                   # Rand (Grad): Umweg um Landspitzen muss hineinpassen
+    s, n = min(la_) - rd, max(la_) + rd
     kx = 111.2 * math.cos(math.radians((s + n) / 2))
-    w, e = min(lo_) - 0.03 * 111.2 / kx, max(lo_) + 0.03 * 111.2 / kx
+    w, e = min(lo_) - rd * 111.2 / kx, max(lo_) + rd * 111.2 / kx
     r = max(0.05, max((n - s) * 111.2, (e - w) * kx) / 4000.0)        # km je Pixel, hoechstens 4000 Pixel je Achse
     ny, nx = int(math.ceil((n - s) * 111.2 / r)), int(math.ceil((e - w) * kx / r))
     land = segel_land.raster(s, n, w, e, ny, nx)
@@ -311,7 +312,8 @@ def _durchs_wasser(punkte):
     # Knoten auf Land aufs naechste Wasser (nicht Start/Ziel: deren Versatz zeigt der Router gestrichelt)
     for p in punkte[1:-1]:
         i, j = pix(p["la"], p["lo"])
-        if not wasser[i, j] and math.hypot(wi[i, j] - i, wj[i, j] - j) * r <= 1.0:
+        # Fangradius mit der Gitterweite (3.12.2026: 3,5-km-Gitter Kiel -> Skagen -> Bremerhaven schnitt Fuenen/Langeland)
+        if not wasser[i, j] and math.hypot(wi[i, j] - i, wj[i, j] - j) * r <= max(1.0, h):
             i, j = int(wi[i, j]), int(wj[i, j])
             p["la"], p["lo"] = (round(v, 5) for v in geo(i, j))
         if wasser[i, j] and abst[i, j] * r < UFER_KM and p.get("modus") != "nacht" and not am_kanal[i, j]:
@@ -330,10 +332,20 @@ def _durchs_wasser(punkte):
         i0, j0 = pix(p["la"], p["lo"])
         i1, j1 = pix(q["la"], q["lo"])
         ufer = min(abst[i0, j0], abst[i1, j1]) * r < UFER_KM and not (am_kanal[i0, j0] or am_kanal[i1, j1])
-        if p.get("modus") == "nacht" or (frei(i0, j0, i1, j1) and not ufer) or not (wasser[i0, j0] and wasser[i1, j1]):
+        # Ende an Land (Start/Ziel bleiben, wo der Router sie hat; 3.12.2026 Cuxhaven/Bordeaux: 0,24 km gerade ueber die
+        # Mole) -> Weg ab dem naechsten Wasser bis 0,3 km
+        for nm_ in ("0", "1"):
+            ii_, jj_ = (i0, j0) if nm_ == "0" else (i1, j1)
+            if not wasser[ii_, jj_] and math.hypot(wi[ii_, jj_] - ii_, wj[ii_, jj_] - jj_) * r <= 0.3:
+                if nm_ == "0":
+                    i0, j0 = int(wi[ii_, jj_]), int(wj[ii_, jj_])
+                else:
+                    i1, j1 = int(wi[ii_, jj_]), int(wj[ii_, jj_])
+        versetzt = (i0, j0) != pix(p["la"], p["lo"]) or (i1, j1) != pix(q["la"], q["lo"])
+        if p.get("modus") == "nacht" or (frei(i0, j0, i1, j1) and not ufer and not versetzt) or not (wasser[i0, j0] and wasser[i1, j1]):
             neu.append(q)
             continue
-        m = int(1.5 / r) + 2                                            # Fenster: Strecke + 1,5 km
+        m = int(max(1.5, 4.0 * h) / r) + 2                              # Fenster: Strecke + 1,5 km (+ 4 Gitterweiten)
         a0, a1 = max(min(i0, i1) - m, 0), min(max(i0, i1) + m, ny - 1)
         b0, b1 = max(min(j0, j1) - m, 0), min(max(j0, j1) + m, nx - 1)
         W = wasser[a0:a1 + 1, b0:b1 + 1]
@@ -372,6 +384,10 @@ def _durchs_wasser(punkte):
             if b < len(weg) - 1:
                 zw.append(weg[b])
             a = b
+        if (i0, j0) != pix(p["la"], p["lo"]):
+            zw.insert(0, (i0, j0))
+        if (i1, j1) != pix(q["la"], q["lo"]):
+            zw.append((i1, j1))
         if zw:
             pts = [(p["la"], p["lo"])] + [geo(*x) for x in zw] + [(q["la"], q["lo"])]
             km = np.cumsum([0.0] + [_km(*u, *v) for u, v in zip(pts, pts[1:])])
@@ -390,7 +406,20 @@ def _durchs_wasser(punkte):
                     neu[u]["kurs_kg"] = round(math.degrees(math.atan2((v["lo"] - neu[u]["lo"]) * math.cos(math.radians(neu[u]["la"])),
                                                                       v["la"] - neu[u]["la"])) % 360)
         neu.append(q)
-    return neu
+    # Hin-und-zurueck-Schleifen herausschneiden (3.12.2026 Elbe bei Stade: ein zur Gewaessermitte geschobener Knoten lag
+    # in einem Seitenarm, die Route fuhr 0,5 km hinein und auf denselben Punkten zurueck): kehrt die Route innerhalb von
+    # 200 Punkten auf <= 30 m an einen frueheren Punkt zurueck (ohne Nacht dazwischen), entfaellt alles dazwischen.
+    aus = []
+    for p in neu:
+        for j in range(len(aus) - 1, max(-1, len(aus) - 200), -1):
+            if aus[j].get("modus") == "nacht":
+                break
+            if j < len(aus) - 1 and _km(aus[j]["la"], aus[j]["lo"], p["la"], p["lo"]) <= 0.03 and "la_eingabe" not in aus[j]:
+                p = dict(p, t=aus[j]["t"]) if p is not neu[-1] else p
+                del aus[j:]
+                break
+        aus.append(p)
+    return aus
 
 
 def _gebiet(la_a, lo_a, la_b, lo_b, rand, max_knoten):
@@ -402,19 +431,26 @@ def _gebiet(la_a, lo_a, la_b, lo_b, rand, max_knoten):
     return s, n, w, e, h, kx
 
 
-def _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten):
+def _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten, kanaele=True):
     """Rand (km) um A und B. 23.11.2026 (Roscoff -> Brest): das Rechteck mit 35 % Rand schnitt die Iroise ab, die
     Rade de Brest lag ohne Verbindung zum Meer -> "more than 10 km from navigable water". Jetzt: Land (OSM + Fluesse)
     auf dem Gitter pruefen und den Rand vergroessern, bis A und B (naechstes Wasser <= 3 km) in derselben Wasserflaeche
     liegen wie die groesste. Tiefe/Sperrgebiete bleiben hier aussen vor (selten trennend, teuer)."""
-    versuche = [max(f * dist, km) for f, km in ((0.35, 10.0), (0.6, 25.0), (1.0, 50.0), (1.6, 80.0))]
-    for rand in versuche:
-        s, n, w, e, h, kx = _gebiet(la_a, lo_a, la_b, lo_b, rand, max_knoten)
+    # 3.12.2026: ohne Motor keine Kanaele (Strande -> Bremerhaven muss um Skagen: Rand bis 4 x Luftlinie)
+    versuche = [max(f * dist, km) for f, km in ((0.35, 10.0), (0.6, 25.0), (1.0, 50.0), (1.6, 80.0), (2.5, 120.0), (4.0, 200.0))]
+    for nv, rand in enumerate(versuche):
+        mk = max_knoten if nv < 4 else max(max_knoten, MAX_KNOTEN_LANG)   # grosse Raender: feineres Mehrtagesgitter
+        s, n, w, e, h, kx = _gebiet(la_a, lo_a, la_b, lo_b, rand, mk)
         ny, nx = int(math.ceil((n - s) * 111.2 / h)), int(math.ceil((e - w) * kx / h))
         n, e = s + ny * h / 111.2, w + nx * h / kx
         land = segel_land.raster(s, n, w, e, ny * FEIN, nx * FEIN)
-        land &= ~_fluesse(s, n, w, e, ny * FEIN, nx * FEIN, land)
-        land &= ~segel_kanaele.raster(s, n, w, e, ny * FEIN, nx * FEIN, breite_px=2 * FEIN + 2)[0]
+        fl_ = _fluesse(s, n, w, e, ny * FEIN, nx * FEIN, land)
+        if not kanaele:
+            # ohne Motor: auch die OSM-Wasserflaeche der Motor-Kanaele sperren (3.12.2026: NOK-Flaeche verband Kiel mit der
+            # Elbe, das Gebiet wuchs nicht bis Skagen)
+            fl_ &= segel_kanaele.raster(s, n, w, e, ny * FEIN, nx * FEIN, breite_px=2 * FEIN + 2, motor=True)[1] == 0
+        land &= ~fl_
+        land &= ~segel_kanaele.raster(s, n, w, e, ny * FEIN, nx * FEIN, breite_px=2 * FEIN + 2, motor=None if kanaele else False)[0]
         wasser = ~land[FEIN // 2::FEIN, FEIN // 2::FEIN][:ny, :nx]
         teile, anzahl = ndimage.label(wasser, structure=np.ones((3, 3)))
         if anzahl == 0:
@@ -428,14 +464,14 @@ def _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten):
             i = min(max(int(round((n - la) * 111.2 / h - 0.5)), 0), ny - 1)
             j = min(max(int(round((lo - w) * kx / h - 0.5)), 0), nx - 1)
             pkt.append(int(idx[0][i, j]) * nx + int(idx[1][i, j]))
-            if d[i, j] * h > 3.0:
+            if d[i, j] * h > max(3.0, 1.5 * h):
                 ok = False
                 break
         komp = {int(teile[q // nx, q % nx]) for q in pkt} if ok else set()
         if ok and len(komp) == 1:                                     # gleiche Wasserflaeche (nicht noetig die groesste)
             gross = komp.pop()
-            return rand, _wasserweg_km(teile == gross, pkt[0], pkt[1], h)
-    return versuche[0], dist
+            return rand, _wasserweg_km(teile == gross, pkt[0], pkt[1], h), mk
+    return versuche[0], dist, max_knoten
 
 
 def _wasserweg_km(wasser, a, b, h):
@@ -490,7 +526,7 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
     nm = bool(o["nacht_meiden"])
     max_knoten = MAX_KNOTEN if dist <= 300 else int(min(MAX_KNOTEN_LANG, MAX_KNOTEN * dist / 300))
     # Gebiet: Rechteck um A und B mit Rand; gross genug, dass A und B ueber See verbunden sind
-    rand, weg_km = _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten)
+    rand, weg_km, max_knoten = _rand_finden(la_a, lo_a, la_b, lo_b, dist, max_knoten, kanaele=bool(o["motor"]))
     la0 = (la_a + la_b) / 2
     kx = 111.2 * math.cos(math.radians(la0))
     s, n = min(la_a, la_b) - rand / 111.2, max(la_a, la_b) + rand / 111.2
@@ -759,6 +795,8 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         if rg_.get("max_kn"):
             kanal_vmax[kanal_k == nr_] = rg_["max_kn"]
     kanal_flach = kanal_k.ravel()
+    # Motorpflicht nur in echten Kanaelen; Flussfahrwasser (motor=False, 3.12.2026) bleibt Segelrevier
+    kanal_motor = np.isin(kanal_k, [c for c, v in kanal_namen.items() if v[1].get("motor")])
     kanal_s_km = np.zeros(len(segel_kanaele.KANAELE) + 1)            # Wartezeit s je km Kanal
     for c_, (_, rg_) in kanal_namen.items():
         kanal_s_km[c_] = rg_.get("warte_h", 0.0) * 3600.0 / max(1.0, rg_.get("laenge_km") or 1.0)
@@ -806,8 +844,8 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
             sog = np.where(nimm, sog_m, sog)
             bug = np.where(nimm, -1, bug).astype(np.int8)
             kurs = np.where(nimm, np.degrees(hm) % 360, kurs)
-        if kanal_k.any():                                                # Kanaele: nur Motor, Hoechstfahrt
-            Z = kanal_k > 0
+        if kanal_motor.any():                                            # Kanaele: nur Motor, Hoechstfahrt
+            Z = kanal_motor
             if not motor:
                 sog = np.where(Z[None], -1.0, sog)
             else:
@@ -1148,11 +1186,15 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         punkte.append(p)
     # Kanaele (24.11.2026): das Raster (0,5–1 km) liegt in schmalen Rinnen (Gaillard Cut 200 m) bis 0,8 km daneben, und die
     # auf die Kanallaenge verteilte Schleusen-/Konvoizeit erschien an jedem Knoten als Wartepunkt. Folgen von Punkten
-    # im selben Kanal (<= 1 km von der Mittellinie) werden durch den Weg laengs der Mittellinie ersetzt (alle ~300 m),
+    # im selben Kanal (<= max(1 km, 1,6 x Gitterweite) von der Mittellinie) werden durch den Weg laengs der Mittellinie ersetzt (alle ~300 m),
     # Schleusen-/Konvoizeit gleichmaessig ueber die Strecke (effektive Fahrt), lange Pausen (Nacht, Tide) bleiben Wartepunkte.
     if kanal_k.any() and len(punkte) > 2:
+        # Grenze = halbe Breite des Kanalbands im Router ((2 FEIN + 2) Feinpixel, diagonal) - bei 1-km-Gitter liegen
+        # Knoten bis ~1,4 km neben der Linie (3.12.2026 Goeta kanal: 36 km ueber Land mit fester 1-km-Grenze)
+        kanal_km = max(1.0, 1.6 * h)
+
         def im_kanal(p_):
-            return next((nr_ for nr_ in kanal_namen if segel_kanaele.abstand_km(nr_, p_["la"], p_["lo"]) <= 1.0), 0)
+            return next((nr_ for nr_ in kanal_namen if segel_kanaele.abstand_km(nr_, p_["la"], p_["lo"]) <= kanal_km), 0)
         neu_p, a = [], 0
         while a < len(punkte):
             nr_ = im_kanal(punkte[a]) if punkte[a].get("modus") != "nacht" else 0
@@ -1201,15 +1243,16 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                 k_ = int(np.searchsorted(m_, i_, side="right")) - 1
                 q = dict(run[max(0, k_)])
                 kurs_ = math.degrees(math.atan2((weg[i_ + 1][1] - lo_) * math.cos(math.radians(la_)), weg[i_ + 1][0] - la_)) % 360
-                q.update(la=round(la_, 5), lo=round(lo_, 5), t=round(tt[i_]), modus="motor",
-                         kurs_kg=round(kurs_), steuerkurs=round(kurs_), sog=round(float(vv[i_]), 2))
+                if kanal_namen[nr_][1].get("motor"):
+                    q.update(modus="motor", steuerkurs=round(kurs_))
+                q.update(la=round(la_, 5), lo=round(lo_, 5), t=round(tt[i_]), kurs_kg=round(kurs_), sog=round(float(vv[i_]), 2))
                 neu_p.append(q)
             ende = dict(punkte[b])
             ende.update(la=round(weg[-1][0], 5), lo=round(weg[-1][1], 5))
             punkte[b] = ende
             a = b
         punkte = neu_p
-    punkte = _durchs_wasser(punkte)
+    punkte = _durchs_wasser(punkte, h)
     # Wartezeiten auf Wasser (Tide) sichtbar machen: Abfahrt = Ankunft am naechsten Punkt - Fahrzeit der Kante
     a = 0
     while a < len(punkte) - 1:
@@ -1226,6 +1269,23 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                     naechte.insert(0, {"name": lp.get("name", "start"), "art": lp.get("art", "start"), "la": lp.get("la", p["la"]),
                                        "lo": lp.get("lo", p["lo"]), "km": lp.get("km", 0), "an": p["t"], "ab": t_ab})
                 p["t"] = t_ab
+                if "_k" in p:
+                    # Wind/Strom/Welle/Tiefe zur echten Abfahrt (3.12.2026: Lymington zeigte TWA 31° und 2,2 m Tiefe vom
+                    # Ankunftszeitpunkt 06:00; der Dijkstra hatte die Kante richtig erst zur Abfahrt 07:20 bewertet)
+                    i_, j_ = divmod(int(p["_k"]), nx)
+                    wu, wv, cu, cv, hs, wd = umwelt(i_, j_, float(t_ab))
+                    p.update(tws=round(math.hypot(wu, wv), 1), twd=round(math.degrees(math.atan2(-wu, -wv)) % 360),
+                             strom=round(math.hypot(cu, cv), 2), strom_ri=round(math.degrees(math.atan2(cu, cv)) % 360),
+                             hs=round(float(hs), 1), nacht=sonnenhoehe(p["la"], p["lo"], t_ab) < -6.0)
+                    if p.get("steuerkurs") is not None:
+                        woher = math.degrees(math.atan2(-(wu - cu), -(wv - cv))) % 360
+                        p["twa"] = round(((woher - p["steuerkurs"] + 180) % 360) - 180)
+                    if grund_f is not None and "tide" in p:
+                        x_ = (t_ab - T0) / 3600.0
+                        k_ = min(int(x_), len(zeiten) - 2)
+                        ht_ = HT[k_, i_, j_] * (1 - (x_ - k_)) + HT[k_ + 1, i_, j_] * (x_ - k_)
+                        p["tiefe"] = round(float(p["tiefe"] - p["tide"] + ht_), 1)
+                        p["tide"] = round(float(ht_), 1)
                 punkte.insert(a, w_)
                 a += 1
         a += 1
@@ -1307,8 +1367,8 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                     + (["The route still waits %.1f h at sea for the weather - better choose another day or harbour."
                         % see_gewartet_h] if see_gewartet_h > 0 else [])
                     + [kanal_namen[c][1]["hinweis"] for c in kanaele_benutzt]
-                    + (["No route through %s: canals need an engine." % ", ".join(v[0] for v in kanal_namen.values())]
-                       if kanal_namen and not o["motor"] else [])
+                    + (["No route through %s: canals need an engine." % ", ".join(v[0] for v in kanal_namen.values() if v[1].get("motor"))]
+                       if any(v[1].get("motor") for v in kanal_namen.values()) and not o["motor"] else [])
                     + (["Traffic separation schemes (OpenSeaMap): lanes only with the traffic or crossing at right angles, "
                         "separation zones only crossed."] if vtg_info.startswith("OpenSeaMap") else [])
                     + (["No-entry areas (OpenSeaMap) are avoided; check notices to mariners for temporary closures."]
