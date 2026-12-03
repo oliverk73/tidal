@@ -68,10 +68,12 @@ Kartenmenü „Route Planner“ → `/api/route` → `py/segel_router.py`.
   Zustand Tag + Knoten + Bug; Wendezeit 60 s, Leistung 85 %, Motor wenn Segeln < 3 kn.
 - **Boote:** ORC-Polaren (`py/orc_katalog.py`, `segel_polare.py`; 2 683 Klassen), Jollen und
   Katamarane per eigenem VPP (`jollen_polare.py`, geeicht am ILCA 7 und Yardstick).
-- **Umwelt:** Wind und Wellen Open-Meteo (Kontingent beachten, Cache 30 min), Strom aus
+- **Umwelt:** Wind aus eigenen DWD-Läufen (`py/wetter_dwd.py`, Timer alle 3 h: ICON-D2, ICON-EU), Wellen DWD CWAM/EWAM;
+  Open-Meteo nur außerhalb Europas, jenseits 120 h oder bei zu alten Läufen (Kontingent, Cache 30 min). Strom aus
   `tpxo_strom_karte`, Tiefe EMODnet (`segel_tiefe.py`) plus Tide und Windstau (`segel_tide.py`),
   Land aus OSM-Landpolygonen (`segel_land.py`) und Flussflächen hinter der Küstenlinie
   (`segel_fluesse.py`), Verkehrstrennungsgebiete (`segel_tss.py`), Häfen für Nachtstopps
   (`segel_haefen.py`, 32 802 Liegeplätze).
 - **Optionen:** Nachtfahrt vermeiden, Mehrtagestörns bis 1 000 km / 168 h, Warten auf Wasser.
+- **Testserie:** `py/routing_test.py` (~40 Routen, automatische Prüfung; `--stand YYYYMMDDHH` für festes Wetter).
 - Daten unter `quellen/routing/`.

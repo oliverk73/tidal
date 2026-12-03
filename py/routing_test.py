@@ -21,7 +21,10 @@ Pruefungen je Route (Fehler = F, Warnung = W):
 
 Ergebnis: quellen/routing/tests/<lauf>/ mit je Fall <name>.json (ganze Route, fuer die Karte), bericht.json, bericht.txt;
 Vergleich mit dem vorigen Lauf (Dauer > 10 % anders) nur aussagekraeftig bei gleicher Abfahrt und Vorhersage.
-Open-Meteo: 10 000 Gitterpunkte/Tag frei -> Pausen zwischen den Faellen; Cache 30 min in quellen/routing/om_cache.
+Wetter seit 3.12.2026 aus eigenen DWD-Laeufen (py/wetter_dwd.py), Open-Meteo nur ausserhalb/als Reserve (10 000
+Gitterpunkte/Tag frei -> Pausen; Cache 30 min). Reproduzierbar: --stand YYYYMMDDHH (Laeufe werden aufbewahrt).
+    python3 py/routing_test.py --stand 2026120300 --pause 2      # festes Wetter, Vergleich mit Vorlauf aussagekraeftig
+    python3 py/routing_test.py --wetter openmeteo                # alter Weg zum Vergleich
 """
 import argparse
 import datetime as dt
@@ -228,9 +231,25 @@ def main():
     ap.add_argument("--nur", default="")
     ap.add_argument("--t0", default="")
     ap.add_argument("--pause", type=float, default=20.0)
+    ap.add_argument("--stand", default="", help="YYYYMMDDHH: festes Wetter (je Modell neuester DWD-Lauf <= Stand), "
+                                                "Laeufe werden in behalten.txt eingetragen; Abfahrt dann Stand + 6 h")
+    ap.add_argument("--wetter", default="dwd", choices=["dwd", "openmeteo"])
     a = ap.parse_args()
+    os.environ["SEGEL_WETTER"] = a.wetter
+    if a.stand:
+        import wetter_dwd
+        os.environ["SEGEL_WETTER_STAND"] = a.stand
+        beh = os.path.join(wetter_dwd.ORDNER, "behalten.txt")
+        alt_ = set(open(beh).read().split("\n")) if os.path.exists(beh) else set()
+        with open(beh, "a") as f:
+            for m in wetter_dwd.MODELLE:
+                l_ = wetter_dwd._lauf_fuer(m)
+                if l_ and "%s %s" % (m, l_) not in alt_:
+                    f.write("%s %s\n" % (m, l_))
     if a.t0:
         t0 = dt.datetime.fromisoformat(a.t0).replace(tzinfo=dt.timezone.utc)
+    elif a.stand:
+        t0 = dt.datetime.strptime(a.stand, "%Y%m%d%H").replace(tzinfo=dt.timezone.utc) + dt.timedelta(hours=6)
     else:
         t0 = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=1)).replace(hour=6, minute=0, second=0, microsecond=0)
     nur = [x for x in a.nur.split(",") if x]
@@ -240,9 +259,12 @@ def main():
     os.makedirs(ziel, exist_ok=True)
     vorige = sorted(d for d in glob.glob(os.path.join(ORDNER, "*", "bericht.json")) if not d.startswith(ziel))
     alt = {}
-    if vorige:
-        with open(vorige[-1]) as f:
-            alt = {x["name"]: x for x in json.load(f)["faelle"]}
+    for vp in reversed(vorige):                     # Vergleich nur mit gleichem Wetter (Stand und Quelle)
+        with open(vp) as f:
+            vb = json.load(f)
+        if vb.get("stand", "") == a.stand and vb.get("wetter", "openmeteo") == a.wetter:
+            alt = {x["name"]: x for x in vb["faelle"]}
+            break
     print("Lauf %s, Abfahrt %s UTC, %d Fälle" % (lauf, t0.strftime("%Y-%m-%d %H:%M"), len(faelle)), flush=True)
     erg = []
     for n_, (name, start, ende, boot, opt, erw) in enumerate(faelle):
@@ -264,7 +286,7 @@ def main():
                 F.append("erwartung sollte scheitern, rechnet aber")
             e.update(status="ok", F=F, W=W, mess=mess, dauer_h=r["dauer_h"], fahrt_h=r["fahrt_h"], strecke_sm=r["strecke_sm"],
                      luftlinie_sm=r["luftlinie_sm"], motor_h=r["motor_h"], warten_h=r["warten_h"], wenden=r["wenden"],
-                     hinweise=r["hinweise"])
+                     hinweise=r["hinweise"], wind=r["quellen"]["wind"], wellen=r["quellen"]["wellen"])
             with open(os.path.join(ziel, name + ".json"), "w") as f:
                 json.dump(r, f, ensure_ascii=False)
             if name in alt and alt[name].get("dauer_h") and abs(r["dauer_h"] / alt[name]["dauer_h"] - 1) > 0.10:
@@ -283,10 +305,12 @@ def main():
         for x in e["W"]:
             print("    W " + x, flush=True)
         with open(os.path.join(ziel, "bericht.json"), "w") as f:
-            json.dump({"lauf": lauf, "t0": t0.isoformat(), "faelle": erg}, f, ensure_ascii=False, indent=1)
+            json.dump({"lauf": lauf, "t0": t0.isoformat(), "wetter": a.wetter, "stand": a.stand, "faelle": erg}, f,
+                  ensure_ascii=False, indent=1)
     nF = sum(1 for e in erg if e["F"])
     nW = sum(1 for e in erg if e["W"] and not e["F"])
-    zeilen = ["Lauf %s, Abfahrt %s UTC: %d Fälle, %d mit Fehlern, %d nur Warnungen" % (lauf, t0.isoformat(), len(erg), nF, nW), ""]
+    zeilen = ["Lauf %s, Abfahrt %s UTC, Wetter %s%s: %d Fälle, %d mit Fehlern, %d nur Warnungen"
+              % (lauf, t0.isoformat(), a.wetter, " Stand " + a.stand if a.stand else "", len(erg), nF, nW), ""]
     for e in erg:
         zeilen.append("%-36s %s" % (e["name"], "FEHLER" if e["F"] else ("warn" if e["W"] else "ok")))
         zeilen += ["    F " + x.splitlines()[0] for x in e["F"]] + ["    W " + x for x in e["W"]]

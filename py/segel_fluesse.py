@@ -148,6 +148,66 @@ def _kachel(i, j):
     return _K[(i, j)]
 
 
+ISO_KM = 0.04
+
+
+def isoliert(i, j):
+    """Indizes der Aussenringe der Kachel, deren Wasserflaeche ganz in der Kachel liegt und nirgends ans Meer stoesst
+    (40-m-Raster). 3.12.2026: ein Becken 100 m neben der Kieler Foerde war fuer den Router ein Trittstein, die Route lief
+    3,6 km ueber Land; auf dem Routerraster (0,7 km) sieht man den Abstand nicht. Zwischengespeichert in
+    <kachel>.iso.json (an die mtime der Kachel gebunden)."""
+    pfad = _datei(i, j)
+    K = _kachel(i, j)
+    if not K or not os.path.exists(pfad):
+        return set()
+    cache = pfad[:-5] + '.iso.json'
+    mt = os.path.getmtime(pfad)
+    if os.path.exists(cache):
+        try:
+            c = json.load(open(cache))
+            if c.get('mtime') == mt:
+                return set(c['ringe'])
+        except (ValueError, KeyError):
+            pass
+    import segel_land
+    from scipy import ndimage
+    s, w = i / 2, j / 2
+    n, e = s + 0.5, w + 0.5
+    ny = int(math.ceil(0.5 * 111.2 / ISO_KM))
+    nx = int(math.ceil(0.5 * 111.2 * math.cos(math.radians(s + 0.25)) / ISO_KM))
+    land = segel_land.raster(s, n, w, e, ny, nx)
+    img = Image.new('1', (nx, ny), 0)
+    dr = ImageDraw.Draw(img)
+    sx, sy = nx / (e - w), ny / (n - s)
+    for aussen in (True, False):
+        for g, a in K:
+            if a == aussen:
+                dr.polygon(list(zip(((g[:, 0] - w) * sx).tolist(), ((n - g[:, 1]) * sy).tolist())), fill=1 if a else 0,
+                           outline=1 if a else None)
+    m = np.array(img, dtype=bool) & land                    # nur Wasser hinter der Kuestenlinie zaehlt
+    teile, anz = ndimage.label(m, structure=np.ones((3, 3), bool))
+    weg = set()
+    if anz:
+        rand = np.zeros_like(m)
+        rand[[0, -1], :] = True
+        rand[:, [0, -1]] = True
+        meer = ndimage.binary_dilation(~land, structure=np.ones((3, 3), bool))
+        behalten = set(np.unique(teile[(rand | meer) & m]).tolist())
+        frei = {k for k in range(1, anz + 1) if k not in behalten}
+        if frei:
+            fmax = ndimage.maximum_filter(teile, size=3)
+            for r_, (g, a) in enumerate(K):
+                if not a:
+                    continue
+                ii = np.clip(((n - g[:, 1]) * sy).astype(int), 0, ny - 1)
+                jj = np.clip(((g[:, 0] - w) * sx).astype(int), 0, nx - 1)
+                lab = set(fmax[ii, jj].tolist()) - {0}
+                if lab and lab <= frei:
+                    weg.add(r_)
+    json.dump({'mtime': mt, 'ringe': sorted(weg)}, open(cache, 'w'))
+    return weg
+
+
 def raster(sued, nord, west, ost, ny, nx, min_px=0):
     """True = Flusswasser laut OSM (nur gespeicherte Kacheln). Pixelmitte wie segel_land.raster.
     min_px > 0 (23.11.2026, Nord-Ostsee-Kanal ~100 m breit, Routerknoten ~1 km): schmale Stellen (schmaler als min_px
@@ -162,9 +222,10 @@ def raster(sued, nord, west, ost, ny, nx, min_px=0):
             if not K:
                 continue
             gefunden = True
+            iso = isoliert(i, j)
             for aussen in (True, False):              # erst Flaechen, dann Inseln darin ausschneiden
-                for g, a in K:
-                    if a != aussen:
+                for r_, (g, a) in enumerate(K):
+                    if a != aussen or r_ in iso:
                         continue
                     px = list(zip(((g[:, 0] - west) * sx).tolist(), ((nord - g[:, 1]) * sy).tolist()))
                     dr.polygon(px, fill=1 if a else 0, outline=1 if a else None)

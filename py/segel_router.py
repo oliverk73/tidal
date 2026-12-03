@@ -9,7 +9,8 @@ Steuerbord/Backbord); Bugwechsel kostet die Wendezeit. Je Kante:
   - Wind relativ zum Wasser (Wind - Strom) -> TWA/TWS -> Polare x Leistungsfaktor x Wellenabzug = Fahrt durchs Wasser
   - Vorhaltewinkel gegen den Querstrom, Fahrt ueber Grund = Fahrt laengs + Strom laengs
   - Motor (wahlweise), wenn Segeln langsamer als die Schwelle waere
-Daten: Wind Open-Meteo (best_match: ICON-D2/AROME/HARMONIE usw. je Gebiet, stuendlich), Wellen Open-Meteo Marine,
+Daten: Wind seit 3.12.2026 eigene DWD-Modelle (py/wetter_dwd.py: ICON-D2, ICON-EU; sonst Open-Meteo best_match), Wellen DWD
+CWAM/EWAM (sonst Open-Meteo Marine),
 Strom tpxo_strom_karte.feld (TPXO10 + feine Modelle) stuendlich, Land OSM (segel_land).
 Tiefe: EMODnet (Europa) auf Seekartennull, Tiefgang aus dem ORC-Zertifikat + Reserve.
 Tide bei der Tiefe seit 21.11.2026 (py/segel_tide.py: Pegel im Bestand, auf LAT bezogen).
@@ -43,6 +44,7 @@ import segel_tide  # noqa: E402
 import segel_tss  # noqa: E402
 import segel_sperr  # noqa: E402
 import segel_polare  # noqa: E402
+import wetter_dwd  # noqa: E402
 
 KN = 1.852                    # km je sm
 OM_CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "quellen", "routing", "om_cache")
@@ -150,30 +152,97 @@ def _auf_knoten(feld, la_src, lo_src, LAT, LON):
     return np.stack([ndimage.map_coordinates(feld[k], [yi, xi], order=1, mode="nearest") for k in range(feld.shape[0])])
 
 
-def _wind(s, n, w, e, zeiten, LAT, LON):
+def _om_wind(s, n, w, e, zeiten, LAT, LON):
     la, lo = _om_gitter(s, n, w, e)
     z, d = _om_abruf("https://api.open-meteo.com/v1/forecast", la, lo, ["wind_speed_10m", "wind_direction_10m"],
                      zeiten[0], zeiten[-1], dict(wind_speed_unit="kn", models="best_match"))
     if len(z) < len(zeiten):
         raise Fehler("Wind forecast only reaches %s UTC" % dt.datetime.fromtimestamp(z[-1], dt.timezone.utc).strftime("%d.%m. %H:%M"))
-    sp, ri = d["wind_speed_10m"], np.radians(d["wind_direction_10m"])
+    sp, ri = d["wind_speed_10m"][:len(zeiten)], np.radians(d["wind_direction_10m"][:len(zeiten)])
     ue, vn = -sp * np.sin(ri), -sp * np.cos(ri)                    # Windrichtung = woher -> Vektor wohin
     return _auf_knoten(ue, la, lo, LAT, LON), _auf_knoten(vn, la, lo, LAT, LON)
 
 
-def _wellen(s, n, w, e, zeiten, LAT, LON):
+def _om_wellen(s, n, w, e, zeiten, LAT, LON):
     la, lo = _om_gitter(s, n, w, e, max_pkt=7)
-    try:
-        z, d = _om_abruf("https://marine-api.open-meteo.com/v1/marine", la, lo, ["wave_height", "wave_direction"],
-                         zeiten[0], zeiten[-1], {})
-    except Exception:                                              # noqa: BLE001 - ohne Wellen weiterrechnen
-        return None, None
-    hs, ri = d["wave_height"], np.radians(d["wave_direction"])
+    z, d = _om_abruf("https://marine-api.open-meteo.com/v1/marine", la, lo, ["wave_height", "wave_direction"],
+                     zeiten[0], zeiten[-1], {})
+    hs, ri = d["wave_height"][:len(zeiten)], np.radians(d["wave_direction"][:len(zeiten)])
     # Richtung als Vektor mitteln (nicht ueber 360/0 springen)
     hs_k = _auf_knoten(hs, la, lo, LAT, LON)
     se = _auf_knoten(np.where(np.isfinite(ri), np.sin(ri), np.nan), la, lo, LAT, LON)
     cn = _auf_knoten(np.where(np.isfinite(ri), np.cos(ri), np.nan), la, lo, LAT, LON)
     return np.clip(hs_k, 0, None), np.degrees(np.arctan2(se, cn)) % 360
+
+
+def _lokal_an():
+    return os.environ.get("SEGEL_WETTER", "dwd") != "openmeteo"
+
+
+def _luecken(fehlt):
+    """Zusammenhaengende Bereiche (a, b) mit fehlt=True."""
+    aus, a = [], None
+    for k, x in enumerate(list(fehlt) + [False]):
+        if x and a is None:
+            a = k
+        elif not x and a is not None:
+            aus.append((a, k))
+            a = None
+    return aus
+
+
+def _wind(s, n, w, e, zeiten, LAT, LON):
+    """3.12.2026: zuerst eigene DWD-Modelle (py/wetter_dwd.py: ICON-D2, ICON-EU), Open-Meteo nur fuer Stunden/Gebiete
+    ohne lokales Modell (ausserhalb Europas, jenseits 120 h, Download fehlt). -> (ue, vn, Quellentext)."""
+    zeiten = np.asarray(zeiten, float)
+    if _lokal_an():
+        U, V, fehlt, info = wetter_dwd.wind(s, n, w, e, zeiten, LAT, LON)
+    else:
+        U = V = None
+        fehlt, info = np.ones(len(zeiten), bool), []
+    if fehlt.all():
+        U, V = _om_wind(s, n, w, e, zeiten, LAT, LON)
+        return U, V, "Open-Meteo best_match (regional models, hourly)"
+    for a, b in _luecken(fehlt):
+        try:
+            u_, v_ = _om_wind(s, n, w, e, zeiten[a:b], LAT, LON)
+        except Fehler:
+            if a == 0 or b < len(zeiten):
+                raise
+            # Ende des Zeitfensters jenseits der lokalen Vorhersage und Open-Meteo nicht erreichbar (3.12.2026 Goeta
+            # kanal: Fenster 168 h, ICON-EU 120 h, Open-Meteo-Tageslimit): letzten Wind halten statt abbrechen
+            U[a:b], V[a:b] = U[a - 1], V[a - 1]
+            info.append("after %s UTC wind held constant (no forecast available)"
+                        % dt.datetime.fromtimestamp(zeiten[a - 1], dt.timezone.utc).strftime("%d.%m. %H:%M"))
+            continue
+        U[a:b], V[a:b] = u_, v_
+        info.append("Open-Meteo best_match (%d h)" % (b - a))
+    return U, V, "; ".join(info)
+
+
+def _wellen(s, n, w, e, zeiten, LAT, LON):
+    """Zuerst DWD CWAM/EWAM (py/wetter_dwd.py), sonst Open-Meteo Marine; ohne beides keine Wellen. -> (hs, ri, Text)."""
+    zeiten = np.asarray(zeiten, float)
+    if _lokal_an():
+        HS, RI, fehlt, info = wetter_dwd.wellen(s, n, w, e, zeiten, LAT, LON)
+    else:
+        HS = RI = None
+        fehlt, info = np.ones(len(zeiten), bool), []
+    if fehlt.all():
+        try:
+            hs, ri = _om_wellen(s, n, w, e, zeiten, LAT, LON)
+            return hs, ri, "Open-Meteo Marine"
+        except Exception:                                          # noqa: BLE001 - ohne Wellen weiterrechnen
+            return None, None, "none (wave forecast unavailable)"
+    for a, b in _luecken(fehlt):
+        try:
+            hs, ri = _om_wellen(s, n, w, e, zeiten[a:b], LAT, LON)
+            HS[a:b], RI[a:b] = hs, ri
+            info.append("Open-Meteo Marine (%d h)" % (b - a))
+        except Exception:                                          # noqa: BLE001
+            HS[a:b], RI[a:b] = 0.0, 0.0
+            info.append("no waves for %d h" % (b - a))
+    return np.clip(HS, 0, None), RI, "; ".join(info)
 
 
 def sonnenhoehe(la, lo, t):
@@ -269,7 +338,7 @@ def _fluesse(s, n, w, e, ny, nx, land):
     ~3 Feinpixel verbreitert (fuer den NOK, 23.11.): Graeben und Marschbaeche der Elbmarsch wurden ~600 m breite
     Wasserwege, Hamburg -> Cuxhaven lief quer ueber Land (Haseldorfer Marsch), Kiel -> Brunsbuettel 13 km neben dem
     Kanal. Kanaele kommen seither ueber segel_kanaele (Mittellinie), die Verbreiterung wird nicht mehr gebraucht."""
-    return _fluss_naht(segel_fluesse.raster(s, n, w, e, ny, nx), land)
+    return _fluss_naht(segel_fluesse.raster(s, n, w, e, ny, nx), land)   # isolierte Becken: segel_fluesse.isoliert
 
 
 def _durchs_wasser(punkte, h=0.5):
@@ -762,8 +831,8 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         f_wind = ex.submit(_wind, s, n, w, e, zeiten, LAT2, LON2)
         f_welle = ex.submit(_wellen, s, n, w, e, zeiten, LAT2, LON2)
         f_strom = ex.submit(_strom, s, n, w, e, zeiten, LAT2, LON2, o["ozean"])
-        WU, WV = f_wind.result()
-        HS, WD = f_welle.result()
+        WU, WV, wind_info = f_wind.result()
+        HS, WD, wellen_info = f_welle.result()
         CU, CV = f_strom.result()
     t_um = time.time() - t_um
     if HS is None:
@@ -1351,7 +1420,7 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         "abfahrt": next((q["t"] for q in punkte if q["modus"] not in ("nacht", "warten")), punkte[0]["t"]),
         "punkte": punkte, "abschnitte": abschnitte,
         "gitter": {"km": round(h, 3), "nx": nx, "ny": ny, "s": s, "n": n, "w": w, "e": e},
-        "quellen": {"wind": "Open-Meteo best_match (regional models, hourly)", "wellen": "Open-Meteo Marine",
+        "quellen": {"wind": wind_info, "wellen": wellen_info,
                     "strom": "Tidal current layer (TPXO10 + fine models)" + (" + Copernicus GLO12 ocean current" if o["ozean"] else ""),
                     "land": "OpenStreetMap land polygons", "fluesse": fluss_info, "tiefe": tiefe_info, "windstau": stau_info, "vtg": vtg_info, "sperr": sperr_info, "polare": P.info()["quelle"]},
         "hinweise": ((["Depth = EMODnet (LAT) + predicted tide from nearby gauges at the time of passage"
@@ -1362,6 +1431,9 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                     + ([("Rivers behind the coastline: depth from SHOM survey models where available, elsewhere "
                          "unknown; keep to the buoyed fairway.") if "SHOM" in fluss_info else
                         "Rivers behind the coastline: depth unknown; keep to the buoyed fairway."] if fluss_info != "off" else [])
+                    + (["Wind forecast ends during the planning window (%s); later hours use the last forecast wind - "
+                        "recalculate when newer forecasts are available." % wind_info.split("; ")[-1]]
+                       if "held constant" in wind_info else [])
                     + (["Departure delayed by %.1f h to wait for wind/waves below your limits (%.0f kn / %.1f m)."
                         % ((t_ab - t0) / 3600.0, max_wind, max_welle)] if t_ab > t0 else [])
                     + (["The route still waits %.1f h at sea for the weather - better choose another day or harbour."
