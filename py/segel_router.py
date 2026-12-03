@@ -614,6 +614,10 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         if _ks <= n and _kn >= s and _kw <= e and _ke >= w:
             fahr_h += _rg.get("warte_h", 0.0) + (_rg.get("laenge_km") or 0.0) / KN / min(_rg.get("max_kn") or 5.0, 5.0) * (
                 3.0 if _rg.get("nur_tag") else 1.0)
+    if o["tide"] and o["tiefe"]:
+        # 3.12.2026 Lymington ab 18 UTC: Niedrigwasser + negativer Windstau, Ausfahrt erst beim naechsten Hochwasser
+        # (~13 h spaeter); das 12-h-Fenster endete vorher -> "No route found". Eine ganze Tide Wartezeit einplanen.
+        fahr_h += 12.5
     if nm:
         lo0 = (lo_a + lo_b) / 2
         hell = [sonnenhoehe(la0, lo0, t0 + 600.0 * q) >= DAEMMERUNG for q in range(144)]
@@ -1003,7 +1007,7 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
         wende_s = wende_h * 3600.0
         t_dij = time.time()
         beste = (np.inf, None)
-        gewartet = set()                                                   # Knoten, an denen schon auf Wasser gewartet wurde
+        gewartet = {}                                                      # Knoten -> (Anzahl Wartezeiten auf Wasser, bis wann)
         kanal_nacht = set()
         gewartet_w = set()                                                 # ... auf Wetter (Wind/Welle unter der Grenze)
 
@@ -1072,8 +1076,10 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                 zu = tidal[:, i, j] & (kante_grund[:, i, j] > ht - brauch)
                 sog = np.where(zu, -1.0, sog)
                 # Warten auf Wasser (21.11.2026): naechster Zeitpunkt (10-min-Schritte), zu dem eine gesperrte Kante frei wird
-                if zu.any() and z not in gewartet:
-                    gewartet.add(z)
+                # 3.12.2026 (Lymington -> Yarmouth ohne Motor): nur EINE Wartezeit je Knoten, bis zur ersten frei werdenden
+                # Kante - war das eine nutzlose, sass das Boot fest. Jetzt erneut warten (bis zur naechsten), hoechstens 12x.
+                n_w, bis_w = gewartet.get(z, (0, -1.0))
+                if zu.any() and n_w < 12 and t >= bis_w:
                     tt = t + 600.0 * np.arange(1, int((t_ende - t) / 600))
                     if len(tt):
                         xx = (tt - T0) / 3600.0
@@ -1085,7 +1091,10 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                             # „Nachtfahrt vermeiden“: ausserhalb eines Liegeplatzes nicht ueber Nacht auf Wasser warten
                             if not (nm and k not in liege and any(sonnenhoehe(float(LAT[i]), float(LON[j]), x_) < DAEMMERUNG
                                                                   for x_ in np.arange(t, tw + 1, 1800.0))):
+                                gewartet[z] = (n_w + 1, tw)
                                 heapq.heappush(heap, (tw, -z - 1))
+                            else:
+                                gewartet[z] = (12, tw)
             # Warten auf Wetter (23.11.2026, Roscoff -> Lorient: 2,8-3,1 m Welle bis 25.11. mittags, danach < 2,5 m -> vorher
             # "No route found"): Wind/Welle hier ueber der Grenze -> erste volle Stunde, ab der es zwei Stunden lang passt
             if (see_warten or k == ia * nx + ja or k in liege) and z not in gewartet_w and (
@@ -1108,7 +1117,9 @@ def route(start, ziel, t0, boot=segel_polare.STANDARD, **opt):
                 nach_t = tag_zone[np.clip(k + versatz, 0, N - 1)]
                 if (tag_zone[k] or nach_t.any()) and sonnenhoehe(float(LAT[i]), float(LON[j]), t) < DAEMMERUNG:
                     mog &= ~nach_t                                    # nachts nicht in den/im Kanal fahren
-                    if tag_zone[k] and z not in kanal_nacht:          # im Kanal bis zum Morgen liegen
+                    # im Kanal bis zum Morgen liegen - und davor (3.12.2026 Strande -> Bremerhaven ab 18 UTC: vor Holtenau
+                    # nachts weder hinein noch warten -> "No route found"; man wartet im Vorhafen auf den Morgen)
+                    if (tag_zone[k] or nach_t.any()) and z not in kanal_nacht:
                         kanal_nacht.add(z)
                         tm = morgen(float(LAT[i]), float(LON[j]), t)
                         if tm is not None and tm < t_ende:

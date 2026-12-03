@@ -79,7 +79,7 @@ FAELLE = [
     ("royan_bordeaux_gironde", (45.620, -1.030), (44.860, -0.550), "bavaria-37", {}, {}),
     # --- Aermelkanal / Bretagne / Irische See
     ("lymington_cowes_solent", (50.755, -1.535), (50.765, -1.297), "bavaria-37", {}, {}),
-    ("lymington_yarmouth_ohne_motor", (50.755, -1.535), (50.708, -1.500), "bavaria-37", {"motor": False}, {}),
+    ("lymington_yarmouth_ohne_motor", (50.738, -1.512), (50.708, -1.500), "bavaria-37", {"motor": False}, {}),
     ("cowes_cherbourg", (50.770, -1.300), (49.645, -1.620), "bavaria-37", {}, {}),
     ("dover_calais_vtg", (51.110, 1.330), (50.970, 1.860), "bavaria-37", {}, {}),
     ("lehavre_cowes_nacht", (49.480, 0.100), (50.770, -1.300), "bavaria-37", {"nacht_meiden": True},

@@ -26,7 +26,7 @@ Quelle ist jeweils der neueste GFS-Lauf der NOAA (alle 6 h ein neuer Lauf). Jede
 
 **Reihenfolge:** `download_wave_regional.py` erst **nach** `download_wave_forecast.py`, weil es dessen Zeitschritte übernimmt.
 
-**Wetter für den Routenplaner** (seit 3.12.2026) läuft **automatisch** alle 3 Stunden (`wetter-dwd.timer`): DWD ICON-D2 (2,2 km, 48 h) und ICON-EU (7 km, 120 h) für Wind, CWAM und EWAM für Wellen, nach `quellen/routing/wetter/` (~0,7 GB je Lauf, die zwei neuesten bleiben). Von Hand: `venv/bin/python py/wetter_dwd.py laden`, Stand: `venv/bin/python py/wetter_dwd.py stand`, Protokoll `quellen/routing/wetter/laden.log`. Außerhalb Europas, jenseits 120 h oder bei zu alten Läufen nimmt der Router Open-Meteo. Ob der Timer läuft: `systemctl --user list-timers wetter-dwd.timer`
+**Wetter für den Routenplaner** (seit 3.12.2026) läuft **automatisch** alle 3 Stunden (`wetter-dwd.timer`): DWD ICON-D2 (2,2 km, 48 h), ICON-EU (7 km, 120 h) und MET Norway MEPS (2,5 km, 66 h, Skandinavien/Ostsee) für Wind – wo zwei davon vorliegen, wird gemittelt (D2+MEPS bzw. EU+MEPS, an 60 Küstenstationen 7–12 % genauer) – CWAM und EWAM für Wellen, nach `quellen/routing/wetter/` (~0,7 GB je Lauf, die zwei neuesten bleiben). Von Hand: `venv/bin/python py/wetter_dwd.py laden`, Stand: `venv/bin/python py/wetter_dwd.py stand`, Protokoll `quellen/routing/wetter/laden.log`. Außerhalb Europas, jenseits 120 h oder bei zu alten Läufen nimmt der Router Open-Meteo. Ob der Timer läuft: `systemctl --user list-timers wetter-dwd.timer`
 
 ---
 

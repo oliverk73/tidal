@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Eigene Wetterdaten fuer den Segel-Router (3.12.2026) statt Open-Meteo: DWD Open Data (frei, keine Anmeldung).
+Eigene Wetterdaten fuer den Segel-Router (3.12.2026) statt Open-Meteo: DWD Open Data und MET Norway (frei, keine
+Anmeldung). Wind-Reihenfolge ICON-D2, MEPS, ICON-EU (MEPS: Lambert-Gitter, siehe laden_meps).
 
   Wind   ICON-D2  43,2-58,1 N, 3,9 W-20,3 O, 0,02° (2,2 km), Laeufe alle 3 h, 0-48 h stuendlich
          ICON-EU  29,5-70,5 N, 23,5 W-62,5 O, 0,0625° (~7 km), Laeufe 00/06/12/18, 0-78 h stuendlich, bis 120 h 3-stuendlich
@@ -53,8 +54,15 @@ MODELLE = {
     "ewam": dict(art="wellen", laeufe=[0, 12], schritte=list(range(0, 79)),
                  url=DWD + "/weather/maritime/wave_models/ewam/grib/{hh}/{v}/EWAM_{V}_{lauf}_{fff}.grib2.bz2",
                  var={"hs": "swh", "ri": "mwd"}, name="DWD EWAM European wave model (5 km)", max_alter_h=30),
+    # MET Norway (3.12.2026): MEPS deterministisch, Lambert-Gitter 949 x 1069, 2,5 km, Laeufe alle 3 h, 0-66 h stuendlich;
+    # Norwegen, Schweden, Finnland, ganze Ostsee, noerdliche Nordsee. OPeNDAP ohne Anmeldung (thredds.met.no).
+    # Windstaerke + Richtung (woher, geografisch Nord) statt gitterbezogener x/y-Komponenten.
+    "meps": dict(art="wind", laeufe=list(range(0, 24, 3)), schritte=list(range(0, 67)), quelle="metno",
+                 katalog="https://thredds.met.no/thredds/catalog/mepslatest/catalog.xml",
+                 url="https://thredds.met.no/thredds/dodsC/mepslatest/meps_det_2_5km_{tag}T{hh}Z.ncml",
+                 var={"u": "wind_speed", "v": "wind_direction"}, name="MET Norway MEPS (2.5 km)", max_alter_h=12),
 }
-WIND_REIHE = ["icon-d2", "icon-eu"]
+WIND_REIHE = ["icon-d2", "meps", "icon-eu"]
 WELLEN_REIHE = ["cwam", "ewam"]
 SKALA = {"u": 100.0, "v": 100.0, "hs": 100.0, "ri": 10.0}
 
@@ -120,8 +128,84 @@ def _holen(url):
     raise RuntimeError("nicht ladbar: " + url)
 
 
+def _meps_laeufe():
+    import re
+    r = requests.get(MODELLE["meps"]["katalog"], timeout=60)
+    return sorted(set(re.findall(r'meps_det_2_5km_(\d{8})T(\d{2})Z\.ncml', r.text)))
+
+
+def laden_meps(lauf=None):
+    """MEPS ueber OPeNDAP: neuester Lauf mit allen 67 Zeitschritten; Windstaerke/-richtung -> u, v (kn, geogr. Ost/Nord)."""
+    import netCDF4
+    M = MODELLE["meps"]
+    kandidaten = [(t, h) for t, h in _meps_laeufe()][::-1] if lauf is None else [(lauf[:8], lauf[8:])]
+    for tag, hh in kandidaten[:3]:
+        lauf = tag + hh
+        ziel = os.path.join(ORDNER, "meps", lauf)
+        if os.path.exists(os.path.join(ziel, "meta.json")):
+            print("meps", lauf, "schon vorhanden", flush=True)
+            return lauf
+        try:
+            ds = netCDF4.Dataset(M["url"].format(tag=tag, hh=hh))
+        except OSError as x:
+            print("meps", lauf, "nicht lesbar:", x, flush=True)
+            continue
+        nt = len(ds["time"])
+        letzt = ds["wind_speed"][nt - 1, 0, 500, 450] if nt else np.ma.masked
+        if nt < len(M["schritte"]) or np.ma.is_masked(letzt):
+            print("meps", lauf, "unvollstaendig (%d Zeitschritte)" % nt, flush=True)
+            ds.close()
+            continue
+        uhr = time.time()
+        tmp = ziel + ".tmp"
+        shutil.rmtree(tmp, ignore_errors=True)
+        os.makedirs(tmp)
+        X = ds["x"][:].astype(float)
+        Y = ds["y"][:].astype(float)
+        P = ds["projection_lambert"]
+        proj = ("+proj=lcc +lat_1=%s +lat_2=%s +lat_0=%s +lon_0=%s +R=%s +units=m +no_defs"
+                % (P.standard_parallel[0], P.standard_parallel[1], P.latitude_of_projection_origin,
+                   P.longitude_of_central_meridian, P.earth_radius))
+        meta = {"modell": "meps", "lauf": lauf, "name": M["name"], "art": "wind", "schritte": M["schritte"],
+                "gitter": "lambert", "proj": proj, "x0": float(X[0]), "dx": float(X[1] - X[0]), "nlo": len(X),
+                "y0": float(Y[0]), "dy": float(Y[1] - Y[0]), "nla": len(Y), "skala": {"u": SKALA["u"], "v": SKALA["v"]}}
+        form = (len(M["schritte"]), len(Y), len(X))
+        U = np.lib.format.open_memmap(os.path.join(tmp, "u.npy"), mode="w+", dtype=np.int16, shape=form)
+        V = np.lib.format.open_memmap(os.path.join(tmp, "v.npy"), mode="w+", dtype=np.int16, shape=form)
+        for a in range(0, form[0], 6):
+            b = min(form[0], a + 6)
+            for versuch in range(4):
+                try:
+                    sp = np.ma.filled(ds["wind_speed"][a:b, 0, :, :].astype(np.float32), np.nan)
+                    ri = np.radians(np.ma.filled(ds["wind_direction"][a:b, 0, :, :].astype(np.float32), np.nan))
+                    break
+                except (OSError, RuntimeError) as x:
+                    if versuch == 3:
+                        raise
+                    print("  meps Wiederholung", a, x, flush=True)
+                    time.sleep(20 * (versuch + 1))
+            for arr, wert in ((U, -sp * np.sin(ri) * KN), (V, -sp * np.cos(ri) * KN)):   # woher -> Vektor wohin
+                q = np.round(wert * SKALA["u"])
+                arr[a:b] = np.where(np.isfinite(q), np.clip(q, -32767, 32767), FEHLT).astype(np.int16)
+        ds.close()
+        U.flush()
+        V.flush()
+        del U, V
+        meta["geladen"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        with open(os.path.join(tmp, "meta.json"), "w") as f:
+            json.dump(meta, f)
+        os.replace(tmp, ziel)
+        print("meps %s: %d Zeitschritte in %.0f s" % (lauf, form[0], time.time() - uhr), flush=True)
+        aufraeumen("meps")
+        return lauf
+    print("meps: kein vollstaendiger Lauf", flush=True)
+    return None
+
+
 def laden_modell(m, lauf=None):
     M = MODELLE[m]
+    if M.get("quelle") == "metno":
+        return laden_meps(lauf)
     lauf = lauf or neuester_lauf(m)
     if lauf is None:
         print(m, "kein vollstaendiger Lauf gefunden", flush=True)
@@ -212,8 +296,9 @@ def _meta(m, lauf):
     return _META[k]
 
 
-def _auf_knoten(feld, la_src, lo_src, LAT, LON):
-    """(T, nla, nlo) -> (T, ny, nx) bilinear; fehlende Werte (Land bei Wellen) vorher naechstwertig fuellen."""
+def _auf_knoten(feld, yi, xi):
+    """(T, nla, nlo) -> Werte an den (gebrochenen) Gitterindizes yi, xi, bilinear; fehlende Werte (Land bei Wellen)
+    vorher naechstwertig fuellen."""
     feld = feld.copy()
     for k in range(feld.shape[0]):
         f = feld[k]
@@ -223,9 +308,21 @@ def _auf_knoten(feld, la_src, lo_src, LAT, LON):
         elif m.any():
             idx = ndimage.distance_transform_edt(m, return_distances=False, return_indices=True)
             feld[k] = f[tuple(idx)]
-    yi = (LAT - la_src[0]) / (la_src[1] - la_src[0])
-    xi = (LON - lo_src[0]) / (lo_src[1] - lo_src[0])
     return np.stack([ndimage.map_coordinates(feld[k], [yi, xi], order=1, mode="nearest") for k in range(feld.shape[0])])
+
+
+_TRANS = {}
+
+
+def _indizes(M, LAT, LON):
+    """Gebrochene Gitterindizes (Zeile, Spalte) der Punkte LAT/LON im Modellgitter (regulaer oder Lambert)."""
+    if M.get("gitter") == "lambert":
+        if M["proj"] not in _TRANS:
+            from pyproj import Transformer
+            _TRANS[M["proj"]] = Transformer.from_crs("EPSG:4326", M["proj"], always_xy=True)
+        X, Y = _TRANS[M["proj"]].transform(np.asarray(LON, float), np.asarray(LAT, float))
+        return (Y - M["y0"]) / M["dy"], (X - M["x0"]) / M["dx"]
+    return (LAT - M["la0"]) / M["dla"], (LON - M["lo0"]) / M["dlo"]
 
 
 def _modell_felder(m, s, n, w, e, zeiten, LAT, LON, variablen, offen):
@@ -235,9 +332,8 @@ def _modell_felder(m, s, n, w, e, zeiten, LAT, LON, variablen, offen):
     if lauf is None:
         return None
     M = _meta(m, lauf)
-    la_end = M["la0"] + (M["nla"] - 1) * M["dla"]
-    lo_end = M["lo0"] + (M["nlo"] - 1) * M["dlo"]
-    if s < M["la0"] or n > la_end or w < M["lo0"] or e > lo_end:
+    yi, xi = _indizes(M, LAT, LON)                         # Abdeckung an den Knoten selbst (auch Lambert-Gitter)
+    if yi.min() < 0 or xi.min() < 0 or yi.max() > M["nla"] - 1 or xi.max() > M["nlo"] - 1:
         return None
     t_lauf = dt.datetime.strptime(lauf, "%Y%m%d%H").replace(tzinfo=dt.timezone.utc).timestamp()
     # zu alter Lauf (3.12.2026: DWD-Server ohne ICON-D2 06-12 UTC, lokal nur 03 UTC) -> lieber Open-Meteo (frischer);
@@ -249,12 +345,11 @@ def _modell_felder(m, s, n, w, e, zeiten, LAT, LON, variablen, offen):
     if not abgedeckt.any():
         return None
     # Fenster (mit 2 Zellen Rand)
-    i0 = max(0, int(np.floor((s - M["la0"]) / M["dla"])) - 2)
-    i1 = min(M["nla"], int(np.ceil((n - M["la0"]) / M["dla"])) + 3)
-    j0 = max(0, int(np.floor((w - M["lo0"]) / M["dlo"])) - 2)
-    j1 = min(M["nlo"], int(np.ceil((e - M["lo0"]) / M["dlo"])) + 3)
-    la_src = M["la0"] + M["dla"] * np.arange(i0, i1)
-    lo_src = M["lo0"] + M["dlo"] * np.arange(j0, j1)
+    i0 = max(0, int(np.floor(yi.min())) - 2)
+    i1 = min(M["nla"], int(np.ceil(yi.max())) + 3)
+    j0 = max(0, int(np.floor(xi.min())) - 2)
+    j1 = min(M["nlo"], int(np.ceil(xi.max())) + 3)
+    yi, xi = yi - i0, xi - j0
     zt = zeiten[abgedeckt]
     k = np.clip(np.searchsorted(st, zt, side="right") - 1, 0, len(st) - 2)
     f = ((zt - st[k]) / (st[k + 1] - st[k])).astype(np.float32)
@@ -279,11 +374,11 @@ def _modell_felder(m, s, n, w, e, zeiten, LAT, LON, variablen, offen):
             fb = f[:, None, None]
             sn = np.sin(r0) * (1 - fb) + np.sin(r1) * fb
             cs = np.cos(r0) * (1 - fb) + np.cos(r1) * fb
-            S_ = _auf_knoten(sn, la_src, lo_src, LAT, LON)
-            C_ = _auf_knoten(cs, la_src, lo_src, LAT, LON)
+            S_ = _auf_knoten(sn, yi, xi)
+            C_ = _auf_knoten(cs, yi, xi)
             knoten = np.degrees(np.arctan2(S_, C_)) % 360
         else:
-            knoten = _auf_knoten(quelle, la_src, lo_src, LAT, LON)
+            knoten = _auf_knoten(quelle, yi, xi)
         voll = np.full((len(zeiten),) + LAT.shape, np.nan, np.float32)
         voll[abgedeckt] = knoten
         aus[v] = voll
@@ -313,10 +408,52 @@ def _fuellen(reihe, s, n, w, e, zeiten, LAT, LON, variablen):
     return erg, offen, info
 
 
+# Modellmittel (3.12.2026, py/modell_vergleich_segeln.py, Juni-Sep. 2026, 60 Kuestenstationen Nord-/Ostsee, Median MAE):
+# im ICON-D2-Gebiet D2 2,09 / MEPS 2,20 / Mittel D2+MEPS 1,95 kn; ausserhalb EU 2,33 / MEPS 2,28 / Mittel EU+MEPS 2,01 kn.
+# Nur diese gepruefteten Paare werden gemittelt (Staerke gemittelt, Richtung als Vektor), sonst Rangfolge WIND_REIHE.
+WIND_PAARE = [("icon-d2", "meps"), ("icon-eu", "meps")]
+
+
+def _mittel(u1, v1, u2, v2):
+    sp = (np.hypot(u1, v1) + np.hypot(u2, v2)) / 2
+    um, vm = (u1 + u2) / 2, (v1 + v2) / 2
+    nm = np.hypot(um, vm)
+    f = np.where(nm > 0.01, sp / np.maximum(nm, 0.01), 0.0)
+    return um * f, vm * f
+
+
 def wind(s, n, w, e, zeiten, LAT, LON):
     """-> (ue, vn) in kn (Vektor wohin), (T, ny, nx), NaN in Stunden ohne lokales Modell; fehlt bool[T]; Infotexte."""
-    erg, offen, info = _fuellen(WIND_REIHE, s, n, w, e, zeiten, LAT, LON, ["u", "v"])
-    return erg["u"], erg["v"], offen, info
+    zeiten = np.asarray(zeiten, float)
+    alle = np.ones(len(zeiten), bool)
+    F = {}
+    for m in WIND_REIHE:
+        try:
+            r = _modell_felder(m, s, n, w, e, zeiten, LAT, LON, ["u", "v"], alle)
+        except (OSError, ValueError, KeyError) as x:                 # unvollstaendige Ablage -> ohne dieses Modell
+            print("wetter_dwd", m, x, file=sys.stderr)
+            r = None
+        if r is not None:
+            F[m] = r
+    U = np.full((len(zeiten),) + LAT.shape, np.nan, np.float32)
+    V = np.full_like(U, np.nan)
+    offen = np.ones(len(zeiten), bool)
+    info = []
+    for a, b in WIND_PAARE:
+        if a in F and b in F:
+            beide = offen & F[a][1] & F[b][1]
+            if beide.any():
+                U[beide], V[beide] = _mittel(F[a][0]["u"][beide], F[a][0]["v"][beide], F[b][0]["u"][beide], F[b][0]["v"][beide])
+                offen &= ~beide
+                info.append("mean of %s and %s (%d h)" % (F[a][2], F[b][2], int(beide.sum())))
+    for m in WIND_REIHE:
+        if m in F:
+            nur = offen & F[m][1]
+            if nur.any():
+                U[nur], V[nur] = F[m][0]["u"][nur], F[m][0]["v"][nur]
+                offen &= ~nur
+                info.append("%s (%d h)" % (F[m][2], int(nur.sum())))
+    return U, V, offen, info
 
 
 def wellen(s, n, w, e, zeiten, LAT, LON):
