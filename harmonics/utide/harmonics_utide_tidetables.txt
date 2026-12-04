@@ -803985,7 +803985,7 @@ x 0 0
 x 0 0
 x 0 0
 #
-# Tuxekan (0.5 mi S), Alaska
+# Tuxekan (Tuxekan Narrows), Alaska
 # BEGIN HOT COMMENTS
 # country: United States
 # source: NOAA CO-OPS tide predictions (station 9450817), high/low waters 2025-2026
@@ -803998,7 +803998,7 @@ x 0 0
 # province: Alaska
 # note: 20261121 Scheitelfit an NOAA 9450817 (Nebenort) HW/NW 2025-2026 (0.4 cm / 1 min, Probe 1.1 cm); fuellt Luecke (naechster Satz > 15 km, CHS > 10 km)
 # note: py/luecken_amtlich.py
-Tuxekan (0.5 mi S), Alaska
+Tuxekan (Tuxekan Narrows), Alaska
 +00:00 :America/Anchorage
 1.7386 meters
 J1              0.0273  271.38
@@ -811871,7 +811871,7 @@ x 0 0
 # note: 20261121 Scheitelfit an NOAA TWC2321 (Nebenort) HW/NW 2025-2026 (0.4 cm / 7 min, Probe 1.0 cm); fuellt Luecke (naechster Satz > 15 km, CHS > 10 km)
 # note: py/luecken_amtlich.py
 Etienne Bay, Alaska
-+00:00 :America/Anchorage
++00:00 :America/Adak
 0.6758 meters
 J1              0.0212  320.65
 K1              0.3670  322.80
@@ -813017,11 +813017,12 @@ x 0 0
 # datum: Chart Datum
 # confidence: 7
 # !units: meters
-# !longitude: -131.7350
-# !latitude: 53.7183
+# !longitude: -131.8650
+# !latitude: 53.7101
 # province: British Columbia
 # note: 20261121 Scheitelfit an CHS 09881 HW/NW 2026 (0.8 cm / 1 min, Probe 4.0 cm); fuellt Luecke (naechster Satz > 15 km, CHS > 10 km)
 # note: py/luecken_amtlich.py
+# note: 20261204 CHS-Position 53.7183/-131.7350 lag 9 km E von Cape Ball in der Hecate Strait -> ans Kap verschoben (OSM 53.7101/-131.8746)
 Cape Ball, British Columbia, Canada
 +00:00 :America/Vancouver
 3.9001 meters
