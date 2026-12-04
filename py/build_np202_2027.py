@@ -36,12 +36,16 @@ BAND = sys.argv[sys.argv.index('--band') + 1] if '--band' in sys.argv else 'np20
 BANDNAME = BAND.upper()
 TSV = os.path.join(HELP, f'{BAND}_2027_part3.tsv')
 ZEUGEN = os.path.join(HELP, {'np202': 'np202_2027_zeugen_20261203.csv',
-                             'np205': 'np205_2027_zeugen_20261204.csv'}[BAND])
+                             'np205': 'np205_2027_zeugen_20261204.csv',
+                             'np206': 'np206_2027_zeugen_20261204.csv'}[BAND])
 OUT = os.path.join(ROOT, 'harmonics', 'att', f'harmonics_att_{BAND}_2027.txt')
 ALT_DATEIEN = {'np202': ('harmonics/att/harmonics_att_np202_secondary.txt', 'harmonics/att/harmonics_att_np202.txt'),
                'np205': ('harmonics/att/harmonics_att_np203_scs.txt',
-                         'harmonics/att/harmonics_att_np203_scs_secondary.txt')}[BAND]
-ALT_AUSGABE = {'np202': 'NP202 Ausgabe 2015', 'np205': 'NP203 aeltere Ausgabe'}[BAND]
+                         'harmonics/att/harmonics_att_np203_scs_secondary.txt'),
+               'np206': ('harmonics/att/harmonics_att_np204_secondary.txt',)}[BAND]
+ALT_AUSGABE = {'np202': 'NP202 Ausgabe 2015', 'np205': 'NP203 aeltere Ausgabe', 'np206': 'NP204 aeltere Ausgabe'}[BAND]
+# Ersatz trotz Regel nicht: FES taugt dort nicht als Schiedsrichter (Amur-Liman, Buch 46 % gegen FES)
+ERSATZ_NICHT = {'np206': {'8187'}}.get(BAND, set())
 
 # nr -> (Name, Land, IANA-Zone, Begruendung); Position aus Part II 2027 (Bogenminuten), auf Wasser geprueft
 LUECKE = {
@@ -102,6 +106,27 @@ if BAND == 'np205':
         '5317': (0.4550, 121.2330),      # vor Moutong (Buchposition 0 28 N / 121 14 E an Land)
     }
     ERSATZ_MESS = {}
+if BAND == 'np206':
+    # 4.12.: 99 Buchorte ohne Satz bis 3 km; fast alle Rundung der Bogenminuten neben gleichnamigen Saetzen
+    # (Pearl Harbor: Buchbreite 22 21 ist Druckfehler fuer 21 21, dort 3 Saetze). Echte Luecken: Inseln und
+    # Kaps ohne Satz bis 20 km mit Buch gegen FES2022 hoechstens 30 %, dazu zwei Seamounts im offenen Pazifik.
+    LUECKE = {
+        '7047': ('Denglou Jiao (Jiaowei), Guangdong, China', 'China', 'Asia/Shanghai',
+                 'Westspitze der Leizhou-Halbinsel (Qiongzhou-Strasse West), naechster Satz 21 km; Buch gegen FES2022 27 %'),
+        '7241': ('Nanjiushan (Jiushan Liedao), Zhejiang, China', 'China', 'Asia/Shanghai',
+                 'Inselgruppe vor Xiangshan, naechster Satz 35 km; Buch gegen FES2022 23 %'),
+        '7248': ('Xiazhi Dao, Zhejiang, China', 'China', 'Asia/Shanghai',
+                 'Insel im Zhoushan-Archipel, naechster Satz 21 km; Buch gegen FES2022 17 %'),
+        '8629': ('Surveyor Seamount (Gulf of Alaska), Alaska', 'United States', 'America/Anchorage',
+                 'offener Golf von Alaska, naechster Satz 394 km; Buch gegen FES2022 2 % (ML inferiert)'),
+        '9225': ('Cobb Seamount (NE Pacific), Washington', 'United States', 'America/Los_Angeles',
+                 'offener Pazifik vor Washington, naechster Satz 345 km; Buch gegen FES2022 5 % (ML inferiert)'),
+    }
+    POS = {
+        '7241': (29.4333, 122.1975),     # Buchposition 29 26 N / 122 12 E auf der Insel -> naechstes Wasser (0,2 km)
+        '7248': (29.7308, 122.2858),     # Buchposition 29 44 N / 122 17 E auf der Insel -> naechstes Wasser (0,4 km)
+    }
+    ERSATZ_MESS = {}
 
 
 def zahl(s):
@@ -142,7 +167,7 @@ def ersatz_uebertragungen():
                 or float(z['buch_satz_m']) <= 0.02:
             continue
         fb, fs, tot = float(z['fes_buch_m']), float(z['fes_satz_m']), float(z['tot_buch'])
-        if fb <= 0.9 * fs and fb < 0.5 * tot:
+        if fb <= 0.9 * fs and fb < 0.5 * tot and nr_norm(z['nr']) not in ERSATZ_NICHT:
             aus[nr_norm(z['nr'])] = (z['datei'], z['satz'], fb, fs)
     return aus
 
