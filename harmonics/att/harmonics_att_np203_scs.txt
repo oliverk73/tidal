@@ -22083,6 +22083,7 @@ x 0 0
 # admin1_quelle: Ufer 10.3 km
 # note: 20261021 P1 added (Admiralty/equilibrium: K2 = 0.27*S2, P1 = 0.33*K1, same Greenwich phase)
 # note: 20261107 M4 berichtigt: S.W.-Correction ist Faktor (H=F*H_M2^n, g=n*g_M2+f), war als Amplitude eingetragen
+# note: 20261204 MSF 0.18 m (Spring-ML 2.44 minus Mittel 2.26, Scheitel zur Springzeit, kappa = kappa(S2) - kappa(M2)) aus NP205 2027 Table VI (att 4506); Z0 = mittleres ML unveraendert.
 Hatia Bar, Bangladesh
 +06:00 :Asia/Dhaka
 2.2600 meters
@@ -22119,7 +22120,7 @@ x 0 0
 x 0 0
 x 0 0
 x 0 0
-x 0 0
+MSF             0.1800  42.00
 x 0 0
 x 0 0
 x 0 0
@@ -22279,6 +22280,7 @@ x 0 0
 # admin1_quelle: Polygon
 # note: 20261021 P1 added (Admiralty/equilibrium: K2 = 0.27*S2, P1 = 0.33*K1, same Greenwich phase)
 # note: 20261107 M4/M6 berichtigt: S.W.-Correction ist Faktor (H=F*H_M2^n, g=n*g_M2+f), war als Amplitude eingetragen
+# note: 20261204 MSF 0.06 m (Spring-ML 3.30 minus Mittel 3.24, Scheitel zur Springzeit, kappa = kappa(S2) - kappa(M2)) aus NP205 2027 Table VI (att 4507); Z0 = mittleres ML unveraendert.
 Sandwip Island, Bangladesh
 +06:00 :Asia/Dhaka
 3.2400 meters
@@ -22315,7 +22317,7 @@ x 0 0
 x 0 0
 x 0 0
 x 0 0
-x 0 0
+MSF             0.0600  44.00
 x 0 0
 x 0 0
 x 0 0
@@ -22475,6 +22477,7 @@ x 0 0
 # admin1_quelle: Polygon
 # note: 20261021 P1 added (Admiralty/equilibrium: K2 = 0.27*S2, P1 = 0.33*K1, same Greenwich phase)
 # note: 20261107 M4/M6 berichtigt: S.W.-Correction ist Faktor (H=F*H_M2^n, g=n*g_M2+f), war als Amplitude eingetragen
+# note: 20261204 MSF 0.18 m (Spring-ML 1.99 minus Mittel 1.81, Scheitel zur Springzeit, kappa = kappa(S2) - kappa(M2)) aus NP205 2027 Table VI (att 4507a); Z0 = mittleres ML unveraendert.
 Elisha (Meghna River), Bangladesh
 +06:00 :Asia/Dhaka
 1.8100 meters
@@ -22511,7 +22514,7 @@ x 0 0
 x 0 0
 x 0 0
 x 0 0
-x 0 0
+MSF             0.1800  39.00
 x 0 0
 x 0 0
 x 0 0

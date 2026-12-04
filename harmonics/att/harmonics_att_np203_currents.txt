@@ -25311,12 +25311,13 @@ MNUS2        x 0 0
 # state: Bangka-Belitung
 # admin1_quelle: Ufer 5.8 km
 # note: 20261021 P1 added (Admiralty/equilibrium: K2 = 0.27*S2, P1 = 0.33*K1, same Greenwich phase)
+# note: 20261204 K1 0.14 -> 0.64 kn nach NP205 2027 Part IIIa Nr. 485b (S.328); M2/S2/O1 und Phasen dort gleich, Altwert Druck-/Abschreibfehler
 # note: 20261118 Vorzeichen gedreht, damit XTide-Flood der Flutstrom ist (Phase gegen den Wasserstand, py/flutrichtung_pruefen.py)
 Pulau Besar (Selat Bangka), Kepulauan Bangka Belitung, Indonesia Current
 +07:00 :Asia/Jakarta
 -0.0000 knots
 J1           x 0 0
-K1              0.1400  46.00
+K1              0.6400  46.00
 K2              0.0540  120.00
 L2           x 0 0
 M1           x 0 0
@@ -25329,7 +25330,7 @@ N2              0.0969  73.92
 2N2          x 0 0
 O1              0.5000  327.00
 OO1          x 0 0
-P1              0.0462  45.43
+P1              0.2112  45.43
 Q1           x 0 0
 2Q1          x 0 0
 R2           x 0 0
@@ -26303,29 +26304,30 @@ MNUS2        x 0 0
 # region: Tacloban
 # admin1_quelle: Ufer 0.9 km
 # note: 20261021 P1 added (Admiralty/equilibrium: K2 = 0.27*S2, P1 = 0.33*K1, same Greenwich phase)
+# note: 20261204 M2/S2/K1/O1 nach NP205 2027 Part IIIa Nr. 504 (S.328) erneuert, M4 aus S.W.-Korrektur; alt M2 0.39/209 S2 0.35/164 K1 0.39/219 O1 0.30/164 (S2/M2 0.9 unplausibel)
 Tacloban / Bintac Point (San Juanico Strait), Samar, Philippines Current
 +08:00 :Asia/Manila
 0.0000 knots
 J1           x 0 0
-K1           0.3900  219.00
-K2           0.0945  164.00
+K1           0.3900  210.00
+K2           0.1404  145.00
 L2           x 0 0
 M1           x 0 0
-M2           0.3900  209.00
+M2           1.0000  205.00
 M3           x 0 0
-M4           x 0 0
+M4              0.0350  325.00
 M6           x 0 0
 M8           x 0 0
-N2           0.0741  233.12
+N2           0.1900  237.16
 2N2          x 0 0
-O1           0.3000  164.00
+O1           0.3500  164.00
 OO1          x 0 0
-P1              0.1287  218.34
+P1              0.1287  209.34
 Q1           x 0 0
 2Q1          x 0 0
 R2           x 0 0
 S1           x 0 0
-S2           0.3500  164.00
+S2           0.5200  145.00
 S4           x 0 0
 S6           x 0 0
 T2           x 0 0
