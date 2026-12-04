@@ -23,10 +23,14 @@ from fes_kuestentyp import fes_dazu  # noqa: E402
 from np160_zeugen import nr_norm, zone_stunden, zahl, att_nummern, rang, vergleich, KONST  # noqa: E402
 
 HELP = os.path.join(ROOT, 'harmonics', 'help')
-P3 = os.path.join(HELP, 'np202_2027_part3.tsv')
-SAISON = os.path.join(HELP, 'np202_2027_seasonal.tsv')
-P2 = os.path.join(HELP, 'np202_2027_part2.tsv')
-P2_2015 = os.path.join(HELP, 'np202_part2_stationen.tsv')
+BAND = sys.argv[sys.argv.index('--band') + 1] if '--band' in sys.argv else 'np202'   # np202 | np205
+P3 = os.path.join(HELP, f'{BAND}_2027_part3.tsv')
+SAISON = os.path.join(HELP, f'{BAND}_2027_seasonal.tsv')
+P2 = os.path.join(HELP, f'{BAND}_2027_part2.tsv')
+P2_2015 = os.path.join(HELP, 'np202_part2_stationen.tsv') if BAND == 'np202' else None
+# Part-III-Haefen ohne Part-II-Zeile (Position von Hand, nur fuer die Zeugensuche)
+HAND = {'np205': {'4844': (-4.67, 106.63, 'Hand Widuri Oilfield (Java Sea)'),
+                  '6983': (18.77, 105.77, 'Hand Cua Hoi (Song Lam)')}}
 
 
 def grad(s):
@@ -41,6 +45,15 @@ def saison_v():
     aus = {}
     for r in csv.DictReader(open(SAISON), delimiter='\t'):
         b = r['bemerkung']
+        groesse = r.get('groesse', '')
+        if groesse in ('m2h', 'm2g', 's2h', 's2g') and r['von'] == r['bis']:
+            w = [float(r[m]) for m in ('jan1', 'feb1', 'mar1', 'apr1', 'may1', 'jun1', 'jul1', 'aug1',
+                                         'sep1', 'oct1', 'nov1', 'dec1')]
+            if groesse.endswith('g'):
+                aus[(nr_norm(r['von']), groesse)] = math.degrees(cmath.phase(sum(cmath.rect(1, math.radians(x)) for x in w))) % 360
+            else:
+                aus[(nr_norm(r['von']), groesse)] = sum(w) / 12
+            continue
         if r['von'] == r['bis'] and (b.startswith('M2 H') or b.startswith('M2 g')):
             w = [float(r[m]) for m in ('jan1', 'feb1', 'mar1', 'apr1', 'may1', 'jun1', 'jul1', 'aug1',
                                          'sep1', 'oct1', 'nov1', 'dec1')]
@@ -61,8 +74,8 @@ def buch():
         z = {}
         for c in KONST:
             gk, hk = c.lower() + 'g', c.lower() + 'h'
-            a = zahl(r[hk]) if r[hk] else vw.get((n, hk))
-            g = zahl(r[gk]) if r[gk] else vw.get((n, gk))
+            a = zahl(r[hk]) if r[hk] not in ('', 'v') else vw.get((n, hk))
+            g = zahl(r[gk]) if r[gk] not in ('', 'v') else vw.get((n, gk))
             if a is None:
                 z[c] = None
                 continue
@@ -74,9 +87,9 @@ def buch():
 
 
 def positionen():
-    pos = {}
-    for r in csv.DictReader((z for z in open(P2_2015) if not z.startswith('#')), delimiter='\t',
-                            fieldnames=['nr', 'name', 'lat', 'lon']):
+    pos = dict(HAND.get(BAND, {}))
+    for r in (csv.DictReader((z for z in open(P2_2015) if not z.startswith('#')), delimiter='\t',
+                            fieldnames=['nr', 'name', 'lat', 'lon']) if P2_2015 else []):
         try:
             pos[nr_norm(r['nr'])] = (grad(r['lat']), grad(r['lon']), 'Part II 2015 ' + r['name'])
         except (ValueError, IndexError, AttributeError):
@@ -139,7 +152,7 @@ def main(argv):
                 z[c + '_satz'] = '' if ar is None else round(ar, 3)
                 z[c + '_dg'] = '' if dg is None else round(dg, 1)
             zeilen.append(z)
-    aus = os.path.join(HELP, 'np202_2027_zeugen_%s.csv' % date.today().strftime('%Y%m%d'))
+    aus = os.path.join(HELP, '%s_2027_zeugen_%s.csv' % (BAND, date.today().strftime('%Y%m%d')))
     felder = list(dict.fromkeys(k for z in zeilen for k in z))
     with open(aus, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=felder)

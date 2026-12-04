@@ -164,7 +164,7 @@ SOURCE_GROUPS = OrderedDict([
                                                      'harmonics_att_np208.tcd',
                                                      'harmonics_att_np208_secondary.tcd',
                                                      'harmonics_att_np160.tcd',
-                                                     'harmonics_att_np202_2027.tcd']}),
+                                                     'harmonics_att_np202_2027.tcd', 'harmonics_att_np205_2027.tcd']}),
     ('Harmonics ATT Currents', {'color': '#0D47A1', 'files': ['harmonics_att_np203_currents.tcd',
                                                               'harmonics_att_np204_currents.tcd']}),
     ('Harmonics NOAA Currents', {'color': '#00BCD4', 'files': ['harmonics_noaa_currents.tcd',

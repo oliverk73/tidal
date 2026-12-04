@@ -16,8 +16,8 @@ als Gewinn belegt:
 Simplified Harmonic Method wie build_np160.py: M2/S2/K1/O1 aus dem Buch, N2/K2 inferiert, P1 = 0.33*K1,
 M4/M6 aus den S.W.-Korrekturen; danach mit --fes FES2022-Nebentiden am Ort (Buch-M4/M6 bleiben).
 
-    venv/bin/python py/build_np202_2027.py [--schreiben]
-    venv/bin/python py/build_np202_2027.py --fes [--schreiben]
+    venv/bin/python py/build_np202_2027.py [--band np205] [--schreiben]
+    venv/bin/python py/build_np202_2027.py [--band np205] --fes [--schreiben]
 """
 import csv
 import textwrap
@@ -32,10 +32,16 @@ from np160_zeugen import nr_norm                                     # noqa: E40
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HELP = os.path.join(ROOT, 'harmonics', 'help')
-TSV = os.path.join(HELP, 'np202_2027_part3.tsv')
-ZEUGEN = os.path.join(HELP, 'np202_2027_zeugen_20261203.csv')
-OUT = os.path.join(ROOT, 'harmonics', 'att', 'harmonics_att_np202_2027.txt')
-ALT_DATEIEN = ('harmonics/att/harmonics_att_np202_secondary.txt', 'harmonics/att/harmonics_att_np202.txt')
+BAND = sys.argv[sys.argv.index('--band') + 1] if '--band' in sys.argv else 'np202'   # np202 | np205
+BANDNAME = BAND.upper()
+TSV = os.path.join(HELP, f'{BAND}_2027_part3.tsv')
+ZEUGEN = os.path.join(HELP, {'np202': 'np202_2027_zeugen_20261203.csv',
+                             'np205': 'np205_2027_zeugen_20261204.csv'}[BAND])
+OUT = os.path.join(ROOT, 'harmonics', 'att', f'harmonics_att_{BAND}_2027.txt')
+ALT_DATEIEN = {'np202': ('harmonics/att/harmonics_att_np202_secondary.txt', 'harmonics/att/harmonics_att_np202.txt'),
+               'np205': ('harmonics/att/harmonics_att_np203_scs.txt',
+                         'harmonics/att/harmonics_att_np203_scs_secondary.txt')}[BAND]
+ALT_AUSGABE = {'np202': 'NP202 Ausgabe 2015', 'np205': 'NP203 aeltere Ausgabe'}[BAND]
 
 # nr -> (Name, Land, IANA-Zone, Begruendung); Position aus Part II 2027 (Bogenminuten), auf Wasser geprueft
 LUECKE = {
@@ -82,6 +88,20 @@ ERSATZ_MESS = {
              'IOC-Drucksensor (oran/prs): M2 0,004 m und K1 0,009 m, Buch und FES2022 0,04 und 0,09 m bei '
              'gleichen Phasen -> Amplituden um Faktor 10 zu klein (Einheit).'),
 }
+if BAND == 'np205':
+    # 4.12.: 56 Buchorte ohne Satz bis 3 km; fast alle haben einen gleichnamigen Satz 3-25 km weiter (meist
+    # BIG-SRGI-Fits, gegen FES naeher als das Buch). Echte Luecken nur offshore Widuri und Moutong (Tomini-Bucht).
+    LUECKE = {
+        '4844': ('Widuri Oilfield (Java Sea), Lampung, Indonesia', 'Indonesia', 'Asia/Jakarta',
+                 'Oelfeld vor SO-Sumatra, naechster Satz 91 km; Buch gegen FES2022 7 %'),
+        '5317': ('Moutong, Sulawesi Tengah, Indonesia', 'Indonesia', 'Asia/Makassar',
+                 'Tomini-Bucht, naechster Satz 83 km (Malala, andere Kueste); Buch gegen FES2022 21 %'),
+    }
+    POS = {
+        '4844': (-4.6700, 106.6300),     # nur Part III (keine Part-II-Zeile), Lage des Feldes
+        '5317': (0.4550, 121.2330),      # vor Moutong (Buchposition 0 28 N / 121 14 E an Land)
+    }
+    ERSATZ_MESS = {}
 
 
 def zahl(s):
@@ -118,7 +138,8 @@ def ersatz_uebertragungen():
     """Aus dem Zeugenabgleich: alte ATT-Saetze gleicher Nummer, gegen FES klar schwaecher als das Buch 2027."""
     aus = {}
     for z in csv.DictReader(open(ZEUGEN)):
-        if z['luecke'] != '0' or z['gleiche_att'] != '1' or z['datei'] not in ALT_DATEIEN:
+        if z['luecke'] != '0' or z['gleiche_att'] != '1' or z['datei'] not in ALT_DATEIEN \
+                or float(z['buch_satz_m']) <= 0.02:
             continue
         fb, fs, tot = float(z['fes_buch_m']), float(z['fes_satz_m']), float(z['tot_buch'])
         if fb <= 0.9 * fs and fb < 0.5 * tot:
@@ -128,10 +149,14 @@ def ersatz_uebertragungen():
 
 def p2_positionen():
     pos = {}
-    for r in csv.DictReader(open(os.path.join(HELP, 'np202_2027_part2.tsv')), delimiter='\t'):
-        la, lo = r['lat'].split(), r['lon'].split()
-        v = -1 if lo[0].startswith('-') else 1
-        pos[nr_norm(r['nr'])] = (int(la[0]) + int(la[1]) / 60.0, v * (abs(int(lo[0])) + int(lo[1]) / 60.0))
+    def g(t):
+        t = t.split()
+        return (-1 if t[0].startswith('-') else 1) * (abs(int(t[0])) + int(t[1]) / 60.0)
+    for r in csv.DictReader(open(os.path.join(HELP, f'{BAND}_2027_part2.tsv')), delimiter='\t'):
+        try:
+            pos[nr_norm(r['nr'])] = (g(r['lat']), g(r['lon']))
+        except (ValueError, IndexError):
+            pass
     return pos
 
 
@@ -145,7 +170,7 @@ def main(argv):
     alt = {(r['file'], r['name']): r for r in recs}
     ueb = ersatz_uebertragungen()
     from osm_land import Land
-    land_osm = Land([POS.get(n, pos[n]) for n in LUECKE])
+    land_osm = Land([POS.get(n) or pos[n] for n in LUECKE])
     bloecke, loesch, neu = [], [], []
     arbeit = ([(n, 'luecke') for n in LUECKE] + [(n, 'mess') for n in ERSATZ_MESS]
               + [(n, 'ueb') for n in sorted(ueb)])
@@ -153,17 +178,20 @@ def main(argv):
         r = buch[nr]
         if art == 'luecke':
             name, land, tz, grund = LUECKE[nr]
-            lat, lon = POS.get(nr, pos[nr])
-            if nr in POS:
+            lat, lon = POS.get(nr) or pos[nr]
+            if nr in POS and nr in pos:
                 grund += f'; Buchposition {pos[nr][0]:.4f}/{pos[nr][1]:.4f} liegt an Land, gesetzt auf Wasser vor dem Ort'
             if land_osm.ist_land(lat, lon):
                 print('  AN LAND, uebersprungen:', nr, name, lat, lon)
                 continue
-            grund = f'Luecke: {grund}. Position nach NP202 Part II 2027 (Bogenminuten).'
+            grund = f'Luecke: {grund}. Position nach {BANDNAME} Part II 2027 (Bogenminuten).'
             neu.append(name)
         else:
             datei, name, *rest = (ERSATZ_MESS[nr] if art == 'mess' else ueb[nr])
-            a = alt[(datei, name)]
+            a = alt.get((datei, name))
+            if a is None:                      # schon archiviert (frueherer Lauf)
+                print('  nicht mehr im Bestand:', nr, name)
+                continue
             lat, lon = a['lat'], a['lon']
             land = name.split(',')[-1].strip()
             zeilen = open(os.path.join(ROOT, datei), encoding='iso-8859-1').read().split('\n')
@@ -171,15 +199,15 @@ def main(argv):
             if art == 'mess':
                 grund = f'Ersatz fuer den Messsatz gleichen Namens ({os.path.basename(datei)}, archiviert {heute}): {rest[0]}'
                 loesch.append(dict(datei=datei, name=name, fehler_prozent='',
-                                   begruendung=f'NP202 2027 Nr. {r["nr"]}: {rest[0]} Ersetzt durch harmonics_att_np202_2027.txt ({heute})'))
+                                   begruendung=f'{BANDNAME} 2027 Nr. {r["nr"]}: {rest[0]} Ersetzt durch {os.path.basename(OUT)} ({heute})'))
             else:
                 fb, fs = rest
-                grund = (f'Ersatz fuer den ATT-Satz gleicher Nummer ({os.path.basename(datei)}, Ausgabe 2015, archiviert '
+                grund = (f'Ersatz fuer den ATT-Satz gleicher Nummer ({os.path.basename(datei)}, {ALT_AUSGABE}, archiviert '
                          f'{heute}): 2027 druckt eigene harmonische Konstanten; gegen FES2022 Vektorabstand M2/S2/K1/O1 '
                          f'Buch {fb:.2f} m, alter Satz {fs:.2f} m.')
                 loesch.append(dict(datei=datei, name=name, fehler_prozent='',
-                                   begruendung=f'NP202 2027 Part III Nr. {r["nr"]} (S.{r["seite"]}) gegen FES2022 naeher '
-                                               f'({fb:.2f} gegen {fs:.2f} m) -> ersetzt durch harmonics_att_np202_2027.txt ({heute})'))
+                                   begruendung=f'{BANDNAME} 2027 Part III Nr. {r["nr"]} (S.{r["seite"]}) gegen FES2022 naeher '
+                                               f'({fb:.2f} gegen {fs:.2f} m) -> ersetzt durch {os.path.basename(OUT)} ({heute})'))
         con = konstanten(r)
         if 'M2' not in con:
             print('  ohne M2, uebersprungen:', nr, name)
@@ -188,11 +216,11 @@ def main(argv):
         marke = f' Buchmarke: {r["marke"]}.' if r['marke'] else ''
         b = ['# BEGIN HOT COMMENTS',
              f'# country: {land}',
-             '# source: ADMIRALTY Tide Tables NP202 (2027), Part III, Simplified Harmonic Method',   # libtcd: max. 90 Zeichen
+             f'# source: ADMIRALTY Tide Tables {BANDNAME} (2027), Part III, Simplified Harmonic Method',   # libtcd: max. 90 Zeichen
              f'# att_number: {r["nr"]}',
-             f'# note: NP202 2027 S.{r["seite"]}, Buchname "{r["name"]}", Zone {r["zone"]}.{marke}',
+             f'# note: {BANDNAME} 2027 S.{r["seite"]}, Buchname "{r["name"]}", Zone {r["zone"]}.{marke}',
              *[f'# note: {t}' for t in textwrap.wrap(grund, 180)],   # build_tide_db: Zeilen > ~255 verlieren Saetze
-             f'# note: N2/K2 inferiert, P1 = 0.33*K1.{sw} Zeugenabgleich: py/np202_2027_zeugen.py.',
+             f'# note: N2/K2 inferiert, P1 = 0.33*K1.{sw} Zeugenabgleich: py/np202_2027_zeugen.py --band {BAND}.',
              f'# date_imported: {heute}',
              '# datum: Chart Datum (Z0 = mean level above CD)',
              '# confidence: 5',
@@ -212,7 +240,7 @@ def main(argv):
     txt = '\n'.join(HEADER) + '\n' + '\n'.join('\n'.join(b) for b in bloecke) + '\n'
     open(OUT, 'w', encoding='iso-8859-1').write(txt)
     os.chmod(OUT, 0o600)
-    liste = os.path.join(HELP, f'loeschen_{heute}_np202_2027_ersatz.csv')
+    liste = os.path.join(HELP, f'loeschen_{heute}_{BAND}_2027_ersatz.csv')
     with open(liste, 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['datei', 'name', 'fehler_prozent', 'begruendung'])
         w.writeheader()
@@ -273,7 +301,7 @@ def anreichern(schreiben):
         zahl_['angereichert'] += 1
         if schreiben:
             SF.satz_schreiben(OUT, p['name'], p['z0'], neu, namen,
-                              [f'{heute} angereichert (py/build_np202_2027.py --fes): M2/S2/K1/O1 (und M4/M6) aus NP202 2027',
+                              [f'{heute} angereichert (py/build_np202_2027.py --band {BAND} --fes): M2/S2/K1/O1 (und M4/M6) aus {BANDNAME} 2027',
                                f'unveraendert, uebrige {len(neu) - 4 - len(buch_sw)} aus FES2022 am Ort umgerechnet.'])
     print(dict(zahl_))
 
