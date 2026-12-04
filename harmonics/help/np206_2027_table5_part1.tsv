@@ -1,0 +1,81 @@
+# ATT NP206, Ausgabe 2027 -- TABLE V PART 1 "Tidal levels in metres at Standard Port"
+# Quelle: Olivers Scan /home/oliver/Dokumente/ATT_Scans/NP206/att_np206_tablev.pdf, am 04.12.2026 am Bild gelesen.
+# Spalten wie np205_2027_table5_part1.tsv. Leere Hoehe = Buch-Kreis (no data) bzw. Delta; "-" in Behoerden/Jahre = Buch-Strich.
+# Abkuerzungen (S.xxx): Aus Australian, C CHS Ottawa, Ch Chinese, Cl Chilean, HA Local Harbour Authority, HK Hong Kong Observatory, Hyd UKHO, J JHOD Tokyo, M Mexican, NZ LINZ, R Russian, S Salvador, US NOS. NH in Jahre = nicht harmonisch. S.xxx halbtaegig (MLWS..MHWS), S.xxxi gemischt (MLLW..MHHW).
+hafen	typ	lat_cd	mlws	mlwn	msl	mhwn	mhws	hat	beob	konst	vorh	methode	jahre
+Darwin	halbtaegig	0.0	+1.4	+3.3	+4.2	+5.1	+7.0	+8.1	HA	Aus	Aus		1990-98 (9)
+Wellington	halbtaegig	+0.4	+0.5	+0.7	+1.1	+1.5	+1.8	+1.9	HA	NZ	NZ		2005-2023
+Pago Pago	halbtaegig	-0.2	0.0	+0.1	+0.4	+0.7	+0.9	+1.1	US	US	US		1999-2003 (5)
+Kwajalein Atoll	halbtaegig	-0.4	-0.2	+0.4	+0.6	+0.8	+1.3	+1.7	US	US	US		1994-98 (5)
+Minjiang Kou (Chuanshi Dao)	halbtaegig	+0.2	+0.8	+2.2	+3.5	+4.9	+6.2	+6.9	HA	Ch	Ch		-
+Zhenhai	halbtaegig	0.0	+1.0	+1.6	+2.1	+2.3	+3.2	+4.1	-	Ch	Hyd		2007 (1)
+Tanxu Shan	halbtaegig	+0.2	+0.6	+1.8	+2.7	+3.5	+4.5	+5.5	-	Ch	Hyd		-
+Zhapu	halbtaegig	-0.4	+0.4	+2.1	+3.5	+4.7	+6.2	+7.4	-	Ch	Hyd		2007 (1)
+Changjiang Approaches (Luhuashan)	halbtaegig	+0.3	+0.9	+2.0	+2.6	+3.3	+4.3	+5.1	HA	Ch	Ch		-
+Wusong	halbtaegig	+0.1	+1.0	+1.4	+2.0	+2.6	+3.4	+4.6	HA	Ch	Ch		-
+Lanshantou	halbtaegig				+3.0	+3.6	+4.6	+5.0	-	-	Hyd		-
+Rizhao Gang	halbtaegig	-0.2	+0.8	+1.6	+2.7	+3.7	+4.6	+5.3	-	Ch	Hyd		2007 (1)
+Shidao Gangqu	halbtaegig	-0.2	+0.5	+1.3	+1.6	+2.3	+2.4	+3.2	-	Ch	Hyd		2007 (1)
+Tanglang Dao	halbtaegig	+0.1	+0.2	+0.4	+0.9	+1.4	+1.6	+1.7	-	J	Hyd		-
+Incheon	halbtaegig	-0.8	+0.4	+2.9	+4.6	+6.4	+8.5	+9.6	HA	K	Hyd		1975-77 (2)
+Nokdong	halbtaegig	+0.1	+0.5	+1.5	+2.1	+2.7	+3.7	+4.1	-	J	Hyd		1 mth
+Tongyeong	halbtaegig	-0.3	+0.2	+1.0	+1.4	+1.8	+2.6	+3.2	-	K	Hyd		1976 (1)
+Karatsu	halbtaegig	-0.3	+0.4	+0.9	+1.2	+1.5	+2.0	+2.6	J	J	J		-
+Naha	halbtaegig	-0.3	+0.4	+0.8	+1.2	+1.5	+2.0	+2.4	HA	J	J		2011-2020
+Ishikawa	halbtaegig	-0.3	+0.4	+0.9	+1.2	+1.5	+2.0	+2.4	-	J	Hyd		1978 (1)
+Moji	halbtaegig	-0.4	+0.3	+0.9	+1.3	+1.7	+2.3	+2.5	HA	J	J		2011-2020
+Sunatsu	halbtaegig	-0.2	+0.3	+0.7	+0.9	+1.1	+1.5	+2.0	-	J	Hyd		1974-1980 (7)
+Mitajiri	halbtaegig	-0.4	+0.5	+1.3	+1.8	+2.3	+3.1	+3.6	HA	J	Hyd		2008-2012
+Tokuyama	halbtaegig	-0.3	+0.5	+1.3	+1.8	+2.3	+3.1	+3.5	HA	J	J		2011-2020
+Itozaki	halbtaegig	-0.1	+0.5	+1.3	+2.0	+2.7	+3.5	+3.9	-	J	Hyd		1912 (1)
+Matsuyama	halbtaegig	-0.4	+0.5	+1.3	+1.9	+2.5	+3.3	+3.8	HA	J	J		2011-2020
+Kinuura (Juichigochi)	halbtaegig	-0.4	+0.4	+1.0	+1.3	+1.6	+2.2	+2.6	HA	J	J		2011-2020 (9)
+Tiutcho Bay	halbtaegig	+0.2	+0.3	+0.3	+0.4	+0.4	+0.5	+0.5	-	R	Hyd		1908 (15 days)
+Sovetskaya	halbtaegig	0.0	+0.1	+0.2	+0.4	+0.5	+0.6	+0.7	-	J	Hyd		- (15 days)
+Bukhta Vanino	halbtaegig	+0.1	+0.1	+0.2	+0.3	+0.5	+0.6	+0.7	-	J	Hyd		- (2 mths)
+Drift River Terminal	halbtaegig	-1.9	-0.3	+1.5	+3.0	+4.3	+5.9	+6.9	US	US	US		1969 (1 mth)
+Prince Rupert	halbtaegig	-0.1	+1.3	+2.5	+3.8	+5.1	+6.2	+7.5	C	C	C		1990 (1)
+La Union	halbtaegig	-0.6	0.0	+0.5	+1.5	+2.4	+2.9	+3.5	S	US	US		1947 (1)
+Puerto Montt	halbtaegig	0.0	+0.7	+2.8	+3.6	+4.6	+6.6	+7.5	Cl	US	Cl		1942 (1)
+Manila	gemischt	-0.5	0.0	+0.3	+0.5	+0.5	+1.0	+1.5	HA	Hyd	Hyd		1992-99 (7)
+Lae	gemischt	0.0	+0.3	+0.4	+0.7	+1.1	+1.2	+1.3	HA	Aus	Aus		1985-98 (14)
+Wallaroo	gemischt	0.0	+0.3	+0.6	+1.0	+1.4	+1.7	+2.0	HA	Aus	Aus		1985-98 (14)
+Albany	gemischt	0.0	+0.5		+0.7		+1.0	+1.4	Aus	Aus	Aus		1985-98 (14)
+Carnarvon	gemischt	0.0	+0.6	+0.8	+1.1	+1.3	+1.5	+2.0	Aus	Aus	Aus		1985-98 (12)
+Gove	gemischt	0.0	+0.7	+1.2	+1.8	+2.4	+2.9	+3.7	Aus	Aus	Aus		1985-98 (14)
+Weipa (Humbug Pt)	gemischt	-0.1	+0.7	+1.5	+1.8	+2.2	+2.9	+3.3	HA	Aus	Aus		1985-98 (14)
+Lahaina	gemischt	-0.2	0.0	+0.1	+0.3	+0.4	+0.7	+0.9	-	-	US		NH
+Honolulu	gemischt	-0.2	0.0	+0.1	+0.2	+0.3	+0.6	+0.8	US	US	US		1996-2000 (5)
+Beihai Gang	gemischt	0.0	+1.3		+2.5		+4.1	+5.9	-	Ch	Ch		-
+Naozhou Dao (Danshui Gang)	gemischt	-0.2	+0.5	+1.4	+1.8	+1.9	+3.2	+4.1	-	Ch	Ch		-
+Huangpu (Whampoa Dock)	gemischt	-0.1	+0.3	+1.3	+1.6	+1.6	+2.6	+3.3	-	-	Hyd		-
+Hong Kong (Quarry Bay)	gemischt	0.0	+0.7	+1.1	+1.4	+1.7	+2.2	+2.8	HA	HK	HK		1979-97 (19)
+Houjiang Wan	gemischt	+0.2	+0.6	+1.4	+1.7	+2.3	+2.5	+2.8	Ch	Ch	Hyd		-
+Fuyung Tau	gemischt	+0.2	+0.3	+0.7	+1.0	+1.4	+1.6	+1.9	Ch	Ch	Hyd		-
+Tianjin Gang	gemischt	+0.2	+0.7	+2.0	+2.4	+3.4	+3.5	+4.3	-	Ch	Ch		-
+Qinhuangdao	gemischt	-0.2	+0.2		+0.9		+1.3	+1.9	Ch	Ch	Ch		1978-96 (19)
+Futami (Higashi-Harima)	gemischt	-0.3	+0.3	+0.8	+0.8	+0.9	+1.2	+1.6	HA	J	Hyd		1959 (1 mth)
+Izumi-Otsu	gemischt	-0.4	+0.4	+0.9	+1.0	+1.3	+1.3	+1.9	HA	J	Hyd		1979-80 (1)
+Sakaide	gemischt	-0.1	+0.5	+1.1	+1.7	+2.3	+2.9	+3.3	HA	J	Hyd		1983-84 (1)
+Shimizu	gemischt	-0.3	+0.3	+0.8	+1.0	+1.3	+1.4	+1.8	HA	J	J		2011-2020
+Yokohama (Shinko)	gemischt	-0.2	+0.4	+1.0	+1.1	+1.6	+1.6	+2.1	HA	J	J		2011-2020
+Kimitsu	gemischt	-0.3	+0.4	+1.0	+1.1	+1.6	+1.6	+2.1	HA	J	Hyd		1982-83 (1)
+Kamaishi	gemischt	-0.2	+0.3	+0.8	+0.9	+1.1	+1.3	+1.6	HA	J	J		2013-2020
+Otaru	gemischt	-0.1	0.0	+0.2	+0.2	+0.2	+0.2	+0.4	HA	J	J		2011-2019
+Vladivostok	gemischt	+0.2	+0.3	+0.4	+0.4	+0.5	+0.5	+0.6	-	R	Hyd		1933 (3 mths)
+Port Kholmsk	gemischt	0.0	+0.1	+0.2	+0.2	+0.2	+0.3	+0.3	-	J	Hyd		- (4 mths)
+Port Korsakov (Otomari Ko)	gemischt	-0.1	+0.3	+0.7	+0.7	+0.8	+1.2	+1.6	-	J	Hyd		1917 (1)
+Zaliv Tukharka	gemischt	-0.2	+0.4	+1.2	+1.2	+1.6	+1.6	+1.9	HA	J	J		1914 (3 mths)
+Petropavlovsk	gemischt	+0.1	+0.7	+1.5	+1.5	+1.7	+1.8	+2.1	-	R	Hyd		1908 (1 mth)
+Unalaska	gemischt	-0.6	0.0	+0.7	+0.6	+0.9	+1.0	+1.5	US	US	US		1997-2001
+Tofino	gemischt	-0.1	+0.7	+1.4	+2.1	+3.0	+3.4	+4.1	C	C	C		1990 (1)
+Port Alberni	gemischt	-0.4	+0.6	+1.3	+1.9	+2.7	+3.1	+3.9	C	C	Hyd		1975 (1)
+Victoria, BC	gemischt	-0.3	+0.8	+2.0	+1.9	+2.3	+2.6	+3.2	C	C	C		1990 (1)
+Chemainus	gemischt	-0.2	+1.0	+2.7	+2.5	+3.2	+3.4	+4.2	C	C	Hyd		1961 (1 mth)
+Vancouver	gemischt	-0.2	+1.2	+2.9	+3.1	+3.9	+4.5	+5.0	C	C	C		1990 (1)
+Sechelt (Porpoise Bay)	gemischt	+0.2	+0.7	+1.8	+1.7	+2.3	+2.3	+3.2	C	C	Hyd		1952 (1)
+San Francisco	gemischt	-0.6	0.0	+0.7	+1.0	+1.4	+1.7	+2.2	US	US	US		1991-95 (5)
+Avalon	gemischt	-0.5	0.0	+0.6	+0.8	+1.1	+1.6	+2.1	US	US	US		2017 (2 mths)
+San Diego	gemischt	-0.6	0.0	+0.6	+0.9	+1.2	+1.7	+2.4	US	US	US		1932, 1936 (2)
+Cabo San Lucas	gemischt	-0.5	0.0	+0.4	+0.6	+0.8	+1.1	+1.7	M	M	Hyd		1988 (2 mths)
+Valparaiso	gemischt	0.0	+0.4	+0.5	+0.9	+1.2	+1.5	+2.0	HA	US	Cl		1941 (1)
