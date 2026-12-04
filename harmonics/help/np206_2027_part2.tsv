@@ -1,0 +1,940 @@
+seite	nr	name	lat	lon	zone	hw1	hw2	lw1	lw2	mhws	mhwn	mlwn	mlws	z0	marke	gebiet
+326	6677	PAGO PAGO			+1100	STANDARD PORT										Samoa; See page 36
+326	6620	Palmyra Island	5 52	-162 06	+1100	+1030		+1035		-0.2	-0.3	-0.1	-0.1	0.30	t	Line Islands; Bezug Pago Pago; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+326	6621	Johnston Atoll	16 44	-169 32	+1000	+1040		+1040		-0.2	-0.3	0.0	0.0	0.34	Ut	Line Islands; Bezug Pago Pago; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+326	6622	Hilo Bay	19 44	-155 04	+1000	-0048		-0043		+0.1	+0.1	+0.1	0.0	0.34	U	Hawaiian Islands; Hawaii; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6623	Honuapo	19 05	-155 33	+1000	-0025		-0015		+0.1	+0.1	+0.1	0.0	0.34		Hawaiian Islands; Hawaii; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6624	Napoopoo (Napupu)	19 28	-155 55	+1000	-0015		-0015		0.0	0.0	0.0	0.0	0.27		Hawaiian Islands; Hawaii; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6625	Mahukona	20 11	-155 54	+1000	-0025		-0020		0.0	0.0	0.0	0.0	0.27		Hawaiian Islands; Hawaii; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6625a	Kawaihae	20 02	-155 50	+1000	-0005		+0000		0.0	0.0	0.0	0.0	0.28		Hawaiian Islands; Hawaii; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6627	Kihei	20 47	-156 28	+1000	+0000		-0025		+0.1	+0.1	0.0	0.0	0.30		Hawaiian Islands; Maui; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6628	LAHAINA	20 53	-156 41	+1000	STANDARD PORT								0.30		Hawaiian Islands; Maui; See Table V
+326	6629	Kahului	20 54	-156 28	+1000	-0118		-0128		+0.1	+0.1	+0.2	0.0	0.34	U	Hawaiian Islands; Maui; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6631	Kaumalapau	20 47	-157 00	+1000	+0000		+0005		0.0	+0.1	+0.1	0.0	0.27		Hawaiian Islands; Lanai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6632	Pukoo Harbour	21 04	-156 48	+1000	-0105		-0050		0.0	0.0	0.0	0.0	0.27		Hawaiian Islands; Molokai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6633	Kamalo Harbour	21 03	-156 53	+1000	-0035		-0015		0.0	0.0	0.0	0.0	0.27		Hawaiian Islands; Molokai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6634	Kolo	21 06	-157 12	+1000	+0005		+0000		0.0	0.0	0.0	0.0	0.24		Hawaiian Islands; Molokai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6636	HONOLULU	21 18	-157 52	+1000	STANDARD PORT								0.24		Hawaiian Islands; Oahu; See Table V
+326	6636a	Pearl Harbor (Ford Island)	22 21	-157 56	+1000	+0008		+0007		-0.1	0.0	0.0	0.0	0.25		Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW; Buchbreite 22 21 (vermutlich 21 21)
+326	6637	Waianae	21 27	-158 12	+1000	+0020		+0020		-0.1	-0.1	0.0	0.0	0.24		Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6638	Waialua Bay	21 36	-158 07	+1000	-0100		-0205		-0.1			0.0	0.21	T	Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+326	6639	Laie Bay	21 39	-157 56	+1000	-0145		-0145		0.0	0.0	0.0	0.0	0.27		Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6640	Moku o Loe	21 26	-157 48	+1000	-0102		-0120		0.0	0.0	+0.1	0.0	0.30	U	Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6641	Waimanalo Bay	21 20	-157 42	+1000	-0115		-0110		-0.1	-0.1	0.0	0.0	0.24		Hawaiian Islands; Oahu; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6642	Nawiliwili	21 57	-159 21	+1000	-0020		-0030		-0.1	0.0	0.0	0.0	0.24	U	Hawaiian Islands; Kauai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6642a	Port Allen	21 54	-159 35	+1000	-0022		-0032		0.0	0.0	0.0	0.0	0.25		Hawaiian Islands; Kauai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6643	Waimea Bay	21 57	-159 40	+1000	-0020		-0010		-0.1	-0.1	0.0	0.0	0.21		Hawaiian Islands; Kauai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6644	Hanalei Bay	22 13	-159 30	+1000	-0130		-0150		-0.1	-0.1	0.0	0.0	0.24		Hawaiian Islands; Kauai; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6645	Nonopapa	21 52	-160 14	+1000	-0015		-0010		-0.2	-0.1	0.0	0.0	0.21	t	Hawaiian Islands; Niihau; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6649	French Frigate Shoals	23 52	-166 17	+1000	+0011		-0018		-0.2	-0.1	0.0	0.0	0.18		Hawaiian Islands; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6651	Laysan Island	25 46	-171 45	+1000	+0100		+0110		-0.3	-0.1	0.0	0.0	0.12	t	Hawaiian Islands; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6654	Sand Island	28 13	-177 22	+1100	p		p		-0.2	0.0	0.0	0.0	0.21	U	Midway Islands; Bezug Honolulu; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+326	6766	Port Rhin	6 14	171 48	-1200	+0008		+0008		+0.6	+0.5	+0.3	+0.3	1.01		Marshall Islands; Mili Atoll; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+326	6767	Dodo Passage	7 08	171 42	-1200	+0000		+0000		+0.5	+0.5	+0.2	+0.4	0.97		Marshall Islands; Arno Atoll; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+326	6768	Djarrit	7 08	171 21	-1200	+0007		+0007		+0.4	+0.4	+0.4	+0.3	0.98		Marshall Islands; Majuro Atoll; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6769	South East Pass	5 55	169 39	-1200	-0005		-0005		+0.3	+0.3	0.0	+0.4	0.88		Marshall Islands; Jaluit Atoll; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6771	Ailinglapalap Atoll	7 17	168 45	-1200	+0010		+0010		+0.4	+0.3	+0.3	+0.4	0.92		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6772	Maloelap Atoll	8 43	171 14	-1200	-0003		-0003		+0.4	+0.4	+0.3	+0.3	0.90		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6775	Wotje Atoll	9 28	170 14	-1200	-0008		-0008		+0.3	+0.3	+0.2	+0.4	0.85		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6776	KWAJALEIN ATOLL	8 44	167 44	-1200	STANDARD PORT								0.58	*	Marshall Islands; See Table V
+327	6776a	Roi-Namur Island	9 24	167 29	-1200	+0000		+0000		+0.4	+0.4	+0.3	+0.4	0.92	*	Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6777	Likiep Atoll	9 49	169 17	-1200	+0002		+0002		+0.3	+0.4	+0.3	+0.4	0.92		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6782	Rongerik Atoll	11 23	167 31	-1200	-0010		-0010		+0.3	+0.4	+0.3	+0.4	0.90		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6783	Rongelap Atoll	11 09	166 54	-1200	-0004		-0004		+0.3	+0.3	-0.1	+0.4	0.86		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6786	Bikini Atoll	11 36	165 33	-1200	-0015		-0015		+0.3	+0.3	+0.4	+0.4	0.92		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6787	Enewetak Atoll	11 26	162 23	-1200	+0003		+0002		0.0	+0.1	+0.2	+0.4	0.79		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6787a	Runit Island	11 33	162 21	-1200	-0002		-0002		+0.1	+0.2	+0.2	+0.4	0.79		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6788	Ujelang Atoll	9 46	160 58	-1200	+0006		+0006		+0.1	+0.1	+0.2	+0.4	0.80		Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6790	Wake Island	19 17	166 37	-1200	-0026		-0025		-0.5	-0.3	-0.2	+0.1	0.34	U	Marshall Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6792	Kosrae Island	5 20	163 01	-1200	+0006		+0006		+0.3	+0.3	+0.4	+0.4	0.92		Caroline Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6795	Pohnpei Harbour	6 59	158 13	-1100	-0103		-0058		-0.2	-0.1	+0.2	+0.4	0.70	U	Caroline Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6795a	Matalanim Harbour	6 52	158 21	-1100	-0108		-0109		+0.1	+0.1	+0.3	+0.5	0.82		Caroline Islands; Bezug Kwajalein Atoll; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6796	Kapingamarangi	1 06	154 47	-1100	-0645		-0550		-0.4	-0.7	-0.1	0.0	0.65	t	Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6797	Oroluk Island	7 40	155 10	-1100	-0735		-0705		-0.6	-0.7	-0.2	0.0	0.59	t	Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6798	Nomoi Islands	5 20	153 44	-1100	p		p		-0.5	-0.7	-0.2	0.0	0.62		Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6798a	Moro Tu	5 29	153 33	-1100	p		p		-0.5	-0.7	-0.2	0.0	0.61		Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6800	Hall Islands	8 36	152 15	-1100	p		p		-0.7	-0.8	-0.2	0.0	0.51		Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6800a	Nomuuin To	8 27	151 47	-1000	p		p		-0.8	-0.9	-0.2	-0.1	0.47		Caroline Islands; Bezug Valparaiso; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+327	6801	Chuuk Islands	7 27	151 51	-1000	-0001		-0036		-0.7			-0.2	0.25	UT	Caroline Islands; Bezug Lae; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+327	6802	Namonuito Islands	8 35	149 39	-1000	p		p		-0.6			-0.1	0.37	T	Caroline Islands; Bezug Lae; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+327	6802a	Onari To	8 45	150 20	-1000	-0025		+0205		-0.6			-0.1	0.39	T	Caroline Islands; Bezug Lae; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+327	6803	Pulap Island	7 39	149 25	-1000	-0002		+0251		-0.6			0.0	0.41	T	Caroline Islands; Bezug Lae; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+327	6804	Puluwat Island	7 22	149 13	-1000	p		p		-0.6			-0.1	0.4	xT	Caroline Islands; Bezug Lae; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+327	6807	Lamotrek	7 28	146 23	-1000	p		p		-0.9	-0.9	-0.6	-0.3	0.52		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6811	Woleai Island	7 22	143 54	-1000	p		p		-0.9	-0.9	-0.5	-0.3	0.51		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6814	Ulithi Islands	9 55	139 40	-1000	+0313		+0307		-0.4	-0.4	-0.4	-0.2	0.80		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6814a	Yasoru To	10 02	139 46	-1000	+0255		+0256		-0.4	-0.5	-0.3	-0.1	0.82		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6815	Yap Island	9 30	138 08	-1000	+0255		+0254		-0.3	-0.4	-0.4	-0.2	0.85		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6816	Ngulu Islet	8 18	137 29	-1000	+0324		+0312		-0.3	-0.3	-0.4	-0.1	0.86		Caroline Islands; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+327	6818	Garukoru (Ngaregur)	7 45	134 38	-0900	-0022		-0022		-0.2	-0.2	-0.1	-0.1	1.05		Palau Islands; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6819	Toagel Mlungui	7 30	134 31	-0900	-0015		-0015		-0.2	-0.2	-0.1	0.0	1.08		Palau Islands; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6820	Malakal Harbour	7 20	134 28	-0900	-0001		+0013		-0.2	-0.1	0.0	-0.1	1.11	CU	Palau Islands; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6821	Ngesebus	7 03	134 16	-0900	+0014		+0012		-0.4	-0.2	-0.1	0.0	1.00		Palau Islands; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+327	6825	Helen Reef	2 59	131 49	-0900	+0000		-0002		-0.2	-0.2	0.0	0.0	1.07		Palau Islands; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+328	6827	Guam - Apra Harbour	13 27	144 39	-1000	+0347		+0329		-1.0	-0.9	-0.8	-0.3	0.42	CU	Marianas Islands; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+328	6827a	Guam - Pago Bay	13 25	144 48	-1000	+0300		+0303		-1.2	-1.1	-0.9	-0.3	0.31	CU	Marianas Islands; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+328	6828	Rota Island	14 08	145 08	-1000	+0346		+0350		-1.0	-0.8	-0.7	-0.1	0.52		Marianas Islands; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+328	6830	Saipan	15 12	145 43	-1000	+0344		+0343		-1.0	-0.9	-0.7	-0.2	0.46		Marianas Islands; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+328	6836	Pagan Island	18 08	145 46	-1000	+0350		+0350		-1.1	-0.9	-0.8	-0.2	0.45		Marianas Islands; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+328	7018	Fangcheng Gang	21 37	108 20	-0800	+0010		+0025		-0.3			-0.1	2.30	CT	China; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7019	Qinzhou	21 45	108 32	-0800	+0001		+0040		-0.3			0.0	2.4	CxT	China; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7021	BEIHAI GANG	21 29	109 05	-0800	STANDARD PORT								2.55		China; See Table V
+328	7025	Weizhou Dao	21 01	109 07	-0800	+0032		+0054		-0.4			+0.1	2.50	CT	China; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7025a	Shitou Bu	21 36	109 35	-0800					+1.3			-0.4	3.00	adTo	China; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7025b	Xingang Gangqu	20 04	110 18	-0800					-1.9			-0.9	1.50	o	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+328	7026	Xiuying Gangqu	20 02	110 17	-0800	p		p		-1.8			-1.0	1.40	CUT	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7027	Chengmai Gang	19 57	110 01	-0800					-0.8			-0.7	2.0	axTo	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7028	Yangpu Gang	19 44	109 11	-0800	p		p		-0.9			-0.3	1.95	CT	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7030	Basuo	19 06	108 37	-0800	p		p		-1.7			-0.5	1.45	CT	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7033	Sanya Gang	18 14	109 30	-0800	p		p		-2.7			-0.9	0.90	CT	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7034	Yulin Kou	18 13	109 32	-0800	p		p		-2.7			-0.8	0.94	T	China; Hainan Island; Bezug Beihai Gang; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7043	Mulan Tou (Hainan Head)	20 10	110 41	-0800	+0045		+0005		+0.1	+0.1	0.0	-0.1	1.10		China; Hainan Island; Bezug Carnarvon; Zeiten HHW/MLW, Hoehen MHHW..MLLW
+328	7047	Denglou Jiao	20 13	109 55	-0800	-0211		-0205		+1.3			+0.7	1.80	T	China; Bezug Qinhuangdao; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7048	Hai'an Gang	20 16	110 13	-0800	p		p		+0.8			+0.8	1.70	CT	China; Bezug Qinhuangdao; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+328	7050	Paracel Islands	16 33	111 37	-0800	+0007		-0030		+0.4	+0.5	+0.7	+0.6	1.0	x	China; Bezug Manila; Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7057	Zhanjiang Xingang	21 11	110 24	-0800	+0015		+0010		+0.5	+0.5	+0.3	+0.3	2.20	C	China; Kwang Chow Wan; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7057a	Tiaoshun Dao	21 18	110 25	-0800					+0.8	+0.7	+0.5	+0.5	2.4	adxo	China; Kwang Chow Wan; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7057b	Dahuang Jiang	21 06	110 32	-0800					+0.3	+0.3	+0.1	+0.1	2.0	adxo	China; Kwang Chow Wan; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7058	Maogang	21 29	111 01	-0800					+0.7	+0.1	-0.2	-0.4	1.80	o	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7058a	Xigezai	21 28	111 06	-0800					-0.1	0.0	0.0	+0.1	1.80	o	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7058b	Bohe Gangqu	21 30	111 14	-0800					-0.2	-0.1	-0.1	0.0	1.70	o	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7058c	Liantou Cun	21 26	111 15	-0800					-0.2	-0.2	0.0	0.0	1.70	o	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7059	Diancheng	21 26	111 13	-0800	+0031		+0023		0.0	+0.5	0.0	+0.4	2.0	x	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7060	Shuangyu Zui	21 31	111 38	-0800					-0.4	-0.3	0.0	-0.1	1.6	axo	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7060a	Canjiangtang	21 42	111 48	-0800					-0.1	+0.1	0.0	0.0	1.8	axo	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7061	Zhapo Gang Zuoyequ	21 35	111 49	-0800	-0041		-0037		-0.3	-0.2	+0.1	0.0	1.70	C	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7061a	Dongping Zuoyequ	21 45	112 13	-0800					-0.3	-0.2	+0.1	0.0	1.7	axo	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7062	Mang Zhou	21 41	112 27	-0800					-0.4	-0.3	0.0	-0.1	1.6	axo	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7063	Xiachuan Dao	21 37	112 32	-0800	+0003		+0001		-0.7	0.0	-0.2	+0.3	1.6	x	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7064	Shanzui Wan	21 51	112 41	-0800					+0.6	-0.2	+0.3	-0.3	1.6	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7064a	Tonggu	21 53	112 53	-0800					+0.4	-0.3	+0.2	-0.3	1.5	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7064b	Sanhu	22 04	113 06	-0800					+0.3			-0.2	1.5	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+328	7065	Hebao Dao	21 51	113 09	-0800	+0140		+0125		+0.3			-0.3	1.40	to	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+329	7066	Gaolan Dao	21 54	113 17	-0800	+0135		+0120		+0.2	0.0	+0.1	0.0	1.5	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7066a	Nanshui	22 02	113 14	-0800					+0.2			-0.3	1.4	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7067	Sanzao Dao	22 00	113 18	-0800					+0.1			-0.4	1.3	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7067a	Hengqin Wan	22 06	113 33	-0800					+0.2			-0.3	1.4	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7067b	Hengqin Dao	22 09	113 32	-0800					+0.1			-0.4	1.3	axo	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7068	Pakkai	22 36	113 07	-0800	+0502		+0619							o	China; Si Kiang; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7070	Macao Harbour	22 12	113 33	-0800	+0050		+0040		+0.8	+0.3	+0.8	+0.3	2.02	CP	Macao; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7071	Zhuhai Shi (Xiangzhou)	22 17	113 35	-0800	+0110		+0055		+0.3	-0.2	+0.2	-0.2	1.50	C	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7073	Chiwan Harbour (Shekou Gang)	22 28	113 53	-0800	+0110		+0055		+0.5	0.0	+0.4	-0.3	1.60	C	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7075	Heng Men Haikou	22 36	113 36	-0800	+0230				-0.1					o	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7076	Tailung Channel	22 48	113 20	-0800	+0420				-0.1					o	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7077	Shanban Zhou	22 43	113 39	-0800					+0.9	+0.3	+0.7	-0.1	1.90	Co	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7078	Xianwu Jiao	22 49	113 37	-0800	+0308		+0301		+1.0	+0.4	+0.7	-0.2	1.90		China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7079	Nizhou Tou	22 54	113 34	-0800	+0335		+0315		+0.8	+0.4	+0.7	-0.2	1.80		China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7080	HUANGPU (WHAMPOA DOCK)	23 05	113 28	-0800	STANDARD PORT								1.55	CU	China; Zhu Jiang (Canton River); See Table V
+329	7081	Guangzhou Shi	23 06	113 15	-0800	+0535		+0505		+0.1	-0.3	0.0	-0.3	1.34	C	China; Zhu Jiang (Canton River); Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7085	Guishan Dao	22 08	113 49	-0800	+0035		+0025		+0.1	-0.3	+0.2	-0.3	1.40	C	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7086	Wailingding Dao	22 06	114 02	-0800	+0005		+0008		0.0	-0.5	+0.1	-0.3	1.26		China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7087	Wenwei Zhou	21 49	113 56	-0800	+0013		+0025		-0.5	-0.6	-0.1	-0.2	1.1	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7092	Tsim Bei Tsui	22 29	114 00	-0800	+0152		+0135		+0.3	+0.2	-0.1	-0.4	1.45	H	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7093	Tap Shek Kok	22 23	113 55	-0800	+0127		+0056		+0.2	+0.1	+0.3	+0.1	1.6	x	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7094	Tsing Shan Wan	22 23	113 59	-0800	+0031		+0046		+0.1	0.0	+0.2	-0.1	1.47		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7094a	Lok On Pai	22 22	114 00	-0800	-0045		-0048		0.0	-0.1	-0.1	-0.3	1.34	H	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7096	West Brother	22 20	113 58	-0800	+0052		+0052		+0.2	0.0	+0.1	0.0	1.52		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7097	Tai O	22 15	113 51	-0800	+0038		+0026		0.0	-0.1	-0.1	-0.4	1.34	H	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7098	Shek Pik	22 13	113 53	-0800	+0018		+0011		+0.1	0.0	0.0	-0.1	1.46	t	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7099	Chi Ma Wan	22 14	114 00	-0800	+0001		-0004		0.0	-0.1	-0.1	-0.2	1.35	H	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7100	Ma Wan	22 21	114 03	-0800	+0022		+0016		+0.1	0.0	0.0	0.0	1.40		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7102	Tsing Yi	22 20	114 06	-0800	+0006		+0006		0.0	-0.1	-0.2	0.0	1.44		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7102a	Tsuen Wan	22 22	114 07	-0800	+0023		+0016		0.0	-0.1	-0.2	0.0	1.47		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7106	Yung Shue Wan	22 14	114 06	-0800	-0012		-0006		-0.2	-0.5	+0.1	-0.1	1.3	x	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7109	Heung Kong Tsai Wan (Aberdeen)	22 15	114 09	-0800	-0004		-0001		0.0	-0.2	+0.1	0.0	1.4	x	Hong Kong; Hong Kong Island; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7110	HONG KONG (QUARRY BAY)	22 18	114 12	-0800	STANDARD PORT								1.39		Hong Kong; Hong Kong Island; See Table V
+329	7122	Waglan Island	22 11	114 18	-0800	-0006		+0000		+0.1	+0.1	+0.2	+0.1	1.43	H	Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7124	Sai Kung Hoi	22 23	114 17	-0800	-0018		-0007		-0.1	-0.2	+0.2	0.0	1.40		Hong Kong; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7129	Ko Lau Wan	22 27	114 21	-0800	-0009		-0006		-0.1	0.0	0.0	0.0	1.45	H	Hong Kong; Mirs Bay; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7132	Tai Po Kau	22 27	114 11	-0800	-0001		+0000		0.0	0.0	-0.1	-0.1	1.36	H	Hong Kong; Mirs Bay; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7133	Yan Chau Tong (Village Rock)	22 32	114 17	-0800	-0010		-0010		-0.1	-0.4	0.0	-0.1	1.30		Hong Kong; Mirs Bay; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7134	Yantian Harbour	22 35	114 16	-0800	-0005		-0005		-0.4	-0.6	-0.2	-0.5	1.27	C	China; Mirs Bay; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7135	Ping Chau	22 33	114 26	-0800	+0010		+0010		-0.1	-0.4	0.0	-0.1	1.3	x	Hong Kong; Mirs Bay; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7137	Tuoning Liedao	22 27	114 38	-0800	-0005		+0010		-0.3	-0.4	0.0	-0.1	1.2	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7140	Aotou	22 43	114 32	-0800	-0041		+0016		0.0	0.0	-0.3	-0.3	1.30		China; Daya Wan; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7141	Tsang Chau	22 44	114 44	-0800	-0021		-0025		-0.2	-0.3	0.0	0.0	1.31		China; Daya Wan; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7142	Daxing Shan	22 34	114 55	-0800	+0014		+0000		-0.3	-0.3	-0.4	-0.4	1.1	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7143	Yanzhou Gang	22 42	114 58	-0800	+0010		+0017		-0.5	-0.4	-0.5	-0.4	1.0	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7144	Magong Gang	22 48	115 14	-0800	-0023		-0010		-0.4	-0.4	-0.5	-0.4	1.0	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7145	Honghai Wan	22 44	115 11	-0800	-0025		-0015		-0.5	-0.6	-0.2	-0.1	1.1	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7146	Shanwei Gang	22 46	115 22	-0800	-0015		+0000		-0.6	-0.7	-0.3	-0.3	1.00	C	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+329	7146a	Zhelang Jiao	22 40	115 34	-0800	-0029		+0024		-0.6	-0.6	-0.5	-0.5	0.9	x	China; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+330	7147	Jieshi Wan	22 48	115 40	-0800	+0346		+0320		-1.1	-1.0	-0.4	0.0	1.22		China; Bezug Weipa (Humbug Pt); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7151	Shibeishan Jiao	22 56	116 29	-0800	+0605		+0635		-1.5	-0.8	-0.2	-0.2	1.1	x	China; Bezug Weipa (Humbug Pt); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7152	Pratas	20 42	116 43	-0800	+0415		+0455		-1.9	-1.6	-0.9	-0.4	0.7	Cax	China; Bezug Weipa (Humbug Pt); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7153	Jinghai	23 00	116 32	-0800					-1.6	-1.2	-0.8	-0.5	0.9	adxo	China; Bezug Weipa (Humbug Pt); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7154	Haimen	23 12	116 36	-0800					-1.4	-1.0	-0.8	-0.5	1.0	adxo	China; Bezug Weipa (Humbug Pt); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7148	Jiazi Gang	22 51	116 05	-0800					+0.1			-0.2	0.7	adxTo	China; Bezug Albany; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+330	7149	Jiazi Jiao	22 49	116 06	-0800	-0110		-0145		0.0			-0.2	0.70	CT	China; Bezug Albany; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+330	7155	Mayu Dao	23 20	116 45	-0800	+0528		+0427		-0.9	-0.8	+0.2	-0.4	1.30	CU	China; Bezug Gove; Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7156	Gui Yu	23 20	116 38	-0800					-0.8	-0.8	+0.2	-0.4	1.40	Co	China; Bezug Gove; Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7156a	Guangyu Cun	23 25	116 34	-0800					-0.7	-0.7	+0.2	-0.3	1.40	Co	China; Bezug Gove; Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7157	HOUJIANG WAN	23 28	117 01	-0800	STANDARD PORT								1.7	dx	China; See Table V
+330	7159	Zhao'an Wan	23 36	117 17	-0800	+0500		+0410		-0.1	+0.3	+0.3	0.0	1.98		China; Bezug Gove; Zeiten HHW/MLW, Hoehen MHHW..MLLW
+330	7159a	Biao Jiao	23 14	116 48	-0800	+0320		+0155		-4.3	-3.4	-0.7	-0.5	1.3	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7159b	Yun'ao	23 24	117 06	-0800	+0255		+0135		-4.1	-3.1	-0.7	-0.5	1.4	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7159c	Aojiao	23 35	117 26	-0800	+0225		+0135		-3.5	-2.4	-0.6	-0.3	1.8	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7160	Dongshan Gang	23 45	117 31	-0800	+0215		+0135		-3.0	-1.9	-0.4	-0.2	2.16	C	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7160a	Gulei Tou	23 45	117 36	-0800	+0215		+0135		-3.0	-1.8	-0.4	-0.2	2.2	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7161	Bai Yu	23 55	117 52	-0800	+0200		+0145		-1.8	-1.1	-0.8	0.0	2.6	tx	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7161a	Jiangjun Ao	24 02	117 53	-0800	+0153		+0132		-1.8	-1.2			2.70	o	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7161b	Zhenhai Jiao	24 15	118 06	-0800	+0145		+0129		-1.0	-0.6			3.10	o	China; Xiamen Gang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7162	Dadan (Dao)	24 23	118 10	-0800	+0145		+0115		-0.8	-0.3	-0.5	0.0	3.1	tx	China; Xiamen Gang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7163	Xiamen Gang	24 27	118 04	-0800	+0145		+0133		-0.4	-0.2	-0.2	+0.1	3.20	CU	China; Xiamen Gang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7164	Zhangzhou	24 30	117 40	-0800	+0520									to	China; Xiamen Gang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7164a	Shuitou	24 25	118 17	-0800	+0136				-0.9	-0.7			2.90	o	China; Xiamen Gang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7165	Liaoluo Wan	24 25	118 26	-0800	+0011				-1.1	-0.8			2.80	o	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7169	Magong Port	23 34	119 35	-0800	+0047		+0027		-3.4	-2.6	-1.2	-0.3	1.70	U	Taiwan; Peng-hu Ch'un-tao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7170	Niu-kung Wan	23 39	119 31	-0800	+0108		+0052		-2.6	-1.9	-1.0	-0.2	2.1	x	Taiwan; Peng-hu Ch'un-tao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7171	Jibei Islet	23 44	119 37	-0800	+0048		+0043		-2.5	-1.9	-1.0	-0.2	2.1	x	Taiwan; Peng-hu Ch'un-tao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7173	Danshui	25 11	121 24	-0800	+0033		+0017		-3.2	-2.5	-1.2	-0.4	1.70		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7174	Taipei Port	25 10	121 24	-0800	+0012				-3.0	-2.3			1.80	o	Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7175	Hou-lung	24 37	120 45	-0800	+0041		+0025		-1.6	-1.3	-0.8	-0.4	2.50		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7176	Ta-an Kang	24 23	120 34	-0800	+0041		+0025		-1.3	-1.0	-0.8	-0.4	2.66		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7176a	Taichung Port	24 17	120 30	-0800	+0026		+0015		-1.4	-1.0	-0.7	-0.3	2.65		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7177	T'u-ko-k'u	24 11	120 29	-0800	+0050		+0033		-2.2	-1.6	-1.1	-0.5	2.18		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7178	Fangyuan	23 55	120 18	-0800	+0058		+0041		-2.3	-1.6	-1.1	-0.4	2.17		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7178a	Mailiao	23 47	120 10	-0800	+0026				-2.4	-1.8			2.1	xo	Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7179	Taixi	23 42	120 10	-0800	+0058		+0041		-3.1	-2.3	-1.4	-0.5	1.73		Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7179a	Boziliao	23 37	120 08	-0800	+0022				-3.1	-2.4			1.7	xo	Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7179b	Wengang	23 28	120 07	-0800	+0012				-3.9	-3.0			1.3	xo	Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+330	7167	Qimei Islet	23 13	119 25	-0800	+0047		+0028		-1.4	-0.2	-0.5	-0.1	1.2	x	Taiwan; Peng-hu Ch'un-tao (Pescadores Islands); Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+330	7168	Chiang-chun Kang-tao	23 22	119 31	-0800	+0042		+0017		-1.3	-0.1	-0.6	-0.1	1.2	x	Taiwan; Peng-hu Ch'un-tao (Pescadores Islands); Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+331	7179c	Dongshi	23 27	120 08	-0800	+0014				-4.0	-3.1			1.3	xo	Taiwan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7180	Budai Port	23 23	120 08	-0800	+0000		-0027		-1.1	-0.2	-0.5	-0.1	1.20		Taiwan; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+331	7180a	Jiangjun	23 13	120 05	-0800	+0136				-0.5	-0.3			1.0	xo	Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7181	Kuo-sheng Kang	23 06	120 01	-0800	+0055		+0030		-1.1	-0.8	-0.5	-0.5	0.70	t	Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7182	Anping	22 59	120 11	-0800	-0047		-0010		-1.2	-0.8	-0.6	-0.4	0.68		Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7182a	Yungan	22 49	120 12	-0800	-0027				-1.3	-0.9			0.6	xo	Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7183	Kaohsiung Port	22 37	120 17	-0800	-0102		-0041		-1.4	-1.0	-0.6	-0.4	0.60	J	Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7184	Tung-kang	22 28	120 27	-0800	-0113		-0056		-1.3	-1.1	-0.7	-0.4	0.60		Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7186	Ch'e-ch'eng	22 04	120 41	-0800	-0210		-0150		-1.1	-1.0	-0.6	-0.3	0.69		Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7187	Dabanlie Maodi	21 57	120 45	-0800	-0236		-0232		-0.9	-0.9	-0.5	-0.3	0.78		Taiwan; Bezug Hong Kong (Quarry Bay); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7188	Pa-tai Wan	22 01	121 33	-0800	-0102		-0102		-0.5	-0.4	-0.2	-0.2	0.88		Taiwan; Lan Yu; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7190	Nan-liao Wan	22 40	121 28	-0800	-0121		-0121		-0.5	-0.4	-0.2	-0.2	0.86		Taiwan; Lu Tao; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7191	Fu-Kang (Chia-lu-lan)	22 49	121 12	-0800	-0115		-0115		-0.4	-0.3	-0.1	-0.1	0.93	t	Taiwan; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7192	Ch'eng-kuang-ao	23 09	121 24	-0800	-0118		-0118		-0.3	-0.2	-0.1	-0.1	1.01		Taiwan; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7196	Su'ao Port	24 35	121 52	-0800	-0110		-0115		-0.4	-0.3	-0.1	0.0	0.99	t	Taiwan; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7198	Keelung	25 09	121 45	-0800	+0550		+0540		-0.8	-0.8	-0.6	-0.1	0.58	JCUt	Taiwan; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+331	7201	Shenhu Wan	24 37	118 40	-0800	+0115		+0100		-0.4	-0.2	-0.2	+0.1	3.33	C	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7201a	Xiangzhi	24 47	118 46	-0800	+0115		+0101		-0.3	-0.2			3.4	atxo	China; Quanzhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7201b	Shihu	24 49	118 43	-0800	+0131		+0111		0.0	+0.1			3.6	atxo	China; Quanzhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7202	Quanzhou Gang (Houzhu)	24 54	118 40	-0800	+0125		+0100		+0.1	+0.1	0.0	+0.1	3.60	C	China; Quanzhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7203	Chongwu	24 53	118 55	-0800	+0156		+0140		-0.1	0.0	-0.1	+0.1	3.51	C	China; Quanzhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7203a	Jia Shan	24 58	119 01	-0800	+0105		+0051		+0.2	+0.2			3.7	axo	China; Meizhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7203b	Fengwei Jiao	25 07	118 58	-0800	+0111		+0053		+0.5	+0.4			3.8	axo	China; Meizhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7204	Dongwu Cun	25 08	119 02	-0800	+0100		+0045		+0.9	+0.8	+0.4	+0.4	4.1	Cx	China; Meizhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7204a	Meizhou Dao	25 05	119 08	-0800	+0104		+0052		+0.5	+0.5			4.0	axo	China; Meizhou Wan; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7205	Wuqiu Yu	25 00	119 27	-0800	+0117		+0100		-0.3	-0.1	-0.5	-0.3	3.24		China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7205a	Kengkou	25 15	119 29	-0800	+0057		+0047		+0.5	+0.6			3.9	atxo	China; Nanri Shuidao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7206	Ren Yu	25 20	119 36	-0800	+0027		+0018		+0.1	0.0	0.0	0.0	3.57		China; Xinghu Shuidao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+331	7206a	Lianfeng	25 21	119 36	-0800	+0046		+0032		+0.4	+0.4			3.9	axo	China; Xinghu Shuidao; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7206b	Cao Yu	25 23	119 43	-0800	+0041		+0027		+0.4	+0.4			3.9	axo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7206c	Bitou Jiajiao	25 25	119 18	-0800	+0102		+0050		+1.2	+1.0			4.3	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7206d	Gaoshan Wan	25 25	119 34	-0800	+0045		+0028		+0.7	+0.6			4.0	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7206e	Guanyin Ao	25 27	119 51	-0800	+0033		+0020		0.0	+0.2			3.7	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7206f	Dongxiang Dao	25 35	119 54	-0800	+0028		+0016		-0.3	-0.1			3.4	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7207	Haitan Dao (Nianggong)	25 29	119 40	-0800	+0035		+0027		+0.5	+0.6	+0.3	+0.4	4.03	C	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7207a	Xiaolian Dao	25 40	119 39	-0800	+0032		+0031		+0.5	+0.5			3.9	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7208	Dongluo Dao	25 45	119 40	-0800	+0010		-0006		0.0	-0.1	0.0	0.0	3.4	x	China; Haitan Haixia; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7209	Baiquan Liedao	25 58	119 55	-0800	-0010		-0027		+0.3	+0.2	-0.1	-0.1	3.6	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7210	Meihua	26 01	119 40	-0800	+0016		+0032		0.0	+0.1			3.60	o	China; Minjiang Kou; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7211	MINJIANG KOU (CHUANSHI DAO)	26 08	119 40	-0800	STANDARD PORT								3.53		China; Minjiang Kou; See Table V
+332	7213	Mawei Gang	25 58	119 28	-0800	+0110		+0140		-1.0	-0.8	-0.6	0.0	2.96	C*	China; Minjiang Kou; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7214	Nan-tai	26 03	119 19	-0800	+0220									o	China; Minjiang Kou; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7216	Mazu Ao	26 10	119 55	-0800	-0020		-0035		+0.6	+0.3	0.0	-0.2	3.7	tx	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7216a	Beijiao Cun	26 23	119 57	-0800	+0002		-0018		0.0	+0.1			3.6	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7217	Tao Ao	26 26	119 49	-0800	+0006		-0021		+0.3	+0.3			3.8	axo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7218	Jitou	26 28	119 37	-0800	+0013		-0023		+0.8	+0.8			4.0	axo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7219	Sandu Dao	26 38	119 42	-0800	+0008		-0036		+1.4	+1.1	+0.3	+0.1	4.27		China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7220	Xiyang Dao	26 30	120 03	-0800	-0027		-0043		+0.1	0.0	-0.1	-0.1	3.5	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7221	Fuying Dao	26 35	120 08	-0800	-0015		-0029		-0.1	+0.1			3.5	atxo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7224	Shacheng Gang	27 10	120 25	-0800	-0104		-0121		-0.1	-0.2	-0.1	-0.1	3.4	x	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7228	Dasanpan Dao	27 52	121 10	-0800	-0130				-0.2	-0.3	+0.2	-0.1	3.4	xo	China; Ou Jiang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7230	Wenzhou Gang	28 01	120 39	-0800	-0020		+0025		-0.7	-1.0	-0.6	+0.2	2.96	C	China; Ou Jiang; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7230a	Damen Dao	27 58	121 08	-0800	-0108		-0127		-0.1	-0.2			3.6	xo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7231	Damaiyu	28 05	121 09	-0800	-0106		-0129		+0.2	0.0			3.7	xo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7232	Dongmen	28 20	121 13	-0800	-0036		-0111		+1.2	+0.8			4.3	xo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7233	Qingjiang	28 17	121 06	-0800	-0144		-0210		+0.5	+0.3			4.2	xo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7234	Kanmen	28 05	121 17	-0800	-0117		-0138		-0.5	-0.5			3.3	xo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7234a	Lutou Zui	28 15	121 35	-0800	-0105		-0123		-0.8	-0.6			3.2	txo	China; Bezug Minjiang Kou (Chuanshi Dao); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+332	7235	Xiadachen Dao	28 27	121 54	-0800	-0125		-0115		+0.9	+0.6	0.0	-0.1	2.99	C	China; Taizhou Liedao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7235a	Shangdachen Dao	28 29	121 53	-0800	-0059		-0049		+0.8	+0.8			3.0	txo	China; Taizhou Liedao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7235b	Langji Shan	28 32	121 37	-0800	-0053		-0042		+1.2	+1.0			3.2	txo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7236	Haimen Gang	28 41	121 27	-0800	-0031		-0018		+0.9	+0.8	-0.3	-0.1	2.9	Ctx	China; Taizhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7237	Dongji Dao	28 43	121 55	-0800	-0100		-0048		+0.9	+0.6			3.0	txo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7239	Shipu Gang	29 12	121 57	-0800	-0120		-0105		+1.0	+0.7	+0.1	+0.1	3.07	C	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7241	Nanjiu Shan	29 26	122 12	-0800	-0105		-0053		-0.1	-0.1	-0.4	-0.3	2.4	x	China; Jiushan Liedao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7244	Jiaoshan Jiao	29 39	121 54	-0800	-0057		-0044		-0.3	-0.3	-0.4	-0.3	2.3	x	China; Xiangshan Gang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7246	Pa Za Islets	29 30	121 35	-0800	-0020				+1.8				3.8	xo	China; Xiangshan Gang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7248	Xiazhi Dao	29 44	122 17	-0800	-0110		-0045		-0.2	-0.3	-0.4	-0.3	2.30	C	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7249	Zhitou Jiao	29 54	122 07	-0800	-0030		+0010		-0.5	-0.4			2.40	o	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7250	Yangxiaomao Dao	29 54	122 09	-0800	-0027		-0008		-0.5	-0.4	-0.4	-0.2	2.26		China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7251	Jiucai Shan	29 51	122 16	-0800	-0028		+0000		-0.7	-0.6			2.10	o	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7252	Qingzi Men	29 51	122 19	-0800	-0050		-0035		-0.2	-0.2	-0.3	-0.2	2.4	tx	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7253	Shenjiamen Gangqu	29 57	122 18	-0800	-0027		-0001		-0.3	-0.2			2.5	atxo	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7255	Dinghai Gangqu	30 01	122 06	-0800	-0005		+0030		-0.9	-0.6	-0.2	+0.1	2.26	C	China; Zhoushan Qundao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7256	Jintang Dao	30 00	121 55	-0800	+0044		+0132		-1.3	-1.2	-0.8	-0.3	1.7	atx	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+332	7257	ZHENHAI	29 59	121 45	-0800	STANDARD PORT								2.07	C	China; Yong Jiang; See Table V
+332	7258	Ningbo Gang	29 53	121 34	-0800	+0235		+0255		-1.4	-0.9	-0.5	+0.1	2.00	C*	China; Yong Jiang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7259	Beilun Gangqu	29 56	121 51	-0800	+0124		+0155		-1.1	-1.0	-0.4	+0.2	2.0	ax	China; Yong Jiang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7260	Ligang	30 04	121 51	-0800	+0142		+0152		-0.9	-0.8	-0.6	-0.2	2.0	ax	China; Yong Jiang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7261	Xihou Men	30 06	121 54	-0800	+0020		+0032		-0.7	-0.5	-0.6	-0.3	2.1	x	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7261a	Changbai Dao	30 12	122 03	-0800	+0116		+0135		-1.0	-0.9	-0.6	+0.1	2.0	atx	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7262	Yuxingnao Dao	30 21	121 52	-0800	+0137		+0213		-0.6	-0.3	-0.4	-0.2	2.26		China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7263	Tangnao Shan	30 36	121 58	-0800	+0112		+0120		-0.3	-0.2			2.4	axo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7264	Changtu Gang	30 15	122 18	-0800	-0013		+0006		-0.3	-0.3	-0.2	-0.1	2.38	C	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7265	Xiasanxing Dao	30 26	122 32	-0800	-0025		-0022		-0.5	-0.4			2.3	axo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7266	Xiaoqu Shan	30 31	122 16	-0800	+0054		+0050		-0.4	-0.4			2.4	axo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7269	Baijie Shan	30 37	122 25	-0800	-0005		+0005		-0.1	-0.1	-0.2	-0.1	2.5	tx	China; Shengsi Liedao; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7270	Daji Shan	30 49	122 10	-0800	+0000		+0010		-0.1	-0.1	-0.3	-0.2	2.5	x	China; Hangzhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7272	Nanhui Zui	30 51	121 52	-0800	+0139		+0229		+0.2	+0.1			2.6	atxo	China; Hangzhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7273	TANXU SHAN	30 37	121 37	-0800	STANDARD PORT								2.7	x	China; Hangzhou Wan; See Table V
+333	7273a	Jinshan Zui	30 43	121 20	-0800	+0245		+0329		+1.3	+0.9			3.1	atxo	China; Hangzhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7273b	Wangpan Shan	30 30	121 20	-0800	+0253		+0346		+0.8	+0.6			3.0	atxo	China; Hangzhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7274	ZHAPU	30 35	121 06	-0800	STANDARD PORT								3.50	C	China; Hangzhou Wan; See Table V
+333	7275	Baitashan	30 26	120 58	-0800	+0303		+0341		+4.9	+3.6	+1.4	+0.2	5.2	x	China; Hangzhou Wan; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7277	Haining	30 25	120 32	-0800	+0500				+1.5					*o	China; Qiantang Jiang; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7278	Sheng Shan	30 43	122 48	-0800	-0019		-0017		-0.2	-0.2			2.5	axo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7278a	Qingshatan	30 45	122 27	-0800	+0000		-0003		-0.4	-0.5			2.3	axo	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7279	Xiluhua Dao	30 49	122 37	-0800	-0015		+0010		-0.1	-0.1	0.0	0.0	2.63	C	China; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7280	CHANGJIANG APPROACHES (LUHUASHAN)	30 49	122 36	-0800	STANDARD PORT								2.63		China; See Table V
+333	7281	Sheshan Dao	31 25	122 14	-0800	-0135		-0235		+0.5	+0.2	+0.3	-0.4	2.2	Cx	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7282	Zhongjun	31 07	121 54	-0800	-0010		-0140		+0.5	+0.3	+0.1	-0.5	2.25	C	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7282a	Hengsha	31 18	121 51	-0800	-0023		-0043		+0.3	+0.1			2.1	atxo	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7283	Heqing	31 16	121 43	-0800	-0025		-0120		+0.1	+0.1	0.0	-0.4	2.0	x	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7283a	Gaoqiao	31 22	121 35	-0800	+0005		-0020		+0.1	0.0	-0.1	-0.4	2.04	C	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+333	7284	WUSONG	31 24	121 31	-0800	STANDARD PORT								2.02		China; Changjiang (Yangtze Kiang); See Table V
+333	7285	Shanghai	31 15	121 29	-0800	+0050		+0045		-0.3	-0.7	-0.4	-0.6	1.54	C	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7285a	Buzhen	31 32	121 36	-0800	+0023		+0028		+0.2	+0.1			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7285b	Shidong Kou	31 28	121 25	-0800	+0059		+0112		-0.3	0.0			1.90	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7285c	Nanmen Gang	31 37	121 25	-0800	+0108		+0125		0.0	+0.2			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7286	Liuhe Kou	31 31	121 18	-0800	+0048		+0103		-0.3	-0.1			1.90	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7286a	Qinglonggang	31 52	121 14	-0800	+0156		+0238		+0.1	+0.3			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7287	Taicang Container Terminal	31 37	121 14	-0800	+0055		+0114		-0.1	0.0			2.00	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7288	Changshu	31 46	120 59	-0800	+0220		+0235		-0.1	0.0	+0.2	-0.2	2.00		China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7289	Kuzi Gang	31 55	120 54	-0800	+0245		+0313		0.0	0.0			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7289a	Tianshenggang	32 02	120 45	-0800	+0320		+0340		-0.1	0.0			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7290	Duanshan Gang	32 01	120 32	-0800	+0345		+0420		-0.1	0.0			2.10	o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7290a	Zhangjia Gang	31 58	120 24	-0800					-0.2	0.0			2.1	xo	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7291	Jiangyin	31 55	120 14	-0800	+0515		+0610		-1.5	-1.3	-0.6	-0.7	1.07		China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7294	Zhenjiang	32 13	119 26	-0800	+0800		+0940							*o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7296	Nanjing	32 06	118 45	-0800	+1040									*o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7298	Wuhu	31 20	118 21	-0800	+1500									*o	China; Changjiang (Yangtze Kiang); Bezug Wusong; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7301	San Chia Chun	32 01	121 42	-0800	+0117		+0130		-0.8	-0.6	-0.8	-0.5	2.0	x	China; Huang Hai (Yellow Sea); Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+333	7302	Lusi Gang	32 08	121 37	-0800					+1.1	+0.6			3.1	xo	China; Huang Hai (Yellow Sea); Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7302a	Xiaoyang Gang	32 36	120 56	-0800					+5.8	+4.4			4.4	xo	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7303	San Se Tang	32 38	120 54	-0800	-1055		-1055		+1.1	+1.0	+0.3	+0.2	2.0	tx	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7306	Sin Yang Kau	33 38	120 35	-0800	-1224		-1227		+0.9	+0.9	+0.3	+0.3	1.9	x	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7307	Sheyanghe Kou	33 49	120 30	-0800					+0.4	+0.6			1.7	xo	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7310	Kaishan Dao	34 35	119 50	-0800	+1105		+1102		+1.2	+1.0	+0.6	+0.4	2.1	x	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7312	Lianyungang Gang	34 45	119 27	-0800	+0915		+0946		+2.6	+2.3	+0.9	+0.5	2.90	CU	China; Huang Hai; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7313	LANSHANTOU	35 05	119 21	-0800	STANDARD PORT								3.00		China; See Table V
+334	7314	RIZHAO GANG	35 22	119 33	-0800	STANDARD PORT								2.70		China; See Table V
+334	7315	Huangjiatang Wan	35 32	119 45	-0800	+0826		+0823		+1.6	+1.4	+0.6	+0.4	2.3	x	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7316	Lingshan Dao	35 46	120 10	-0800	+0722		+0836		+1.4	+1.2			2.20	o	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7318	Qingdao Gang	36 06	120 20	-0800	+0710		+0830		+1.7	+1.5	+0.6	+0.3	2.39	CU	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7318a	Qingdao Wan	36 03	120 19	-0800	+0800		+0823		+1.6	+1.5			2.40	o	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7319	Laoshan Gang	36 06	120 32	-0800	+0740		+0735		+1.5	+1.6	+0.4	+0.4	2.3	tx	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7320	Chaolian Dao	35 54	120 53	-0800	+0651		+0805		+0.7	+0.7			1.80	o	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7322	Nu Dao	36 23	120 50	-0800	+0720		+0715		+1.4	+1.4	+0.4	+0.4	2.2	tx	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7324	Fengcheng	36 41	121 14	-0800	+0645		+0640		+1.1	+1.3	+0.3	+0.5	2.10	t	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7326	Gulong Zui	36 44	121 38	-0800	+0610		+0605		+0.9	+1.1	+0.3	+0.5	2.00	t	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7329	Jinghai Jiao	36 51	122 11	-0800	+0550		+0545		+0.6	+0.8	+0.2	+0.4	1.8	tx	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7330	SHIDAO GANGQU	36 52	122 25	-0800	STANDARD PORT								1.60	C	China; See Table V
+334	7331	Chu Dao	37 03	122 34	-0800					-0.4	+0.1	+0.3	0.0	1.3	xo	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7332	Sanggou Wan	37 03	122 29	-0800	+0435		+0435		0.0	+0.4	0.0	+0.4	1.5	tx	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7332a	Mata Jiao	37 12	122 36	-0800					-0.7	-0.1	+0.2	0.0	1.1	xo	China; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7333	Waizhe Dao	37 16	122 33	-0800	-0800		-0755		-1.1	-0.7	-0.3	-0.4	1.2	x	China; Bezug Gove; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+334	7334	Longxu Wan	37 23	122 40	-0800	-0840		-0815		-1.5	-1.1	-0.3	-0.5	1.0	x	China; Bezug Gove; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+334	7334a	Longxu Dao	37 23	122 42	-0800					-1.8	-0.7	-0.4	-0.3	0.9	xo	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+334	7335	Malan Wan	37 25	122 39	-0800	+0036		+0034		-1.5	-0.5	-0.5	0.0	1.1	x	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+334	7336	Jiming Dao	37 27	122 29	-0800	+0019		+0005		-1.3	-0.3	-0.5	0.0	1.2	x	China; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW (Kopf ohne Zeitart), Hoehen MHHW..MLLW
+334	7338	Weihai Gang	37 31	122 08	-0800	+0342		+0351		+0.1	+0.1	+0.1	0.0	1.30	C	China; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7341	Lian Shi	37 29	121 39	-0800	p		p		0.0	+0.1	0.0	0.0	1.2	x	China; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7341a	Kongtong Dao	37 33	121 30	-0800	+0325		+0325		+0.3	+0.4			1.30	o	China; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7342	Yantai Gang	37 33	121 23	-0800	p		p		+0.4	+0.5	+0.1	+0.1	1.40	CU	China; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7343	Bajiao	37 39	121 08	-0800	+0320		+0320		+0.2	+0.3			1.3	atxo	China; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+334	7346	Nanhuangcheng Dao	38 21	120 54	-0800	+0530		+0535		-6.8	-5.0	-2.3	-0.2	1.0	x	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7347	Penglai Gang	37 50	120 44	-0800					-7.1	-5.1			0.95	Co	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7349	TANGLANG DAO	37 59	120 41	-0800	STANDARD PORT								0.9	tx	China; Bohai Haixia; See Table V
+334	7350	Sang Dao	37 46	120 27	-0800	+0640		+0640		-7.3	-5.6	-2.6	-0.2	0.7	atx	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7351	Luanjiakou	37 46	120 37	-0800	+0540		+0540		-7.2	-5.4	-2.4	-0.2	0.8	atx	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+334	7353	Longkou Gang	37 39	120 19	-0800	+0715		+0655		-2.1	-2.7	-1.7	-0.5	0.70	Ct	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7353a	Laizhou Gang	37 25	119 57	-0800					-1.8	-1.9	-1.3	-0.1	1.0	Cxo	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7354	Diaolong Zui	37 21	119 51	-0800					-1.6	-1.9	-1.6	-0.3	1.0	xo	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7355	FUYUNG TAU	37 19	119 49	-0800	STANDARD PORT								1.0	x	China; Bohai Gulf; See Table V
+334	7356	Weihe Kou	37 11	119 31	-0800					-1.8	-2.1	-1.7	-0.4	0.8	xo	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7357	Xiaoqinghe Kou	37 18	119 04	-0800					-1.4	-1.6	-1.7	-0.6	0.9	xo	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7358	Siaoching Ho Bar	37 20	119 03	-0800	+0425		+0419		-1.9	-2.0	-1.3	-0.4	1.0	x	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7358a	Dongying Gang	38 05	118 57	-0800					-2.3			-0.4	0.7	axo	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7358b	Dongfeng Gang	38 01	118 01	-0800					-0.9	-0.8	-0.5	-0.1	1.80	o	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+334	7359	Dakou He	38 15	117 50	-0800	+0032		+0125		0.0	0.0	-0.1	0.0	2.3	tx	China; Bohai Gulf; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7365	Qihe Kou	38 36	117 35	-0800	+0010		+0055		+0.1	+0.1	-0.2	+0.1	2.53		China; Bezug Tianjin Gang; Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+335	7366	TIANJIN GANG	38 58	117 44	-0800	STANDARD PORT								2.41		China; Hai He; See Table V
+335	7367	Dagu	39 00	117 42	-0800	-0015		-0010		0.0	0.0	-0.3	+0.4	2.41		China; Hai He; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7368	Tianjin (Tientsin)	39 09	117 12	-0800	+0400									o	China; Hai He; Bezug Tianjin Gang; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7370	Caofeidian	38 56	118 30	-0800	-0815		-0845		+1.1	+1.1	+0.7	-0.1	1.70		China; Bezug Carnarvon; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+335	7371	Jingtang	39 12	119 01	-0800	-1000		-1000		+0.2	+0.3	+0.5	-0.2	1.30	C	China; Bezug Carnarvon; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+335	7375	Dapuhe Kou	39 40	119 21	-0800	-0415		-0345		-0.3	-0.2	-0.2	+0.1	1.0	x	China; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7378	Laolong Tou	39 58	119 48	-0800					0.0			0.0	0.8	dxTo	China; Liaodong Wan; Bezug Qinhuangdao; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+335	7379	Huanhaisi Dizui	40 00	119 56	-0800	-0130		-0132		-0.1			+0.2	0.80	T	China; Liaodong Wan; Bezug Qinhuangdao; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+335	7381	Hsinlutu	40 08	120 12	-0800	-0231		-0212		0.0			+0.3	0.78	T	China; Liaodong Wan; Bezug Qinhuangdao; Zeiten HHW/LLW, Hoehen MHHW..MLLW; MLHW/MHLW Dreieck
+335	7383	Tuanshan Chiao (Sand Point)	40 14	120 28	-0800	+0115		+0115		-0.1	-0.8	-0.9	0.0	0.76	Cd	China; Bezug Zaliv Tukharka; Zeiten MHW/MLW, Hoehen MHHW..MLLW
+335	7385	Changshansu	40 23	120 35	-0800	+0230		+0230		+0.8	+0.1	-0.4	+0.5	1.43	d	China; Bezug Zaliv Tukharka; Zeiten MHW/MLW, Hoehen MHHW..MLLW
+335	7388	Huludao Gang	40 43	121 00	-0800	-0302		-0300		+0.2	-0.6	-0.6	-0.3	1.52		China; Bezug Gove; Zeiten MHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+335	7392	Liaohe Kou	40 32	122 04	-0800	-0335		-0332		+0.6	+0.3	-0.4	0.0	2.0	x	China; Liao He; Bezug Gove; Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+335	7393	Yingkou	40 38	122 09	-0800	-0333		-0331		+0.9	+0.1	-0.5	-0.1	2.02	C	China; Liao He; Bezug Gove; Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+335	7394	Yingkou Gangqu	40 41	122 16	-0800	-0345		-0346		+0.9	+0.4	-0.6	-0.2	2.0	x	China; Liao He; Bezug Gove; Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+335	7397	Bayuquan	40 17	122 05	-0800	-0415		-0415		+0.7	0.0	-0.4	-0.1	1.90	C	China; Bezug Gove; Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+335	7401	Changxing Dao	39 38	121 28	-0800	-0150		-0230		+0.3	-0.4	-0.5	-0.1	1.00	Cd	China; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7403	Xizhong Dao	39 24	121 17	-0800	-0355		-0420		+0.3	-0.2	-0.1	-0.1	1.18		China; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7405	Boji Dao	39 23	121 45	-0800	-0324		-0340		+0.7	+0.3	-0.1	+0.1	1.42		China; Pulandian Wan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7407	Hulu Dao	39 16	121 36	-0800	-0418		-0437		+0.6	+0.1	-0.1	0.0	1.30	C	China; Pulandian Wan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+335	7411	Yingzhengzi Wan	38 58	121 18	-0800	p		p		-6.7	-4.8	-2.1	0.0	1.18		China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+335	7414	Chang Zui	38 47	121 08	-0800	+0615		+0615		-6.7	-4.9	-2.2	-0.1	1.07	t	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+335	7416	Lushunkou	38 48	121 15	-0800	+0525		+0530		-6.0	-4.3	-2.0	0.0	1.49	t	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+335	7417	Xiaobing Dao	38 49	121 31	-0800	+0515		+0525		-5.9	-4.2	-2.0	0.0	1.57	t	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+335	7418	Yu Yan	38 34	121 39	-0800	+0510		+0515		-5.8	-4.2	-1.9	0.0	1.6	tx	China; Bohai Haixia; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7421	Dalian Gang (Dairen Ko)	38 56	121 40	-0800	+0511		+0511		-5.8	-4.2	-2.0	-0.1	1.63	CJU	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7422	Dayaowan	39 00	121 53	-0800	+0510		+0510		-5.4	-3.9			1.8	dtxo	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7424	Changjiang Ao	39 08	122 06	-0800	+0440		+0440		-5.1	-3.6	-1.7	+0.1	2.01	t	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7427	Dachangshan Dao	39 16	122 35	-0800	+0420		+0420		-4.5	-3.2	-1.5	+0.2	2.32	t	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7428	Xiaochangshan Dao	39 14	122 40	-0800	+0405		+0410		-4.6	-3.2	-1.5	+0.1	2.32	C	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7429	Haiyang Dao	39 04	123 09	-0800	+0355		+0355		-4.6	-3.2	-1.4	+0.2	2.32	t	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7432	Dawangjia Dao	39 27	123 03	-0800	+0400		+0405		-3.9	-2.6	-1.4	+0.2	2.64	t	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7435	Dalu Dao	39 45	123 45	-0800	+0335		+0340		-2.9	-1.8	-0.9	+0.5	3.30	Ct	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7436	Qianyang	39 46	123 33	-0800	+0405		+0405		-3.3	-1.9	-1.4	+0.2	2.96	t	China; Yalu Gulf; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7437	Laoxi Shuidao	39 47	124 05	-0800	+0405		+0425		-2.5	-1.6			3.50	to	China; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7439	Sin Do	39 48	124 16	-0800	+0340		+0340		-2.2	-1.5	-0.7	+0.3	3.54	t	North Korea; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7440	Donggang Shi	39 53	124 12	-0800	+0340		+0442		-3.0	-2.0	-1.2	+0.1	3.05	*d	China; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7441	Tuyup'o	39 56	124 20	-0800	+0353		+0513		-3.8	-2.6	-1.5	0.0	2.59	*d	North Korea; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7442	San-Tao-Lang-T'ou	40 03	124 20	-0800	+0430		+0620							*do	China; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7443	Dandong Gang	40 07	124 24	-0800	+0520		+0705		-4.8	-3.9	-2.3	-0.1	1.67	*d	China; Yalu Jiang (Amnok Kang); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7445	Suun Do	39 42	124 25	-0800	+0325		+0331		-2.4	-1.5	-0.8	+0.4	3.54		North Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7448	Ka Do	39 31	124 40	-0900	+0425		+0425		-2.4	-1.6	-0.9	+0.3	3.45	t	North Korea; Korea West Coast; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7450	Nap Do	39 16	124 43	-0900	+0405		+0405		-2.7	-1.9	-0.8	+0.3	3.30	t	North Korea; Korea West Coast; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7452	Unmu Do	39 25	125 07	-0900	+0425		+0425		-1.9	-1.2	-0.6	+0.4	3.76	t	North Korea; Korea West Coast; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7457	Sok To	38 38	125 00	-0900	+0330		+0330		-3.8	-2.7	-1.2	+0.2	2.71	t	North Korea; Taedong Gang; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7458	P'i Do	38 40	125 10	-0900	+0345		+0345		-2.9	-1.8	-1.1	+0.3	3.21	*t	North Korea; Taedong Gang; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7468	Monggum P'o	38 11	124 47	-0900	+0235		+0240		-5.0	-3.5	-1.6	+0.2	2.11	t	North Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7469	Wollae Do (Getsnai Tau)	38 03	124 49	-0900	+0110		+0110		-5.1	-3.8	-1.6	+0.2	2.06	t	North Korea; Huang Hai (Yellow Sea); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7470	Baengnyeongdo	37 57	124 44	-0900	+0122		+0124		-5.0	-3.7	-1.4	+0.2	2.10	K	South Korea; Huang Hai (Yellow Sea); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7471	Daecheongdo	37 50	124 43	-0900	+0100		+0100		-5.2	-3.8	-1.4	+0.2	2.06	Kt	South Korea; Huang Hai (Yellow Sea); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7474	Sunwi Do	37 45	125 19	-0900	+0035		+0035		-3.6	-2.6	-1.2	+0.2	2.79	Kt	North Korea; Huang Hai (Yellow Sea); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7475	Mu Do	37 44	125 35	-0900	+0015		+0022		-2.1	-1.5	-0.6	+0.2	3.59		North Korea; Huang Hai (Yellow Sea); Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7477	Daeyeonpyeongdo	37 39	125 43	-0900	+0026		+0021		-1.9	-1.4	-0.4	+0.4	3.68	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7479	Jumundo	37 39	126 14	-0900	+0017		+0018		-0.2	0.0	0.0	+0.5	4.46		South Korea; Han Gan; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7480	Ganghwado (Oepori)	37 42	126 23	-0900	+0043		+0041		-0.4	-0.4	+0.2	+0.6	4.54	K	South Korea; Han Gan; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7482	Seoul	37 33	126 57	-0900	+0430									o	South Korea; Han Gan; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7484	Sun Tol Mok	37 40	126 32	-0900	+0055									o	South Korea; Yom Ha; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7486	INCHEON	37 28	126 36	-0900	STANDARD PORT								4.64		South Korea; See Table V
+336	7487	Daemuuido	37 23	126 27	-0900	-0006		-0006		-0.2	-0.1	-0.1	+0.3	4.53		South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7489	Deokjeokdo	37 13	126 09	-0900	-0018		-0014		-1.0	-0.8	-0.4	+0.2	4.12	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7490	Yeongheungdao	37 15	126 26	-0900					-0.6	-0.5			4.33	o	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7491	Pungdohang	37 07	126 23	-0900					-0.7	-0.6			4.12	o	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7492	Pyeongtaek	36 58	126 49	-0900	-0017		-0005		0.0	0.0	0.0	+0.1	4.66	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7494	Daesan	37 00	126 21	-0900	-0027		-0027		-0.9	-0.6	-0.5	+0.2	4.14		South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7497	Mohang-ri	36 47	126 08	-0900	-0055		-0055		-2.0	-1.4	-0.7	+0.2	3.63		South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7498	Anheung	36 40	126 08	-0900	-0118		-0103		-2.1	-1.6	-0.6	+0.2	3.55	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7500	Boryeong Hang	36 24	126 29	-0900	-0146		-0115		-1.6	-1.2	-0.5	+0.3	3.82	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7501	Daecheon Hang	36 20	126 30	-0900	-0133		-0056		-2.3	-1.5	-0.1	+1.0	3.84		South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7503	Eocheongdo	36 07	125 59	-0900	-0141		-0141		-2.9	-2.2	-0.9	+0.1	3.05	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7504	Gunsan	35 58	126 38	-0900	-0151		-0118		-2.0	-1.5	-0.7	+0.2	3.62	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7505	Janghang	36 00	126 42	-0900	-0115		-0110		-1.7	-1.3	-0.6	+0.3	3.74	CJK	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7507	Daejang-ri	35 49	126 24	-0900	-0153		-0153		-2.5	-1.7	-0.9	+0.2	3.36		South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7508	Wido	35 37	126 18	-0900	-0217		-0158		-2.6	-1.8	-0.8	+0.2	3.31	K	South Korea; Bezug Incheon; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+336	7510	Anmado	35 21	126 01	-0900	+0457		+0457		+1.0	+0.8	-0.1	-0.2	2.98	K	South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+337	7512	Hampyeongman	35 09	126 21	-0900	+0445		+0457		+1.3	+1.1	-0.1	-0.2	3.15		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7515	Bukgang Sudo	34 51	126 05	-0900	+0355		+0407		+0.1	+0.2	-0.4	-0.3	2.52		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7517	Mokpo	34 46	126 22	-0900	+0443		+0418		+0.1	+0.1	-0.6	-0.6	2.43	CK	South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7519	Shihado	34 42	126 15	-0900	+0416		+0402		-0.5	-0.2	-0.7	-0.3	2.25		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7521	Hataedo	34 32	126 03	-0900	+0300		+0301		-0.8	-0.6	-0.7	-0.4	2.02		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7523	Bigeumdo	34 43	125 56	-0900	+0328		+0341		-0.5	-0.3	-0.6	-0.4	2.17		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7525	Heuksando	34 41	125 27	-0900	+0351		+0348		-1.0	-0.7	-0.8	-0.5	1.85	K	South Korea; Taehuksan Kundo; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7529	Usuyeong	34 35	126 19	-0900	+0341		+0333		-0.8	-0.5	-0.8	-0.5	2.03		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7530	Hajodo	34 18	126 03	-0900	+0327		+0316		-1.4	-1.0	-0.8	-0.5	1.76		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7530a	Seogeochado	34 15	125 55	-0900	+0212		+0211		-0.9	-0.7	-0.6	-0.3	1.93	K	South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7531	Byeokpajin	34 32	126 21	-0900	+0132		+0217		-0.7	-0.6	-0.5	-0.3	2.12	K	South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7531a	Modo	34 24	126 21	-0900	+0110		+0139		-0.9	-0.7	-0.7	-0.5	1.98	K	South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7532	Sangmado	34 27	126 25	-0900	+0111		+0124		-0.5	-0.4	-0.6	-0.4	2.15		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7533	Eoranjin	34 21	126 29	-0900	+0107		+0120		-0.7	-0.6	-0.6	-0.4	2.03		South Korea; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7534	Jukdo	33 18	126 09	-0900	+0053		+0055		-1.7	-1.3	-0.9	-0.4	1.54		South Korea; Korea Strait; Cheju Do; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7535	Hwasun	33 14	126 20	-0900	+0009		+0022		-1.7	-1.4	-0.9	-0.5	1.53		South Korea; Korea Strait; Cheju Do; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7536	Seogwipo	33 14	126 34	-0900	-0015		-0003		-1.7	-1.4	-0.9	-0.5	1.52	K	South Korea; Korea Strait; Cheju Do; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7538	Udo Sudo	33 30	126 54	-0900	-0016		-0003		-2.0	-1.6	-1.0	-0.5	1.36		South Korea; Korea Strait; Cheju Do; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7539	Jeju	33 32	126 33	-0900	+0039		+0107		-1.9	-1.5	-1.0	-0.5	1.42	K	South Korea; Korea Strait; Cheju Do; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7541	Chujado	33 58	126 18	-0900	+0108		+0127		-1.4	-1.1	-0.9	-0.5	1.68	K	South Korea; Korea Strait; Ch'uja Kundo; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7542	Soando	34 09	126 38	-0900	+0032		+0044		-1.2	-1.0	-0.8	-0.6	1.80		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7543	Wando	34 19	126 46	-0900	+0000		+0026		-0.8	-0.7	-0.6	-0.5	2.00	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7543a	Cheongsando	34 11	126 51	-0900	+0015		+0028		-1.1	-0.9	-0.7	-0.4	1.82		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7544	Geumdangdo	34 25	127 05	-0900	-0007		+0005		-0.7	-0.6	-0.5	-0.4	2.08		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7545	Geomundo	34 02	127 19	-0900	-0028		-0013		-1.4	-1.1	-0.8	-0.5	1.70	K*	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7548	NOKDONG	34 31	127 08	-0900	STANDARD PORT								2.09	K	South Korea; Korea Strait; See Table V
+337	7550	Narodo Hang	34 28	127 27	-0900	-0047		-0034		-0.9	-0.9	-0.7	-0.6	1.85		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7553	Yeosu	34 44	127 45	-0900	-0055		-0052		-1.0	-1.0	-0.7	-0.6	1.81	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7553a	Gwangyang	34 53	127 45	-0900	-0051		-0051		-0.8	-0.8	-0.7	-0.6	1.91	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7555	Yokjido	34 38	128 16	-0900	-0111		-0059		-1.6	-1.4	-1.0	-0.7	1.43		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7557	Samcheonpo	34 55	128 05	-0900	-0111		-0059		-1.3	-1.1	-0.9	-0.6	1.59	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7559	TONGYEONG	34 49	128 26	-0900	STANDARD PORT								1.41	K	South Korea; Korea Strait; See Table V
+337	7560	Jisepo	34 50	128 42	-0900	-0138		-0126		-2.5	-2.0	-1.4	-0.8	0.96	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7561	Jangseungpohang	34 52	128 44	-0900	-0133				-2.5	-2.0			0.89	to	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7561a	Neungpohang	34 53	128 44	-0900	-0136				-2.6	-2.1			0.94	to	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7562	Unpungpo	35 06	128 29	-0900	-0132		-0120		-2.2	-1.8	-1.2	-0.8	1.12		South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7563	Masan	35 12	128 35	-0900	-0130		-0118		-2.4	-2.0	-1.4	-0.8	0.98	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7564	Jinhaehang	35 08	128 39	-0900	-0117		-0127		-2.4	-2.0	-1.3	-0.8	0.98	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7565	Gadeokdo	35 01	128 49	-0900	-0123		-0128		-2.5	-2.0	-1.4	-0.8	0.95	K	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7565a	Busan New Port	35 05	128 47	-0900	-0133				-2.6	-2.1			0.92	Ko	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+337	7566	Busan	35 06	129 02	-0900	-0150		-0137		-3.1	-2.4	-1.6	-0.8	0.65	CJK	South Korea; Korea Strait; Bezug Changjiang Approaches (Luhuashan); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7567	Onsan Hang	35 27	129 21	-0900	+1046				-1.8	-1.3			0.30	ato	South Korea; Korea East Coast; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+338	7568	Ulsan	35 30	129 23	-0900	+1059		+1036		-1.8	-1.3	-0.7	-0.2	0.30	K	South Korea; Korea East Coast; Bezug Moji; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+338	7569	Gampo	35 48	129 30	-0900	p		p		-1.1	-0.9	-0.7	-0.2	0.14		South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7570	Pohang	36 03	129 23	-0900	p		p		-1.1	-1.0	-0.7	-0.3	0.12	K	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7571	Ganggu	36 21	129 24	-0900	p		p		-1.1	-0.9	-0.6	-0.3	0.13		South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7572	Chuksan	36 31	129 27	-0900	+1210		+1235		-1.1	-1.0	-0.7	-0.3	0.13	t	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7574	Jukbyeon	37 03	129 26	-0900	+1210		+1220		-1.1	-0.9	-0.7	-0.3	0.13	t	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7576	Mukho	37 33	129 07	-0900	+1225		+1220		-1.0	-0.9	-0.6	-0.2	0.19	Kt	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7577	Ulleungdo	37 30	130 55	-0900	+1240		+1245		-1.1	-0.9	-0.6	-0.3	0.16	Kt	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7580	Jumunjin	37 53	128 50	-0900	+1210		+1245		-1.0	-0.9	-0.6	-0.2	0.20	t	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7581	Sokcho	38 12	128 36	-0900	+1155		+1200		-1.0	-0.9	-0.6	-0.2	0.20	Kt	South Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7583	Jangjeon	38 45	128 12	-0900	+1206		+1237		-1.0	-0.8	-0.6	-0.2	0.20		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7585	Wonsan	39 09	127 27	-0900	+1210		+1205		-1.0	-0.8	-0.6	-0.2	0.22	Kt	North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7587	Seohojin	39 49	127 38	-0900	+1210		+1235		-1.0	-0.8	-0.6	-0.2	0.21	t	North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7589	Sinpo	40 00	128 12	-0900	+1210		+1243		-1.0	-0.8	-0.6	-0.2	0.22		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7591	Chaho	40 12	128 38	-0900	+1200		+1240		-1.0	-0.9	-0.6	-0.2	0.21	t	North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7594	Seongjin	40 40	129 13	-0900	+1209		+1245		-1.0	-0.8	-0.6	-0.2	0.23		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7597	Daeyanghwa Man	41 10	129 44	-0900	+1213		+1244		-1.0	-0.8	-0.6	-0.2	0.20		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7600	Sajin	41 59	130 00	-0900	+1214		+1244		-1.0	-0.8	-0.6	-0.2	0.20		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7603	Unggi	42 20	130 25	-0900	+1217		+1247		-1.0	-0.8	-0.6	-0.2	0.20		North Korea; Korea East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+338	7606	Sasuna Ko	34 38	129 24	-0900	-0009		-0013		-0.8	-0.7	-0.3	-0.2	0.80		Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7608	Tsuna Shima	34 25	129 16	-0900	-0005		-0009		-0.3	-0.3	-0.1	-0.1	1.07		Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7610	Tsutsu	34 07	129 11	-0900	-0005		-0016		-0.2	-0.2	-0.1	-0.1	1.17		Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7611	Izuhara Ko	34 12	129 18	-0900	-0010		-0021		-0.6	-0.5	-0.2	-0.1	0.93	CJ	Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7613	Takeshiki	34 18	129 18	-0900	+0005		+0000		-0.1	-0.2	-0.1	-0.1	1.18	t	Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7615	Oshika Wan	34 31	129 27	-0900	-0024		-0027		-1.0	-0.8	-0.5	-0.2	0.67		Japan; Tsu Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7618	Gonoura	33 45	129 41	-0900	+0010		+0007		-0.1	-0.1	0.0	+0.1	1.27		Japan; Iki Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7619	Katsumoto	33 51	129 42	-0900	+0017		+0013		-0.3	-0.3	-0.1	0.0	1.13		Japan; Iki Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7621	Ashibe	33 49	129 46	-0900	+0019		+0016		-0.6	-0.5	-0.2	-0.1	0.97		Japan; Iki Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7622	Konoura	33 16	129 05	-0900	-0011		-0015		+0.3	+0.2	+0.2	+0.1	1.50		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7625	Arikawa	32 59	129 07	-0900	-0028		-0031		+0.1	+0.1	+0.1	+0.1	1.42		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7626	Tai-No-Ura	32 57	129 06	-0900	-0103		-0103		+0.5	+0.3	+0.3	+0.1	1.59		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7628	Wakamatsu (Goto Retto)	32 53	129 01	-0900	-0016		-0019		+0.5	+0.4	+0.3	+0.1	1.62		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7631	Fukue (Goto Retto)	32 42	128 51	-0900	-0054		-0057		+0.4	+0.3	+0.3	+0.2	1.59		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7632	Tomie	32 37	128 46	-0900	-0059		-0102		+0.4	+0.3	+0.3	+0.2	1.61		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7633	Tamanoura	32 37	128 37	-0900	-0033		-0033		+0.5	+0.3	+0.2	+0.1	1.56		Japan; Goto Retto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7636	Me Shima	32 00	128 21	-0900	-0112		-0115		0.0	0.0	+0.1	+0.1	1.38		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7641	Konominato	33 51	130 29	-0900	+0042		+0039		-0.7	-0.5	-0.2	0.0	0.95		Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7642	Saito Saki	33 39	130 22	-0900	+0036		+0030		-0.3	-0.3	-0.1	-0.1	1.10		Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7643	Hakata Wharf	33 36	130 24	-0900	+0036		+0030		-0.4	-0.3	-0.1	0.0	1.10	C	Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7644	Hakata (Higashihama Wharf)	33 37	130 24	-0900	+0041		+0035		-0.4	-0.3	-0.1	0.0	1.10	J	Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7646	KARATSU	33 28	129 58	-0900	STANDARD PORT								1.18		Japan; Kyushu West Coast; See Table V
+338	7647	Yobuko	33 33	129 53	-0900	+0007		+0004		-0.2	-0.2	0.0	0.0	1.18	*	Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7648	Kariya	33 28	129 51	-0900	+0020		+0017		-0.1	-0.1	0.0	0.0	1.27		Japan; Kyushu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7649	Hase	33 19	129 49	-0900	+0018		+0014		+0.1	+0.1	+0.1	+0.1	1.40		Japan; Imari Wan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+338	7650	Matsuura	33 21	129 41	-0900	+0015		+0012		+0.1	+0.1	+0.1	+0.1	1.40		Japan; Imari Wan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7652	Kuroko Shima	33 22	129 34	-0900	-0016		-0019		+0.4	+0.3	+0.2	+0.1	1.55		Japan; Hirado Seto; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7652a	Usuka Wan	33 23	129 32	-0900	+0002		+0002		+0.2	+0.1	+0.1	0.0	1.44		Japan; Hirado Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7653	Shijiki Wan	33 12	129 23	-0900	-0018		-0021		+0.4	+0.3	+0.2	+0.1	1.57		Japan; Hirado Shima; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7656	Sasebo	33 09	129 43	-0900	-0043		-0043		+0.5	+0.4	+0.3	+0.2	1.65	CJU*	Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7658	Inourago	33 03	129 45	-0900	-0020		-0023		-0.3	-0.3	-0.1	0.0	1.14		Japan; Omura Wan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7659	Ogushi	33 04	129 49	-0900	+0215		+0210		-1.5	-1.1	-0.5	-0.1	0.50	t	Japan; Omura Wan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7660	Omura	32 54	129 57	-0900	+0220		+0215		-1.5	-1.1	-0.6	-0.1	0.50	t	Japan; Omura Wan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7661	Hizen Oshima	33 02	129 37	-0900	-0053		-0053		+0.6	+0.4	+0.3	+0.1	1.68		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7662	Matsushima	32 56	129 38	-0900	-0051		-0055		+0.6	+0.5	+0.3	+0.2	1.73		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7665	Koe	32 45	129 49	-0900	-0101		-0105		+0.6	+0.4	+0.2	+0.1	1.64		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7666	Nagasaki (Matsugae)	32 44	129 52	-0900	-0101		-0105		+0.5	+0.4	+0.3	+0.2	1.64	J*	Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7667	Fukahori	32 41	129 49	-0900	-0101		-0101		+0.6	+0.4	+0.3	+0.2	1.67		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7669	Kabashima Suido	32 33	129 47	-0900	-0103		-0107		+0.6	+0.5	+0.3	+0.1	1.66		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7672	Kuchinotsu	32 36	130 12	-0900	-0015		-0026		+1.1	+0.8	+0.5	+0.2	1.94		Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7673	Shimabara	32 46	130 22	-0900	-0005		-0009		+2.0	+1.5	+0.7	+0.2	2.37		Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7674	Oura	32 59	130 13	-0900	-0002		-0005		+2.6	+1.8	+0.9	+0.2	2.68		Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7675	Suminoe	33 12	130 12	-0900	+0026		+0048		+2.8	+2.0	+1.0	+0.2	2.80		Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7676	Miike	33 01	130 25	-0900	-0002		-0006		+2.5	+1.8	+0.9	+0.2	2.65	J	Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7678	Misumi	32 37	130 27	-0900	-0015		-0018		+1.6	+1.2	+0.6	+0.2	2.21	J	Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7679	Yanagi-No-Seto	32 32	130 25	-0900	-0016		-0020		+1.6	+1.2	+0.6	+0.2	2.19		Japan; Shimabara Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7681	Tomioka	32 32	130 02	-0900	-0101		-0105		+1.0	+0.7	+0.4	+0.2	1.86		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7682	Sakitsu Wan	32 19	130 01	-0900	-0113		-0117		+0.6	+0.4	+0.3	+0.1	1.67		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7684	Ushibuka	32 12	130 01	-0900	-0109		-0113		+0.5	+0.4	+0.3	+0.2	1.67		Japan; Yatsushiro Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7687	Yatsushiro	32 31	130 34	-0900	-0016		-0020		+1.5	+1.1	+0.6	+0.2	2.15		Japan; Yatsushiro Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7688	Minamata	32 11	130 22	-0900	-0022		-0014		+1.1	+0.8	+0.5	+0.2	1.95		Japan; Yatsushiro Kaiwan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7690	Akune	32 01	130 11	-0900	-0122		-0120		+0.4	+0.3	+0.3	+0.2	1.60		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7691	Sendai	31 51	130 13	-0900	-0125		-0128		+0.4	+0.4	+0.2	+0.2	1.60		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7692	Kushikino	31 43	130 16	-0900	-0129		-0133		+0.4	+0.3	+0.3	+0.2	1.60		Japan; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+339	7694	Bodomari	31 17	130 13	-0900	+0014		+0012		+0.5	+0.4	+0.3	0.0	1.50		Japan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7695	Makurazaki	31 16	130 18	-0900	+0004		+0002		+0.5	+0.4	+0.3	+0.1	1.50		Japan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7696	Yamagawa	31 12	130 38	-0900	+0004		+0002		+0.6	+0.5	+0.3	+0.1	1.54		Japan; Kagoshima Kaiwan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7696a	Kiire	31 23	130 33	-0900	+0004		+0002		+0.6	+0.5	+0.3	+0.1	1.55		Japan; Kagoshima Kaiwan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7697	Kagoshima	31 35	130 34	-0900	+0004		+0002		+0.7	+0.5	+0.3	0.0	1.55	CJ	Japan; Kagoshima Kaiwan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7697a	Tarumizu	31 29	130 42	-0900	+0004		+0002		+0.6	+0.5	+0.3	0.0	1.54		Japan; Kagoshima Kaiwan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7698	Kanoya	31 24	130 46	-0900	-0001		-0003		+0.7	+0.6	+0.3	+0.1	1.59		Japan; Kagoshima Kaiwan; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7700	Urauchi Wan	31 51	129 51	-0900	+0041		+0039		+0.7	+0.5	+0.4	+0.1	1.60		Japan; Shima Retto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7704	Kubi Shima	25 56	123 41	-0900	+0046		+0043		-0.3	-0.2	0.0	0.0	1.06		Japan; Nansei Shoto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7706	Yonaguni Shima (Kubura)	24 27	122 56	-0900	+0016		+0013		-0.4	-0.2	-0.1	0.0	1.00		Japan; Nansei Shoto; Sakishima Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7707	Funauki	24 20	123 44	-0900	+0021		+0018		-0.3	-0.2	0.0	0.0	1.02		Japan; Nansei Shoto; Sakishima Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7708	Hateruma	24 04	123 46	-0900	+0005		+0005		-0.4	-0.2	-0.1	0.0	1.00		Japan; Nansei Shoto; Sakishima Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7709	Ishigaki	24 20	124 10	-0900	+0011		+0008		-0.3	-0.2	0.0	0.0	1.07		Japan; Nansei Shoto; Sakishima Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7712	Hirara	24 48	125 17	-0900	+0015		+0012		-0.3	-0.2	0.0	-0.1	1.03		Japan; Nansei Shoto; Sakishima Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+339	7712a	Minami-Daito Shima	25 52	131 14	-0900	-0033		-0036		-0.3	-0.2	-0.1	-0.2	0.98	C	Japan; Nansei Shoto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7713	Kanegusuku	26 21	126 45	-0900	-0004		-0007		0.0	0.0	0.0	-0.1	1.17		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7714	Kerama Kaikyo (Zamami)	26 14	127 18	-0900	-0004		-0007		0.0	0.0	0.0	-0.1	1.16		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7716	NAHA	26 13	127 40	-0900	STANDARD PORT								1.18		Japan; Nansei Shoto; Okinawa Gunto; See Table V
+340	7716a	Itoman	26 08	127 40	-0900	-0015		-0015		0.0	0.0	0.0	0.0	1.18		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7717	Tsuhako	26 11	127 48	-0900	-0027		-0029		0.0	0.0	+0.1	0.0	1.20		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7718	ISHIKAWA	26 26	127 50	-0900	STANDARD PORT								1.17		Japan; Nansei Shoto; Okinawa Gunto; See Table V
+340	7719	Suku	26 33	128 02	-0900	-0035		-0038		0.0	0.0	+0.1	0.0	1.18		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7721	Unten	26 41	128 00	-0900	-0004		-0007		-0.1	-0.1	0.0	-0.1	1.10		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7722	Toguchi	26 40	127 54	-0900	+0005		+0005		-0.1	0.0	0.0	0.0	1.15		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7726	Gakiya	27 02	127 58	-0900	-0006		-0008		-0.2	-0.1	0.0	-0.1	1.08		Japan; Nansei Shoto; Okinawa Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7727	Wadomari Ko	27 23	128 40	-0900	-0029		-0031		-0.2	-0.1	0.0	0.0	1.11		Japan; Nansei Shoto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7728	Sanmura Wan	27 52	128 58	-0900	-0029		-0031		-0.1	-0.1	0.0	0.0	1.11		Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7730	Koniya	28 09	129 19	-0900	-0008		-0011		-0.1	0.0	0.0	0.0	1.15		Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7731	Sumiyo Wan	28 14	129 25	-0900	-0033		-0031		0.0	0.0	0.0	0.0	1.18		Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7732	Kasari Wan	28 27	129 39	-0900	-0002		-0004		0.0	+0.1	0.0	0.0	1.20		Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7733	Naze	28 24	129 30	-0900	-0007		-0009		0.0	0.0	0.0	-0.1	1.15	CJ	Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7734	Uken	28 17	129 14	-0900	-0002		-0004		0.0	0.0	0.0	0.0	1.18		Japan; Nansei Shoto; Amami Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7737	Takara Shima	29 09	129 12	-0900	+0012		+0010		0.0	0.0	+0.1	0.0	1.18		Japan; Nansei Shoto; Tokara Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7740	Naka-No Shima	29 51	129 51	-0900	-0013		-0014		+0.1	+0.1	+0.1	0.0	1.25	C	Japan; Nansei Shoto; Tokara Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7741	Kuchi-No-Erabu Shima	30 27	130 12	-0900	-0006		-0009		+0.2	+0.2	+0.2	0.0	1.32		Japan; Nansei Shoto; Osumi Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7742	Isso Ko	30 28	130 30	-0900	-0008		-0011		+0.2	+0.2	+0.1	0.0	1.31		Japan; Nansei Shoto; Osumi Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7744	Kumano Ko	30 28	130 58	-0900	-0049		-0052		0.0	0.0	+0.1	0.0	1.20		Japan; Nansei Shoto; Osumi Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7745	Nishinoomote	30 44	131 00	-0900	-0020		-0020		0.0	0.0	+0.1	0.0	1.20	C	Japan; Nansei Shoto; Osumi Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7746	Io Shima (Nansei Shoto)	30 47	130 17	-0900	-0002		-0004		+0.3	+0.2	+0.2	0.0	1.35		Japan; Nansei Shoto; Osumi Gunto; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7750	Odomari	31 01	130 41	-0900	-0021		-0024		+0.4	+0.3	+0.2	0.0	1.42	C	Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7752	Shibushi	31 29	131 07	-0900	-0057		-0100		0.0	0.0	0.0	0.0	1.16		Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW (Kopf ohne Zeitart), Hoehen MHWS..MLWS
+340	7753	Aburatsu	31 35	131 25	-0900	+0110		+0111		+0.1	+0.1	-0.1	0.0	1.16	J	Japan; Kyushu East Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7754	Uchiumi	31 45	131 28	-0900	-0104		-0107		-0.3	+0.2	+0.1	0.0	1.16	*	Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+340	7755	Oryuzako	31 47	131 28	-0900	-0103		-0106		0.0	0.0	+0.1	0.0	1.20		Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+340	7756	Miyazaki	31 54	131 27	-0900	-0054		-0056		-0.1	-0.1	0.0	0.0	1.13		Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+340	7757	Hososhima	32 26	131 40	-0900	+0113		+0112		0.0	0.0	-0.2	-0.1	1.06	J*	Japan; Kyushu East Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7758	Totoro	32 30	131 41	-0900	-0059		-0101		0.0	0.0	+0.1	0.0	1.17		Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+340	7759	Kamae	32 47	131 55	-0900	-0059		-0101		-0.1	-0.1	0.0	0.0	1.12		Japan; Kyushu East Coast; Bezug Naha; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+340	7760	Nagashima	32 58	131 55	-0900	+0210		+0205		-0.1	-0.1	-0.1	0.0	1.05		Japan; Bungo Suido; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7761	Saiki (Kazura)	32 59	131 54	-0900	+0214		+0212		-0.1	-0.1	-0.1	0.0	1.05		Japan; Bungo Suido; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7762	Tsukumi	33 05	131 52	-0900	+0240		+0235		+0.2	+0.1	0.0	0.0	1.19		Japan; Bungo Suido; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7765	Yawatahama	33 27	132 25	-0900	+0223		+0219		+0.4	+0.3	0.0	0.0	1.30		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+340	7767	Uwajima	33 14	132 33	-0900	+0215		+0210		+0.3	+0.2	0.0	+0.1	1.30	J	Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7768	Noto	33 10	132 16	-0900	+0215		+0210		+0.2	+0.1	-0.1	0.0	1.21		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7769	Kashiwazaki	33 01	132 29	-0900	+0129		+0127		+0.2	+0.2	-0.1	0.0	1.19		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7770	Sukumo Wan	32 55	132 42	-0900	+0108		+0108		+0.1	+0.1	-0.1	0.0	1.17		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7773	Tosa-Shimizu	32 47	132 58	-0900	+0107		+0107		0.0	0.0	-0.1	0.0	1.12		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7776	Susaki	33 23	133 18	-0900	+0059		+0059		0.0	0.0	-0.1	0.0	1.12		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7778	Kochi	33 30	133 34	-0900	+0103		+0103		0.0	0.0	-0.2	-0.1	1.08	J	Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7780	Muroto Saki	33 16	134 10	-0900	+0101		+0101		0.0	0.0	-0.1	0.0	1.10		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7782	Kannoura	33 33	134 18	-0900	+0051		+0051		0.0	0.0	-0.2	0.0	1.09		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7783	Hiwasa	33 43	134 33	-0900	+0053		+0053		0.0	0.0	-0.2	0.0	1.08		Japan; Shikoku West and South Coasts; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7786	Saganoseki Gyoko	33 14	131 53	-0900	+0320		+0314		+0.3	+0.1	0.0	0.0	1.23		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7787	Saganoseki	33 15	131 53	-0900	+0317		+0311		+0.3	+0.2	0.0	0.0	1.30		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7788	Oita (Tsurusaki)	33 16	131 41	-0900	+0322		+0316		+0.4	+0.2	0.0	0.0	1.30	J	Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7788a	Nishi-Oita	33 14	131 35	-0900	+0322		+0316		+0.4	+0.2	0.0	0.0	1.30		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7788b	Kamegawa	33 20	131 30	-0900	+0317		+0311		+0.4	+0.3	0.0	0.0	1.30		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7789	Hiji	33 22	131 32	-0900	+0317		+0311		+0.4	+0.2	0.0	0.0	1.30		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7790	Kunisaki	33 34	131 44	-0900	+0347		+0341		+0.8	+0.6	+0.2	+0.2	1.60		Japan; Kyushu North Coast; Seto Naikai (Inland Sea); Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+341	7792	Hime Shima	33 44	131 39	-0900	-0011		-0015		+0.8	+0.6	+0.4	+0.2	1.80		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7794	Takada	33 35	131 26	-0900	-0008		-0012		+1.0	+0.7	+0.5	+0.2	1.90		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7796	Unoshima	33 38	131 08	-0900	-0018		-0021		+1.4	+1.0	+0.6	+0.3	2.10		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7797	Kanda	33 48	131 00	-0900	-0005		-0004		+1.3	+1.0	+0.6	+0.3	2.10	J	Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7797a	Shin-Moji	33 52	130 59	-0900	-0005		-0004		+1.3	+1.0	+0.6	+0.3	2.10		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7798	Aohama	33 57	131 01	-0900	-0009		-0009		+1.3	+1.0	+0.6	+0.3	2.10		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7798a	Tanoura	33 57	130 59	-0900	-0003		-0007		+1.2	+0.9	+0.5	+0.2	2.00		Japan; Seto Naikai (Inland Sea); Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7799	MOJI	33 57	130 57	-0900	STANDARD PORT								1.30	J	Japan; Kanmon; See Table V
+341	7799a	Nishikaigan	33 58	130 58	-0900	+0005		+0005		0.0	0.0	0.0	0.0	1.30		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7800	SUNATSU	33 53	130 54	-0900	STANDARD PORT								0.90		Japan; Kanmon; See Table V
+341	7800a	Hiagari	33 55	130 53	-0900	+0031		+0028		-1.0	-0.7	-0.3	0.0	0.80	J	Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7800b	Seitetsu - Tobata Hakuchi	33 55	130 51	-0900	+0041		+0038		-0.9	-0.7	-0.3	-0.1	0.80		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7800c	Wakamatsu	33 54	130 49	-0900	+0045		+0041		-0.9	-0.7	-0.3	0.0	0.80		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7800d	Tobata	33 55	130 49	-0900	+0046		+0047		-1.0	-0.7	-0.3	0.0	0.80		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801	Yahata	33 52	130 48	-0900	+0051		+0052		-0.9	-0.7	-0.3	-0.1	0.80	J	Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801a	Oki (Kukinami)	33 52	130 45	-0900	+0056		+0057		-0.9	-0.7	-0.3	-0.1	0.80		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801b	Waita	33 56	130 44	-0900	+0046		+0047		-1.0	-0.7	-0.3	0.0	0.80		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801c	Iwaya	33 56	130 41	-0900	+0046		+0047		-0.9	-0.7	-0.3	0.0	0.82		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801d	Kashiwabara	33 55	130 40	-0900	+0046		+0047		-0.9	-0.6	-0.2	0.0	0.87		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7801e	Shirashima	34 01	130 44	-0900	+0051		+0052		-1.1	-0.8	-0.3	-0.1	0.73		Japan; Kanmon; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7802	Izaki	33 57	130 55	-0900	+0106		+0103		-1.0	-0.7	-0.3	0.0	0.80		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7803	Haedomari	33 57	130 53	-0900	+0053		+0049		-1.0	-0.7	-0.3	0.0	0.80		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7803a	Tanokubi	33 55	130 55	-0900	+0021		+0018		-0.6	-0.5	-0.1	0.0	1.00		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7803b	Deshimatsu	33 56	130 56	-0900	+0015		+0015		-0.2	-0.2	0.0	0.0	1.20		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7804	Shimonoseki (Jetty No. 1)	33 57	130 56	-0900	+0015		+0015		0.0	-0.1	0.0	0.0	1.30	C	Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7804a	Dannoura	33 57	130 57	-0900	+0002		+0002		+0.1	+0.1	+0.1	+0.1	1.40		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7805	Chofu	34 01	131 00	-0900	-0003		-0007		+1.4	+1.0	+0.6	+0.2	2.10		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7806	Onoda	33 58	131 10	-0900	-0013		-0017		+1.3	+1.0	+0.6	+0.3	2.10		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7806a	Ube	33 56	131 15	-0900	-0013		-0017		+1.3	+1.0	+0.6	+0.3	2.10	J	Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7807	MITAJIRI	34 02	131 35	-0900	STANDARD PORT								1.80		Japan; Honshu South Coast; See Table V
+341	7808	TOKUYAMA	34 02	131 48	-0900	STANDARD PORT								1.80		Japan; Honshu South Coast; See Table V
+341	7809	Kudamatsu	34 00	131 52	-0900	-0026		-0025		+0.8	+0.6	+0.4	+0.2	1.80		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7810	Hirao	33 55	132 03	-0900	-0031		-0030		+0.6	+0.5	+0.3	+0.2	1.70		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7811	Murotsu	33 50	132 07	-0900	-0022		-0025		+0.6	+0.4	+0.4	+0.2	1.70		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7812	Obatake	33 57	132 10	-0900	-0016		-0015		+0.8	+0.6	+0.4	+0.2	1.80		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+341	7813	Higashi-Agenosho	33 54	132 16	-0900	-0016		-0015		+0.7	+0.6	+0.4	+0.3	1.80		Japan; Honshu South Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7814	Oki-Kamuro Shima	33 51	132 22	-0900	-0006		-0005		+0.7	+0.7	+0.3	+0.3	1.80		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7815	Nasake Shima	33 57	132 28	-0900	+0006		+0003		+1.0	+0.8	+0.4	+0.3	1.90		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7816	Uwama	33 58	132 35	-0900	+0021		+0018		+0.8	+0.7	+0.5	+0.4	1.90		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7816a	Doi	33 55	132 18	-0900	+0031		+0030		+0.9	+0.7	+0.5	+0.3	1.90		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7817	Iwakuni	34 11	132 14	-0900	+0024		+0020		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7818	Ono Seto	34 16	132 16	-0900	+0031		+0030		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7819	Hiroshima	34 21	132 28	-0900	+0031		+0030		+1.1	+0.9	+0.5	+0.3	2.00	J	Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7819a	Okimicho-Mino	34 15	132 23	-0900	+0021		+0020		+1.1	+0.8	+0.6	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7820	Kure	34 14	132 33	-0900	+0033		+0032		+1.2	+0.9	+0.5	+0.2	2.00	JU	Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7820a	Hayase Seto	34 09	132 29	-0900	+0031		+0030		+1.0	+0.9	+0.5	+0.4	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7821	Ondo-No-Seto	34 11	132 32	-0900	+0033		+0032		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7822	Karoto Ko Seto	34 04	132 33	-0900	+0024		+0020		+1.0	+0.8	+0.6	+0.4	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7822a	Hiro Wan	34 13	132 37	-0900	+0018		+0017		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7823	Koyo	34 14	132 43	-0900	+0053		+0052		+1.0	+0.8	+0.6	+0.4	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7824	Mitarai	34 11	132 50	-0900	+0047		+0043		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7825	Takehara	34 20	132 58	-0900	+0115		+0113		+1.2	+0.9	+0.5	+0.2	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7826	Setoda	34 18	133 05	-0900	+0130		+0128		+1.2	+1.0	+0.5	+0.2	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7827	ITOZAKI	34 24	133 05	-0900	STANDARD PORT								2.00		Japan; Seto Naikai; See Table V
+342	7827a	Habu	34 17	133 11	-0900	+0200		+0158		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7828	Tachibana	34 21	133 12	-0900	+0159		+0156		+1.1	+1.0	+0.4	+0.3	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7828a	Onomichi	34 24	133 12	-0900	+0155		+0153		+1.2	+1.0	+0.4	+0.2	2.00	J	Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7828b	Tomo	34 23	133 23	-0900	+0204		+0201		+1.3	+1.1	+0.5	+0.3	2.10		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7829	Enoura	34 29	133 25	-0900	+0210		+0208		+1.4	+1.1	+0.5	+0.2	2.10		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7829a	Sanagi	34 20	133 38	-0900	+0205		+0202		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7829b	Aoki	34 22	133 41	-0900	+0210		+0208		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7829c	Tamashima	34 31	133 40	-0900	+0610		+0615		+1.6	+1.3	+0.2	+0.2	2.00		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7829d	Mizushima	34 32	133 44	-0900	+0209		+0208		+1.0	+0.8	+0.3	+0.2	1.90	J	Japan; Seto Naikai; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+342	7830	Shimotsui	34 26	133 48	-0900	+0610		+0615		+1.2	+0.9	+0.2	+0.2	1.80		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7831	Yo Shima	34 24	133 49	-0900	+0605		+0610		+1.3	+0.9	+0.2	+0.2	1.80		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7831a	Nabe Shima	34 23	133 49	-0900	+0615		+0620		+1.3	+0.9	+0.2	+0.2	1.80		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7832	Miyanoura	34 27	133 58	-0900	+0600		+0605		+0.8	+0.5	+0.1	+0.1	1.50		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7833	Uno	34 29	133 57	-0900	+0555		+0600		+0.7	+0.3	0.0	0.0	1.40	J	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7835	Ushimado	34 37	134 09	-0900	+0545		+0555		+0.3	-0.1	0.0	0.0	1.20		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7835a	Nyube	34 29	134 11	-0900	+0540		+0545		+0.3	-0.1	0.0	0.0	1.20		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7835b	Jizo Saki	34 26	134 14	-0900	+0540		+0545		+0.3	0.0	0.0	0.0	1.20		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7836	Sakate Wan	34 26	134 20	-0900	+0555		+0605		0.0	-0.4	-0.1	-0.1	1.00	U	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7837	Aioi	34 48	134 29	-0900	+0550		+0600		0.0	-0.4	-0.1	0.0	1.00		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7838	Ie Shima	34 41	134 32	-0900	+0540		+0555		-0.2	-0.5	-0.2	-0.1	0.90	d	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7841	Himeji (Shikama)	34 47	134 40	-0900	+0530		+0545		-0.2	-0.5	-0.2	-0.1	0.90	Jd	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7841a	Hirohata	34 47	134 37	-0900	+0535		+0550		-0.2	-0.5	-0.2	-0.1	0.90		Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7842	Takasago	34 44	134 48	-0900	+0515		+0530		-0.2	-0.6	-0.1	0.0	0.90	t	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7843	FUTAMI (HIGASHI-HARIMA)	34 42	134 53	-0900	STANDARD PORT								0.80		Japan; Seto Naikai; See Table V
+342	7844	Akashi	34 39	134 59	-0900	+0255		+0310		-0.6	-0.7	-0.2	-0.1	0.70	t	Japan; Seto Naikai; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+342	7845	Kobe	34 41	135 11	-0900	+0340		+0336		0.0	+0.1	+0.2	+0.1	0.95	JU	Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7846	Amagasaki	34 42	135 24	-0900	+0342		+0337		0.0	+0.2	+0.1	+0.1	0.95		Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7847	Osaka	34 39	135 26	-0900	+0342		+0337		0.0	+0.2	+0.1	+0.1	0.95	J	Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7847a	Sakai (Senboku Ku)	34 35	135 28	-0900	+0341		+0335		0.0	+0.2	+0.1	+0.1	0.95		Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7848	IZUMI-OTSU	34 31	135 24	-0900	STANDARD PORT								0.95		Japan; Osaka Wan; See Table V
+342	7848a	Kishiwada	34 28	135 22	-0900	+0337		+0332		0.0	+0.2	+0.1	0.0	0.95		Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7849	Fuke	34 19	135 08	-0900	+0327		+0322		0.0	+0.2	+0.1	0.0	0.95		Japan; Osaka Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+342	7850	Oki-No-Shima	34 17	135 01	-0900	+0132		+0134		-0.1	-0.2	-0.1	0.0	1.03		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7851	Wakayama	34 13	135 09	-0900	+0120		+0118		0.0	0.0	-0.1	0.0	1.11	J	Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7852	Shimotsu	34 07	135 08	-0900	+0118		+0116		0.0	0.0	-0.1	0.0	1.10		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7854	Yura	33 57	135 07	-0900	+0102		+0103		0.0	0.0	-0.1	0.0	1.13		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7855	Hii Wan	33 55	135 05	-0900	+0110		+0108		-0.1	-0.1	-0.2	0.0	1.06		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7856	Yura (Awaji Shima)	34 17	134 57	-0900	+0307		+0300		0.0	+0.2	+0.1	+0.1	0.95		Japan; Awaji Shima; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+343	7857	Sumoto	34 21	134 54	-0900	+0306		+0303		0.0	+0.1	+0.1	+0.1	0.95		Japan; Awaji Shima; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+343	7858	Kariya	34 31	135 00	-0900	+0315		+0311		-0.1	+0.1	+0.1	0.0	0.90		Japan; Awaji Shima; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+343	7859	Iwaya	34 35	135 01	-0900	+0405		+0401		-0.3	-0.2	+0.1	-0.1	0.70		Japan; Awaji Shima; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+343	7859a	Nojima-Ezaki	34 36	134 59	-0900	+0430		+0426		-0.4	-0.2	+0.1	0.0	0.70		Japan; Awaji Shima; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+343	7860	Murotsu	34 32	134 52	-0900	+0605		+0540		-0.4	-0.7	-0.2	-0.1	0.80	d	Japan; Awaji Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7861	Ei	34 28	134 50	-0900	+0605		+0540		-0.3	-0.7	-0.3	-0.1	0.80	d	Japan; Awaji Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7862	Anaga Ura	34 16	134 40	-0900	+0620		+0555		-0.1	-0.6	-0.2	-0.1	0.90	d	Japan; Awaji Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7863	Fukura	34 15	134 43	-0900	+0128		+0126		-0.1	-0.1	-0.1	0.0	1.06		Japan; Awaji Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7865	Uchinoura	33 22	132 03	-0900	+0235		+0230		+0.4	+0.3	-0.1	0.0	1.30		Japan; Shikoku North Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7866	Mitsukue	33 27	132 14	-0900	-0036		-0040		+0.6	+0.5	+0.3	+0.2	1.70		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7868	Ao Shima	33 44	132 29	-0900	-0020		-0023		+0.8	+0.6	+0.4	+0.2	1.80		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7871	MATSUYAMA	33 52	132 43	-0900	STANDARD PORT								1.90		Japan; Shikoku North Coast; See Table V
+343	7871a	Gogo Shima	33 55	132 41	-0900	+0016		+0018		+0.9	+0.8	+0.4	+0.3	1.90		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7871b	Oura	33 59	132 38	-0900	+0021		+0018		+1.0	+0.8	+0.4	+0.3	1.90		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7872	Kikuma	34 02	132 50	-0900	+0018		+0017		+1.1	+1.0	+0.5	+0.3	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7873	Hashihama	34 06	132 58	-0900	+0108		+0107		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7873a	Kuru Shima	34 07	132 58	-0900	+0053		+0052		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7874	O Shima	34 07	132 59	-0900	+0123		+0046		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7875	Imabari	34 04	133 00	-0900	+0139		+0136		+1.1	+0.9	+0.5	+0.3	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7878	Niihama	33 58	133 16	-0900	+0150		+0147		+1.2	+1.0	+0.4	+0.2	2.00	J	Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7881	Kan-Onji	34 07	133 38	-0900	+0200		+0157		+1.4	+1.1	+0.5	+0.2	2.10		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7882	Awashima	34 16	133 38	-0900	+0218		+0222		+1.2	+1.0	+0.4	+0.2	2.00		Japan; Shikoku North Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+343	7883	Marugame	34 18	133 48	-0900	+0610		+0615		+1.4	+1.1	+0.1	+0.1	1.80		Japan; Shikoku North Coast; Bezug Yokohama (Shinko); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+343	7884	SAKAIDE	34 20	133 51	-0900	STANDARD PORT								1.70		Japan; Shikoku North Coast; See Table V
+343	7885	Takamatsu	34 21	134 03	-0900	-0455		-0550		+0.7	+0.3	0.0	0.0	1.40	J	Japan; Shikoku North Coast; Bezug Yokohama (Shinko); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+343	7886	Ogi Shima	34 25	134 03	-0900	-0445		-0545		+0.7	+0.4	0.0	0.0	1.40		Japan; Shikoku North Coast; Bezug Yokohama (Shinko); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+343	7889	Hiketa	34 14	134 24	-0900	-0435		-0540		0.0	-0.4	-0.1	0.0	1.00		Japan; Shikoku North Coast; Bezug Yokohama (Shinko); Zeiten HHW/MLW, Hoehen MHHW..MLLW
+343	7890	Kitadomari	34 14	134 35	-0900	+0445		+0435		-0.5	-0.5	-0.2	+0.2	0.90	t	Japan; Shikoku; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7890a	Donoura	34 13	134 35	-0900	+0245		+0235		-0.5	-0.3	-0.3	0.0	0.90	t	Japan; Shikoku; Bezug Zaliv Tukharka; Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7891	Kameura	34 14	134 38	-0900	+0618		+0633		-0.1	-0.5	-0.3	-0.2	0.90		Japan; Shikoku; Bezug Yokohama (Shinko); Zeiten MHW/MLW, Hoehen MHHW..MLLW
+343	7891a	Mago Saki	34 14	134 39	-0900	+0603		+0618		-0.3	-0.5	-0.1	-0.1	0.90		Japan; Shikoku; Bezug Yokohama (Shinko); Zeiten MHW/MLW, Hoehen MHHW..MLLW
+343	7892	Muya-No-Seto	34 11	134 38	-0900	+0202		+0209		-0.3	-0.4	-0.2	-0.1	0.90	J	Japan; Shikoku; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7894	Komatsushima	34 01	134 35	-0900	+0110		+0110		-0.1	-0.2	-0.2	-0.1	1.01	J	Japan; Shikoku; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+343	7895	Tachibana (Shikoku)	33 52	134 38	-0900	+0055		+0055		0.0	-0.1	-0.1	0.0	1.10		Japan; Shikoku; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7898	Tanabe	33 41	135 23	-0900	+0047		+0048		0.0	0.0	-0.1	0.0	1.10	J	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7899	Susami	33 33	135 29	-0900	+0053		+0052		+0.1	0.0	-0.1	0.0	1.14		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7901	Kushimoto	33 29	135 46	-0900	+0053		+0052		-0.1	-0.1	-0.2	0.0	1.05	J	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7902	Uragami	33 33	135 54	-0900	+0047		+0048		-0.1	-0.1	-0.2	0.0	1.05		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7903	Katsuura	33 38	135 57	-0900	+0045		+0045		0.0	0.0	-0.1	-0.1	1.09		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7904	Nigishima	33 56	136 11	-0900	+0047		+0048		-0.2	-0.3	-0.3	-0.1	0.92		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7905	Owase	34 05	136 12	-0900	+0042		+0043		-0.1	-0.1	-0.1	0.0	1.04	J	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7907	Nagashima	34 12	136 20	-0900	+0043		+0043		0.0	-0.1	-0.1	0.0	1.08		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7909	Gokasho	34 18	136 41	-0900	+0031		+0032		-0.1	-0.1	-0.2	-0.1	1.03		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7910	Hamajima	34 18	136 46	-0900	+0042		+0043		-0.1	-0.1	-0.1	0.0	1.05		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7911	Matoya	34 22	136 52	-0900	+0040		+0041		0.0	-0.1	-0.1	0.0	1.10		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW (Seitenkopf), Hoehen MHHW..MLLW
+344	7912	Toba	34 29	136 49	-0900	+0007		+0006		-0.2	-0.1	-0.1	0.0	1.20		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7912a	Kami Shima	34 33	136 59	-0900	-0005		-0005		-0.3	-0.1	-0.1	+0.1	1.20		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7913	Matsusaka	34 36	136 34	-0900	+0007		+0005		0.0	0.0	0.0	0.0	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7914	Tsu	34 43	136 32	-0900	+0007		+0006		0.0	0.0	0.0	0.0	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7915	Yokkaichi	34 58	136 38	-0900	+0005		+0004		0.0	0.0	0.0	0.0	1.30	J	Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7916	Nagoya	35 05	136 53	-0900	+0005		+0004		+0.2	+0.1	+0.1	+0.1	1.40	J	Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7917	Onizaki	34 54	136 49	-0900	+0000		+0000		0.0	0.0	0.0	0.0	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7917a	Tokoname	34 52	136 50	-0900	+0000		+0000		0.0	+0.1	-0.1	0.0	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7918	Morozaki	34 42	136 59	-0900	-0005		-0005		-0.1	0.0	0.0	+0.1	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7918a	Shino Shima	34 41	137 00	-0900	+0000		+0000		+0.1	0.0	0.0	0.0	1.30		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7919	Irago	34 35	137 01	-0900	-0005		-0005		-0.2	-0.1	-0.1	0.0	1.20		Japan; Ise Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7920	Saku Shima	34 44	137 03	-0900	-0002		-0002		-0.1	0.0	0.0	+0.1	1.30		Japan; Mikawa Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7921	KINUURA (JUICHIGOCHI)	34 53	136 57	-0900	STANDARD PORT								1.30		Japan; Mikawa Wan; See Table V
+344	7922	Katahara	34 47	137 11	-0900	-0005		-0005		0.0	+0.1	0.0	+0.1	1.35		Japan; Mikawa Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7922a	Gamagori	34 49	137 13	-0900	-0010		-0010		+0.1	+0.1	0.0	0.0	1.35		Japan; Mikawa Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7923	Mikawa	34 44	137 19	-0900	+0005		+0005		+0.1	+0.1	0.0	0.0	1.35		Japan; Mikawa Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7924	Fukue	34 38	137 06	-0900	-0005		-0005		0.0	0.0	0.0	0.0	1.30		Japan; Mikawa Wan; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7925	Akabane	34 36	137 11	-0900	-0020		-0020		-0.5	-0.3	-0.2	0.0	1.05		Japan; Honshu South Coast; Bezug Kinuura (Juichigochi); Zeiten MHW/MLW, Hoehen MHWS..MLWS
+344	7925a	Maisaka	34 41	137 37	-0900	+0056		+0056		-0.6	-0.6	-0.4	-0.2	0.70		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7926	Omaezaki	34 37	138 13	-0900	+0028		+0028		-0.2	-0.2	-0.1	-0.1	1.00		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7927	Yaizu	34 52	138 20	-0900	+0035		+0035		-0.2	-0.2	-0.2	-0.1	0.95		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7928	SHIMIZU	35 01	138 31	-0900	STANDARD PORT								0.95	J	Japan; Honshu South Coast; See Table V
+344	7929	Mito	35 01	138 54	-0900	+0025		+0023		-0.2	-0.2	-0.2	0.0	1.00		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7930	Minami Izu	34 38	138 53	-0900	+0011		+0015		-0.2	-0.2	-0.1	-0.1	1.00	CJ	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7931	Shimoda	34 41	138 58	-0900	+0008		+0008		-0.2	-0.2	-0.1	-0.1	1.01	*	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7933	Ajiro	35 03	139 05	-0900	-0017		-0015		-0.3	-0.3	-0.2	-0.1	0.92		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7935	E-No-Shima	35 18	139 29	-0900	-0023		-0018		-0.3	-0.3	-0.2	-0.1	0.92		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7935a	Otawa Wan	35 13	139 37	-0900	-0028		-0023		-0.3	-0.3	-0.2	-0.1	0.93		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7936	Aburatsubo	35 10	139 37	-0900	-0006		-0004		-0.3	-0.3	-0.2	-0.1	0.93	*	Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7936a	Kaneda Wan	35 12	139 41	-0900	-0038		-0033		-0.2	-0.2	-0.1	0.0	1.00		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7936b	Kurihama	35 15	139 43	-0900	-0023		-0018		-0.2	-0.2	-0.1	0.0	1.00		Japan; Honshu South Coast; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7937	Uraga	35 14	139 43	-0900	-0007		-0006		-0.2	-0.2	-0.1	-0.1	1.00		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7937a	Hashirimizu	35 16	139 44	-0900	-0018		-0013		0.0	-0.1	0.0	0.0	1.10		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7938	Yokosuka	35 17	139 39	-0900	-0004		-0004		0.0	-0.1	0.0	0.0	1.10	J	Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7938b	Naga Ura	35 19	139 39	-0900	-0004		-0004		0.0	-0.1	-0.1	0.0	1.10		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7939	Negishi	35 25	139 38	-0900	-0018		-0018		0.0	0.0	-0.1	0.0	1.10		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+344	7939a	Shin-Yamashita	35 26	139 40	-0900	+0000		+0000		0.0	0.0	0.0	0.0	1.15		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7941a	Suehiro	35 29	139 42	-0900	+0005		+0005		+0.1	0.0	0.0	0.0	1.15		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7941b	Kawasaki	35 31	139 45	-0900					0.0	0.0	0.0	0.0	1.15	o	Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7942	Tokyo (Harumi)	35 39	139 46	-0900	-0005		-0005		+0.1	+0.1	0.0	0.0	1.20	J	Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7943	Ichikawa	35 41	139 57	-0900	+0010		+0012		+0.2	+0.1	0.0	0.0	1.20		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7943a	Funabashi	35 41	139 59	-0900	-0005		-0003		+0.1	+0.1	0.0	0.0	1.20		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7944	Chiba Light Beacon	35 34	140 03	-0900	-0010		-0008		+0.1	+0.1	0.0	0.0	1.20	CJ	Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7945	Ichihara	35 32	140 07	-0900	-0010		-0008		+0.2	+0.2	0.0	-0.1	1.20		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7945a	Anesaki	35 29	140 02	-0900	+0000		+0002		+0.2	+0.1	0.0	-0.1	1.20		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7946	KIMITSU	35 21	139 52	-0900	STANDARD PORT								1.15		Japan; Tokyo Kaiwan; See Table V
+345	7946a	Daiichi Kaiho	35 19	139 46	-0900	-0010		-0010		0.0	-0.1	-0.1	0.0	1.10		Japan; Tokyo Kaiwan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7946b	Iwaifukuro	35 06	139 50	-0900	-0010		-0010		-0.2	-0.3	-0.1	0.0	1.00		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7947	Funakata	35 01	139 51	-0900	-0015		-0015		-0.2	-0.2	-0.1	0.0	1.00		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7947a	Tateyama	34 59	139 51	-0900	-0018		-0015		-0.2	-0.2	-0.1	0.0	1.00		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7948	Mera	34 55	139 49	-0900	-0028		-0026		-0.3	-0.4	-0.2	-0.1	0.90		Japan; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7949	Minami-Tori Shima	24 18	153 58	-0900	p		p		-0.9	-1.1	-0.5	0.0	0.52		Japan; Nanpo Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7950	Io Shima	24 45	141 18	-0900	+0133		+0133		-0.7	-0.7	-0.4	-0.1	0.65		Japan; Nanpo Shoto; Kazan Retto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7952	Haha Shima (Oki)	26 38	142 10	-0900	+0103		+0102		-0.6	-0.6	-0.4	-0.2	0.70		Japan; Nanpo Shoto; Ogasawara Gunto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7953	Chichi Shima (Futami)	27 06	142 12	-0900	+0054		+0054		-0.6	-0.6	-0.4	-0.2	0.68	CJ*	Japan; Nanpo Shoto; Ogasawara Gunto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7957	Tori Shima	30 29	140 19	-0900	+0040		+0044		-0.5	-0.6	-0.3	-0.1	0.77		Japan; Nanpo Shoto; Izu Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7961	Hachijo Shima (Kaminato)	33 08	139 48	-0900	+0007		+0007		-0.4	-0.5	-0.3	-0.1	0.81	J	Japan; Nanpo Shoto; Izu Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7964	Miyake Shima	34 04	139 29	-0900	+0002		+0004		-0.3	-0.3	-0.2	-0.1	0.91	C	Japan; Nanpo Shoto; Izu Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7965	Kozu Sima	34 13	139 08	-0900	+0021		+0022		-0.2	-0.2	-0.2	-0.1	0.97	C	Japan; Nanpo Shoto; Izu Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7966	Shikine Jima	34 19	139 13	-0900	+0009		+0009		-0.2	-0.2	-0.1	-0.1	0.97		Japan; Nanpo Shoto; Izu Shoto; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7968	O Shima (Okada)	34 47	139 23	-0900	-0015		-0015		-0.3	-0.4	-0.2	-0.1	0.90		Japan; Nanpo Shoto; O Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7969	O Shima (Habu)	34 41	139 26	-0900	-0021		-0019		-0.2	-0.2	-0.1	-0.1	0.97		Japan; Nanpo Shoto; O Shima; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+345	7970	Shirahama	34 55	139 56	-0900	+0114		+0103		0.0	+0.1	0.0	0.0	0.89		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7971	Kamogawa	35 06	140 06	-0900	+0108		+0106		0.0	+0.2	0.0	0.0	0.93		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7972	Katsuura	35 09	140 19	-0900	+0116		+0104		0.0	+0.1	0.0	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7974	Naarai	35 42	140 51	-0900	+0033		+0031		0.0	0.0	0.0	0.0	0.87		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7975	Choshi-Gyoko	35 45	140 52	-0900	+0042		+0038		0.0	+0.1	+0.1	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7976	Kashima	35 56	140 42	-0900	+0033		+0031		0.0	+0.1	0.0	0.0	0.89	J	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7977	Nakaminato	36 21	140 36	-0900	+0033		+0031		-0.1	+0.1	0.0	0.0	0.87		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7977a	Hitachinaka	36 25	140 37	-0900					-0.1	0.0	0.0	0.0	0.8	xo	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7978	Hitachi	36 30	140 38	-0900	+0026		+0020		-0.1	0.0	0.0	0.0	0.86		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7979	Otsu	36 50	140 48	-0900	+0039		+0035		0.0	+0.1	0.0	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7980	Onahama	36 56	140 54	-0900	+0034		+0030		-0.1	0.0	0.0	0.0	0.84	J	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7981	Yotsukura	37 06	141 00	-0900	+0039		+0035		+0.2	+0.2	+0.1	0.0	0.98		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7981a	Hisanohama	37 09	141 00	-0900					+0.1	+0.1	0.0	-0.1		o	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7982	Soma	37 50	140 58	-0900	+0020		+0017		0.0	+0.1	0.0	0.0	0.88		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7983	Sendai	38 16	141 00	-0900	+0015		+0010		+0.1	+0.1	+0.1	0.0	0.93		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7984	Sendai-Shiogama (Minatobashi)	38 19	141 02	-0900	+0017		+0012		+0.1	+0.1	0.0	0.0	0.92	J	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7984a	Hanabuchihama	38 18	141 05	-0900	+0012		+0007		+0.1	+0.2	+0.1	+0.1	0.96		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7985	Ishihama	38 19	141 07	-0900	+0020		+0016		+0.1	+0.1	0.0	0.0	0.92		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7985a	Nobiru Wan	38 21	141 09	-0900	+0017		+0012		0.0	+0.1	0.0	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7986	Ishinomaki	38 24	141 16	-0900	+0017		+0012		0.0	+0.1	0.0	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7986a	Oginohama	38 23	141 27	-0900	+0002		-0003		+0.1	+0.1	+0.1	0.0	0.94		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7987	Ayukawa	38 18	141 30	-0900	+0008		+0005		0.0	+0.1	0.0	0.0	0.88		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7988	Onagawa	38 26	141 27	-0900	+0000		+0000		0.0	+0.1	0.0	0.0	0.89		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7989	Shizugawa	38 40	141 27	-0900	+0000		+0000		0.0	+0.1	0.0	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7991	Kesennuma	38 53	141 37	-0900	+0002		-0003		-0.1	0.0	0.0	0.0	0.85		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7992	Ofunato	39 01	141 45	-0900	-0001		-0003		0.0	0.0	0.0	0.0	0.88		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+345	7994	KAMAISHI	39 16	141 53	-0900	STANDARD PORT								0.86		Japan; Honshu East Coast; See Table V
+346	7996	Yamada	39 28	141 58	-0900	-0008		-0007		0.0	0.0	0.0	0.0	0.86		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	7997	Miyako	39 39	141 59	-0900	-0009		-0008		-0.1	0.0	0.0	0.0	0.83	*	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8000	Kuji	40 12	141 48	-0900	-0010		-0014		0.0	+0.1	0.0	0.0	0.89		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8002	Hachinohe	40 32	141 33	-0900	-0015		-0019		-0.1	0.0	0.0	0.0	0.85	J	Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8004	Mutsu-Ogawara	40 56	141 23	-0900	-0015		-0019		-0.1	0.0	0.0	0.0	0.85		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8005	Tomari	41 06	141 23	-0900	-0008		-0012		0.0	0.0	0.0	0.0	0.88		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8006	Shiranuka	41 08	141 23	-0900	-0015		-0019		0.0	+0.1	+0.1	0.0	0.90		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8007	Shiriya	41 24	141 26	-0900	-0018		-0021		-0.2	0.0	-0.1	0.0	0.79		Japan; Honshu East Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8008	Shiriyamisaki	41 25	141 26	-0900	-0015		-0019		-0.1	0.0	0.0	0.0	0.83		Japan; Tsugaru Kaikyo; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8009	Ohata	41 25	141 10	-0900	-0008		-0021		-0.3	-0.2	-0.2	-0.1	0.69		Japan; Tsugaru Kaikyo; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8011	Oma	41 32	140 54	-0900	-0146		-0145		-0.9	-0.9	-0.6	-0.2	0.46		Japan; Tsugaru Kaikyo; Bezug Yokohama (Shinko); Zeiten MHW/LLW, Hoehen MHHW..MLLW
+346	8014	Ominato	41 15	141 09	-0900	-0606		-0604		-1.6	-1.2	-0.6	-0.2	0.41	CJ*	Japan; Tsugaru Kaikyo; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+346	8016	Asamushi	40 54	140 52	-0900	-0608		-0612		-1.7	-1.2	-0.6	-0.2	0.37		Japan; Tsugaru Kaikyo; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+346	8017	Aomori	40 50	140 46	-0900	-0608		-0612		-1.7	-1.2	-0.6	-0.2	0.37	J	Japan; Tsugaru Kaikyo; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+346	8019	Minmaya	41 12	140 26	-0900	-0603		-0607		-1.8	-1.4	-0.7	-0.2	0.28		Japan; Tsugaru Kaikyo; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+346	8020	Tappi Saki	41 15	140 23	-0900	-0716		-0724		-2.7	-1.5	-1.1	-0.4	0.33	C	Japan; Tsugaru Kaikyo; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8021	Kodomari	41 08	140 18	-0900	+1150		+1135		-1.0	-0.8	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8023	Ajigasawa	40 47	140 12	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8024	Fukaura	40 39	139 56	-0900	+1118		+1136		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8025	Iwasaki	40 35	139 54	-0900	+1128		+1152		-1.0	-0.9	-0.6	-0.2	0.17		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8026	Noshiro	40 13	140 00	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8027	Toga	39 57	139 42	-0900	+1129		+1153		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8028	Funagawa	39 55	139 51	-0900	+1108		+1126		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8029	Akita	39 45	140 04	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.19	J	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8031	Konoura	39 15	139 55	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8032	Sakata	38 55	139 49	-0900	+1126		+1139		-1.0	-0.8	-0.6	-0.2	0.21		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8033	Kamo	38 46	139 44	-0900	+1117		+1136		-1.0	-0.8	-0.6	-0.2	0.22		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8033a	Nezugaseki	38 34	139 33	-0900	+1121		+1134		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8034	Awa Shima	38 28	139 15	-0900	+1114		+1135		-1.0	-0.9	-0.6	-0.2	0.20	C	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8035	Ryotsu	38 04	138 26	-0900	+1122		+1154		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Sado; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8036	Futami	37 59	138 16	-0900					-1.0	-0.9	-0.6	-0.2	0.20	ao	Japan; Honshu West Coast; Sado; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8036a	Ogi	37 49	138 17	-0900					-1.0	-0.9	-0.6	-0.2	0.19	ao	Japan; Honshu West Coast; Sado; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8036c	Higashi Ku	37 59	139 13	-0900					-1.0	-0.9	-0.6	-0.3	0.17	ao	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8037	Niigata (Nishi Ku)	37 56	139 04	-0900					-1.0	-0.9	-0.6	-0.2	0.17	Jao	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8038	Teradomari	37 39	138 46	-0900					-1.0	-0.9	-0.6	-0.2	0.20	ao	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8038a	Izumozaki	37 33	138 40	-0900					-1.0	-0.8	-0.6	-0.2	0.22	ao	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8039	Kashiwazaki	37 21	138 31	-0900	+1111		+1124		-1.0	-0.8	-0.6	-0.2	0.21		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8040	Naoetsu	37 11	138 15	-0900	+1108		+0021		-1.0	-0.9	-0.6	-0.2	0.19		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW; LLW-Differenz wie gedruckt (+0021, vermutl. +1121)
+346	8041	Nou	37 06	138 00	-0900	+1103		+1121		-0.9	-0.8	-0.6	-0.2	0.24		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8042	Miyazaki	36 58	137 35	-0900	+1113		+1131		-1.0	-0.8	-0.6	-0.2	0.22		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8042a	Ikuji	36 53	137 25	-0900	+1048		+1106		-1.0	-0.9	-0.6	-0.2	0.22		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8043	Toyama	36 46	137 13	-0900	+1108		+1126		-1.0	-0.8	-0.6	-0.2	0.22	J	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8043a	Fushiki	36 48	137 04	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8043b	Ao	36 53	136 59	-0900	+1108		+1126		-1.0	-0.8	-0.6	-0.2	0.21		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8044	Nanao	37 03	136 58	-0900	+1108		+1126		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Nanao Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+346	8044a	Sora	37 11	137 01	-0900	+1133		+1151		-1.0	-0.8	-0.6	-0.2	0.21		Japan; Honshu West Coast; Nanao Wan; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8044b	Anamizu	37 14	136 55	-0900	+1113		+1131		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8045	Matsunami	37 21	137 15	-0900	+1103		+1121		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8046	Wajima	37 24	136 54	-0900	+1110		+1122		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8047	Taki	36 56	136 46	-0900	+1100		+1115		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8048	Kanazawa	36 37	136 36	-0900	+1105		+1120		-1.0	-0.9	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8049	Fukui	36 12	136 08	-0900	+1105		+1120		-1.0	-0.9	-0.6	-0.3	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8050	Tsuruga	35 40	136 04	-0900	+1055		+1110		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8051	Obama	35 30	135 44	-0900	+1055		+1110		-1.0	-0.8	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8051a	Uchiura Wan	35 32	135 30	-0900	+1055		+1110		-1.0	-0.8	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8052	Maizuru	35 27	135 19	-0900	+1100		+1115		-1.0	-0.8	-0.6	-0.2	0.19	CJ	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8053	Tai	35 35	135 14	-0900	+1055		+1110		-1.0	-0.8	-0.6	-0.2	0.19		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8053a	Ine	35 40	135 17	-0900	+1100		+1115		-1.0	-0.8	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8054	Tsuiyama	35 39	134 50	-0900	+1100		+1115		-1.0	-0.8	-0.6	-0.2	0.17		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8055	Shibayama	35 39	134 40	-0900	+1103		+1110		-1.0	-0.9	-0.6	-0.2	0.17		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8055a	Kasumi	35 39	134 38	-0900	+1105		+1120		-1.0	-0.9	-0.6	-0.2	0.18		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8056	Ajiro	35 35	134 18	-0900	+1105		+1120		-1.0	-0.8	-0.6	-0.2	0.20		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8056a	Totorri	35 32	134 11	-0900	+1045		+1100		-1.0	-0.8	-0.6	-0.2	0.20	a	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8057	Akasaki	35 31	133 40	-0900	+1050		+1103		-1.0	-0.8	-0.6	-0.2	0.19		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8058	Sakai	35 33	133 15	-0900	+1103		+1102		-1.0	-0.8	-0.6	-0.2	0.17	J	Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8058a	Shichirui	35 34	133 14	-0900	+1030		+1045		-1.0	-0.8	-0.6	-0.3	0.16		Japan; Honshu West Coast; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8059	Saigo	36 12	133 20	-0900	+1053		+1113		-1.0	-0.8	-0.6	-0.2	0.17		Japan; Oki Shoto; Dogo; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8060	Urago	36 05	133 01	-0900	+1055		+1110		-1.0	-0.8	-0.6	-0.2	0.18		Japan; Oki Shoto; Dozen; Bezug Kamaishi; Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8061	Etomo	35 31	132 59	-0900	+0845		+0923		-1.3	-1.3	-0.8	-0.4	0.15		Japan; Honshu West Coast; Bezug Yokohama (Shinko); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8063	Kawashimo	35 27	132 45	-0900	+0810		+0848		-1.3	-1.3	-0.8	-0.3	0.17		Japan; Honshu West Coast; Bezug Yokohama (Shinko); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8064	Sagiura	35 26	132 41	-0900	+0835		+0857		-1.3	-1.3	-0.8	-0.3	0.19		Japan; Honshu West Coast; Bezug Yokohama (Shinko); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8064a	Taisha	35 24	132 40	-0900	+0359		+0402		-1.8	-1.4	-1.0	-0.6	0.22		Japan; Honshu West Coast; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8065	Yunotsu	35 06	132 21	-0900	+0339		+0342		-1.8	-1.5	-0.9	-0.5	0.25		Japan; Honshu West Coast; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8065a	Gotsu	35 01	132 14	-0900	+0329		+0332		-1.8	-1.5	-0.9	-0.6	0.24		Japan; Honshu West Coast; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8066	Hamada	34 54	132 04	-0900	+0304		+0307		-1.7	-1.4	-0.9	-0.5	0.29	J	Japan; Honshu West Coast; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW (Kopf ohne Zeitart, Seitenkopf), Hoehen MHHW..MLLW
+347	8067	Esaki	34 38	131 39	-0900	+0227		+0216		-1.6	-1.3	-0.8	-0.5	0.36		Japan; Honshu West Coast; Bezug Hong Kong (Quarry Bay); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8069	Hagi	34 26	131 25	-0900	+0008		+0017		-2.4	-1.4	-1.0	-0.2	0.48		Japan; Honshu West Coast; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8070	Senzaki	34 23	131 12	-0900	-0003		-0008		-2.4	-1.3	-1.0	-0.2	0.52		Japan; Honshu West Coast; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8072	Yuya	34 24	130 57	-0900	-0031		-0040		-2.2	-1.2	-1.0	-0.2	0.59		Japan; Honshu West Coast; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8073	Kottoi	34 19	130 54	-0900	+0105		+0102		-1.1	-0.8	-0.3	0.0	0.73		Japan; Honshu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+347	8076	Yoshimo	34 05	130 52	-0900	+0047		+0043		-1.1	-0.8	-0.3	-0.1	0.71		Japan; Honshu West Coast; Bezug Moji; Zeiten MHW/MLW, Hoehen MHWS..MLWS
+347	8078	Yoshioka	41 27	140 14	-0900	-0659		-0647		-2.5	-1.4	-1.0	-0.3	0.45	C	Japan; Hokkaido East Coast; Tsugaru Kaikyo; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
+347	8080	Wakimoto	41 34	140 25	-0900	-0727		-0716		-2.3	-1.3	-0.9	-0.3	0.55		Japan; Hokkaido East Coast; Tsugaru Kaikyo; Bezug Naozhou Dao (Danshui Gang); Zeiten HHW/LLW, Hoehen MHHW..MLLW
