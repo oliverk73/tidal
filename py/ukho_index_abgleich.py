@@ -35,7 +35,10 @@ import health_check as H                                           # noqa: E402
 import osm_land                                                    # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOCX = os.path.join(ROOT, 'quellen/harmonics_sources/att/CS-361179-W8R3 - ADMIRALTY Tide Tables Indexes- Standard and Secondary Ports.docx')
+# 04.12.2026: zweite Lieferung (V2, NP203-26 und NP204-26) ueber UKHO_DOCX=pfad; Format "Name 1234a ....." mit
+# verklebten Namen ("AgalegaIslands", "BASSEINRIVERENTRANCE") -> Namen an Klein/Gross-Wechseln trennen, Vergleich
+# zusaetzlich ohne Leerzeichen
+DOCX = os.environ.get('UKHO_DOCX') or os.path.join(ROOT, 'quellen/harmonics_sources/att/CS-361179-W8R3 - ADMIRALTY Tide Tables Indexes- Standard and Secondary Ports.docx')
 AUS = os.environ.get('UKHO_AUS') or os.path.join(ROOT, 'harmonics/help/ukho_index_abgleich.csv')
 CACHE = os.path.join(ROOT, 'cache/UKHO_index_nominatim.json')
 GATTUNG = {'harbour', 'harbor', 'hang', 'gang', 'port', 'bay', 'wan', 'ko', 'ura', 'bukhta', 'zaliv', 'teluk', 'pulau', 'tanjung',
@@ -76,16 +79,26 @@ def index_lesen():
     vol, out = None, []
     for p in re.findall(r'<w:p[ >].*?</w:p>', x, flags=re.S):
         t = html.unescape(''.join(re.findall(r'<w:t(?: [^>]*)?>([^<]*)</w:t>', p))).strip()
-        m = re.match(r'^NP ?(\d{3})$', t)
+        m = re.match(r'^NP ?(\d{3})\b', t)
         if m:
             vol = m.group(1)
             continue
-        m = re.match(r'^(.*?)\s*(?:\. ?)+\s*(\d+)([a-z]?)\s*$', t)
+        m = (re.match(r'^(.*?)\s*(?:\. ?)+\s*(\d+)([a-z]?)\s*$', t)            # Lieferung 12.11.: Name ..... 1234a
+             or re.match(r'^(.*?)\s+(\d{3,5})([a-z]?)\s*(?:\.\s*)+$', t))       # V2 04.12.: Name 1234a .....
         if m and vol:
             n = m.group(1).strip(' .')
+            if n.upper() != n:                       # verklebte Woerter trennen (nicht bei GROSS geschriebenen Standardhaefen)
+                n = re.sub(r'(?<=[a-z\u2019\'\)])(?=[A-Z(])', ' ', n)
+                n = re.sub(r'(?<=[.,])(?=[A-Za-z])', ' ', n)
             out.append(dict(np=vol, name=n, nr=m.group(2) + m.group(3), nr_int=int(m.group(2)),
                             standard=int(n.upper() == n and any(c.isalpha() for c in n))))
-    return out
+    gesehen, ein = set(), []                         # V2: Standardhaefen stehen zweimal (Standard Ports + All/Secondary)
+    for e in out:
+        k = (e['np'], e['nr'].lower(), norm(e['name']).replace(' ', ''))
+        if k not in gesehen:
+            gesehen.add(k)
+            ein.append(e)
+    return ein
 
 
 def anker():
@@ -187,6 +200,10 @@ def main(argv):
                 for i, x in enumerate(rn):
                     a, b = kern(v), kern(re.sub(r'\(.*?\)', '', x))
                     s = difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0
+                    # V2: verklebte Namen ("BASSEINRIVERENTRANCE") auch ohne Leerzeichen vergleichen
+                    a2, b2 = norm(v).replace(' ', ''), norm(re.sub(r'\(.*?\)', '', x)).replace(' ', '')
+                    if a2 and b2 and len(a2) >= 5:
+                        s = max(s, 1.0 if a2 == b2 else difflib.SequenceMatcher(None, a2, b2).ratio() - 0.04)
                     # Wortgruppe enthalten ("alte weser" in "leuchtturm alte weser"); aber nur im Hauptnamen: ein einzelnes
                     # Klammerwort wie "(Weser)", "(Bar)" legte Alte Weser nach Rechtenfleth, Siaoching Ho Bar nach Dakou He
                     ent = len(a) >= 5 and (a == b or (i == 0 and (set(a.split()) <= set(b.split()) or set(b.split()) <= set(a.split()))))
@@ -224,6 +241,10 @@ def main(argv):
         k = kern(re.sub(r'\(.*?\)', '', r['name'].split(',')[0]))
         if len(k) >= 4:
             K[k].append(r)
+        # V2 04.12.: verklebte GROSS-Namen ("PORTVICTORIA", "RA'STANNURAH") -> Schluessel ohne Leerzeichen, mit Gattungswort
+        g = norm(re.sub(r'\(.*?\)', '', r['name'].split(',')[0])).replace(' ', '')
+        if len(g) >= 6 and g != k:
+            K['#' + g].append(r)
         for x in re.findall(r'\(([^)]*)\)', r['name']):
             k = kern(x)
             if len(k) >= 4:
@@ -235,7 +256,7 @@ def main(argv):
             if e['pos']:
                 continue
             for v in varianten(e['name']):
-                treffer = D.get(kern(v), [])
+                treffer = D.get(kern(v), []) or D.get('#' + norm(v).replace(' ', ''), [])
                 if treffer and max(km((treffer[0]['lat'], treffer[0]['lon']), (t['lat'], t['lon'])) for t in treffer) <= 30:
                     e['pos'], e['methode'], e['treffer'] = (treffer[0]['lat'], treffer[0]['lon']), 'saat', treffer[0]['name']
                     n += 1
@@ -349,7 +370,7 @@ def main(argv):
         w.writeheader()
         for e in zeilen:
             w.writerow({k: e.get(k, '') for k in w.fieldnames})
-    for v in ('202', '205', '206'):
+    for v in sorted({e['np'] for e in zeilen}):
         E = [e for e in zeilen if e['np'] == v]
         c = collections.Counter(e['status'] for e in E)
         m = collections.Counter(e['methode'] for e in E)
