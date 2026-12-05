@@ -7,7 +7,11 @@ der erste Lauf verlor mitten im Nominatim-Teil das Netz, der zweite lief nur aus
 Je Zeile:
   1. Lage aus den Nummernnachbarn desselben Bandes, deren Position die CSV schon kennt (+-40 Nummern).
   2. Name (ohne Land) unscharf im Bestand, <= 400 km von den Nachbarn -> 'name'
-  3. Nominatim "Name, Land" mit countrycodes, Treffer an der Kueste (<= 3 km), <= 400 km von den Nachbarn -> 'geo'
+  3. GeoNames-Gesamtdump (5.12., Oliver: "ja"): Hauptname (ohne Klammer) genau gleich (kern), Land gleich,
+     <= 150 km von den Nachbarn, Gattung vertraeglich (Island -> ISL*, Bay/Caleta/Puerto -> Bucht/Hafen, Point/Cabo ->
+     PT/CAPE, River/Creek -> STM ...), Verwaltungseinheiten nie, Orte/Bauten nur an der Kueste (<= 3 km) -> 'geonames';
+     150-300 km nur als Hinweis
+  4. Nominatim "Name, Land" mit countrycodes, Treffer an der Kueste (<= 3 km), <= 400 km von den Nachbarn -> 'geo'
      (bei "(?)"-Laendern ohne countrycodes). Cache wie der Hauptlauf (cache/UKHO_index_nominatim.json).
 Danach naechster Wasserstands-Satz: <= 5 km gedeckt, 5-15 km nah, > 15 km Luecke.
 Schreibt die Zeilen in harmonics/help/ukho_index_v2_abgleich.csv zurueck (Name bleibt), Liste der Aenderungen auf stdout.
@@ -37,6 +41,26 @@ CC = {'India': 'in', 'Bahrain': 'bh', 'UAE': 'ae', 'Oman': 'om', 'Tanzania': 'tz
       'China': 'cn', 'Fiji': 'fj', 'French Polynesia': 'pf', 'Samoa': 'ws', 'Tuvalu': 'tv', 'Marshall Islands': 'mh',
       'USA': 'us,um', 'Colombia': 'co', 'American Samoa': 'as', 'Tonga': 'to'}
 MAX_KM = 400.0
+# am 5.12. von Hand verworfene OSM-Treffer (Strassen/Doerfer gleichen Namens), nicht wieder per Nominatim setzen
+OSM_VERWORFEN = {'Porto de Mozambique, Mozambique', 'Puerto San Miguel, Chile', 'Punta Guillermos, Chile', 'Wainiyabia, Fiji'}
+GN_KM, GN_HINWEIS_KM = 150.0, 300.0
+GN_DATEI = os.path.join(ROOT, 'quellen/kataloge/catalogues/geonames/allCountries.txt')
+# Gattungswort im Indexnamen -> erlaubte GeoNames-Codes (fehlt das Wort, entscheidet nur die Klasse)
+GATTUNG_CODES = [
+    ({'island', 'islands', 'isla', 'islas', 'ile', 'iles', 'islet', 'cay', 'atoll', 'motu'},
+     {'ISL', 'ISLS', 'ISLET', 'ISLT', 'ISLF', 'ISLM', 'ISLX', 'ATOL', 'RF', 'RFC'}),
+    ({'bay', 'bahia', 'baie', 'caleta', 'puerto', 'port', 'porto', 'harbour', 'harbor', 'sound', 'estuario', 'estero',
+      'cove', 'anse', 'inlet', 'rada', 'surgidero', 'fondeadero', 'bight', 'lagoon', 'seno', 'golfo', 'bandar'},
+     {'BAY', 'BAYS', 'COVE', 'HBR', 'HBRX', 'FJD', 'FJDS', 'INLT', 'ANCH', 'PRT', 'LGN', 'SD', 'BGHT', 'EST', 'RDST',
+      'GULF', 'CHN', 'CHNM', 'STRT', 'MRN', 'PPL', 'PPLA', 'PPLA2', 'PPLA3', 'PPLA4', 'PPLC', 'PPLL', 'PPLX', 'PPLS'}),
+    ({'point', 'pt', 'punta', 'cabo', 'cape', 'pointe', 'head', 'morro'}, {'PT', 'PTS', 'CAPE', 'PEN', 'CLF', 'LTHSE'}),
+    ({'river', 'rio', 'creek', 'riviere', 'entrance', 'mouth', 'estuary'},
+     {'STM', 'STMM', 'STMX', 'STMD', 'STMS', 'STMA', 'EST', 'INLT', 'CHN', 'CHNM'}),
+    ({'shoal', 'reef', 'bank', 'bajo', 'fasht', 'banco', 'arrecife', 'recif'},
+     {'SHOL', 'SHOLS', 'RF', 'RFC', 'RFS', 'BNK', 'BNKS', 'SHLU', 'SHOLX'}),
+    ({'passe', 'canal', 'channel', 'pass', 'paso', 'strait', 'estrecho', 'passage', 'angostura'},
+     {'CHN', 'CHNM', 'CHNN', 'STRT', 'NRWS', 'SD', 'GAP'}),
+]
 # Landesnamen im Bestand, wo sie vom Index-Land abweichen (Bestandstreffer muss im selben Land liegen: "(OUTER)" fand sonst Katar)
 LAND_BESTAND = {'UAE': 'United Arab Emirates', 'USA': 'United States', 'Antarctica': 'Antarctica'}
 
@@ -44,6 +68,34 @@ LAND_BESTAND = {'UAE': 'United Arab Emirates', 'USA': 'United States', 'Antarcti
 def nr_int(nr):
     m = re.match(r'(\d+)([a-z]?)', nr)
     return int(m.group(1)) + ((ord(m.group(2)) - 96) / 30 if m.group(2) else 0)
+
+
+def gn_laden(gesucht, ccs):
+    """GeoNames-Zeilen, deren Name/Alternativname einen gesuchten Kern hat: kern -> [(name, lat, lon, fklasse, fcode, cc)]."""
+    idx = {}
+    with open(GN_DATEI, encoding='utf-8') as fh:
+        for zeile in fh:
+            f = zeile.split('\t')
+            if f[8] not in ccs:
+                continue
+            for nm in {f[1], f[2]} | (set(f[3].split(',')) if f[3] else set()):
+                k = kern(nm)
+                if k in gesucht:
+                    idx.setdefault(k, set()).add((f[1], float(f[4]), float(f[5]), f[6], f[7], f[8]))
+    return idx
+
+
+def gattung_passt(ort, fklasse, fcode):
+    if fklasse == 'A':                                              # Verwaltungseinheiten (Arorae ADM2, South Auckland)
+        return False
+    woerter = set(norm(ort).split())
+    erlaubt = set()
+    for gw, codes in GATTUNG_CODES:
+        if woerter & gw:
+            erlaubt |= codes
+    if erlaubt:
+        return fcode in erlaubt
+    return fklasse in 'HTPLS'
 
 
 def main(argv):
@@ -80,6 +132,16 @@ def main(argv):
 
     bekannt = [(z['np'], nr_int(z['nr']), (float(z['lat']), float(z['lon']))) for z in zeilen if z['lat']]
     neu = 0
+    gesucht, ccs = set(), set()
+    for z in zeilen:
+        t = z['name'].rsplit(',', 1)
+        if z['status'] == 'unbekannt' and len(t) == 2:
+            haupt = re.sub(r'\(.*?\)', '', t[0]).strip(' ,')
+            gesucht |= {kern(haupt)} | {kern(x) for x in re.split(r'[,/]', haupt) if x.strip()}
+            ccs |= {c.upper() for c in CC.get(t[1].replace('(?)', '').strip(), '').split(',') if c}
+    print('GeoNames lesen ...', flush=True)
+    gn = gn_laden(gesucht, ccs)
+    hinweise = []
     for z in zeilen:
         if z['status'] != 'unbekannt':
             continue
@@ -120,8 +182,31 @@ def main(argv):
         pos = None
         if best:
             pos, methode, treffer = (best[1]['lat'], best[1]['lon']), 'name', best[1]['name']
-        else:
-            # 3. Nominatim
+        if pos is None:
+            # 3. GeoNames: nur der Hauptname (Klammer = Kontext; "(CAPE HORN)" fand sonst Isla Hornos)
+            haupt = re.sub(r'\(.*?\)', '', ort).strip(' ,')
+            ccl = [c.upper() for c in CC.get(land, '').split(',') if c]
+            kand = []
+            for v in [haupt] + [x.strip() for x in re.split(r'[,/]', haupt) if x.strip() and x.strip() != haupt]:
+                for g in gn.get(kern(v), ()):
+                    name_g, la, lo, fk, fc, cc_g = g
+                    if ccl and cc_g not in ccl and not unsicher:
+                        continue
+                    if not gattung_passt(v, fk, fc):
+                        continue
+                    if fk in 'PLS' and kueste(la, lo) > 3.0:
+                        continue
+                    d = min(km((la, lo), q) for q in nb)
+                    genau = norm(name_g).split() == norm(v).split()
+                    kand.append((d <= GN_KM, genau, -d, (la, lo), '%s [%s]' % (name_g, fc)))
+            if kand:
+                ok, _, md, p, t = max(kand)
+                if ok:
+                    pos, methode, treffer = p, 'geonames', t
+                elif -md <= GN_HINWEIS_KM:
+                    hinweise.append('%s %s %s -> %s %.3f %.3f, %.0f km von den Nachbarn' % (z['np'], z['nr'], z['name'], t, p[0], p[1], -md))
+        if pos is None and z['name'] not in OSM_VERWORFEN:
+            # 4. Nominatim
             cc = None if unsicher else CC.get(land)
             woerter = {w for v in vs for w in kern(v).split() if len(w) >= 3}
             # Hauptname muss im OSM-Namen stehen: "(Fishing Rock)" allein legte Raoul Island nach Taranaki
@@ -145,8 +230,10 @@ def main(argv):
         z.update(methode=methode, treffer=treffer, lat='%.4f' % pos[0], lon='%.4f' % pos[1], satz=r['name'],
                  satz_km='%.1f' % d, status='gedeckt' if d <= 5 else ('nah' if d <= 15 else 'luecke'))
         neu += 1
-        print('%s %-6s %-45s %-5s %-8s %6.1f km  %s' % (z['np'], z['nr'], z['name'][:45], methode, z['status'], d, r['name'][:60]), flush=True)
+        print('%s %-6s %-45s %-5s %-8s %6.1f km  %s  <- %s %.3f %.3f' % (z['np'], z['nr'], z['name'][:45], methode, z['status'], d, r['name'][:60], treffer[:50], pos[0], pos[1]), flush=True)
     json.dump(cache, open(CACHE, 'w'))
+    for h in hinweise:
+        print('Hinweis (zu weit):', h)
     print('verortet: %d, weiter unbekannt: %d' % (neu, sum(1 for z in zeilen if z['status'] == 'unbekannt')))
     if '--schreiben' in argv:
         with open(CSV, 'w', encoding='utf-8', newline='') as fh:
