@@ -1,0 +1,31 @@
+● NP205 (Ausgabe 2027) ist komplett abgeschrieben, mit dem Bestand abgeglichen und committet. NP202 Part IIIa und Tables IV–VI hatte ich davor schon erledigt (42bf643c).
+
+  Abgeschrieben (alle in harmonics/help/np205_2027_*):
+  - Part II: 898 Orte samt Gruppenköpfen.
+  - Part III: 804 Häfen.
+  - Part IIIa: 47 Strömungszeilen.
+  - Table V Part 1 mit 66 Standardhäfen, Part 2 mit 835 HAT-Werten.
+  - Table VI: 7 Häfen.
+  - Deine Datei np205_tablevi.pdf enthält die Table-V-Seiten noch einmal. Table VI selbst steht nur auf der letzten Seite.
+
+  Abgleich der Wasserstände:
+  - 524 Sätze im Bestand tragen dieselbe ATT-Nummer, 517 davon sind in der Ausgabe 2027 unverändert.
+  - 4 ältere Sätze ersetzt: Ampenan, Tanjung Saleh, Babo und Kokas. Dort liegen die neuen Werte deutlich näher an FES.
+  - 2 neue Sätze für echte Lücken: Widuri Oilfield vor Südost-Sumatra und Moutong in der Tomini-Bucht. Die Buchposition von Moutong lag an Land, ich habe sie aufs Wasser vor den Ort gesetzt.
+  - 54 weitere Buchorte haben keinen Satz innerhalb von 3 km, aber einen gleichnamigen 3–25 km weiter. Meist ist das ein Messfit aus Indonesien, der besser zu FES passt als das Buch. Die habe ich nicht übernommen.
+ 
+  Ströme:
+  - Zwei Fehler im Bestand korrigiert: Selat Bangka (485b) hatte K1 = 0,14 statt 0,64 kn, Tacloban (504) bekam ganz neue Werte.
+  - 4 Stromorte fehlten bisher, darunter die Selat Lembeh bei Bitung. Sie stehen jetzt in der neuen Datei harmonics_att_np205_2027_currents.txt.
+  - Bitte prüfen: Die Namen von drei der vier neuen Stromorte sind vorläufig, nur Selat Lembeh ist sicher. Die Flutrichtung der vier Sätze ist noch nicht geprüft, sie stehen deshalb in neu_pruefen_20261204.csv.
+    - 475 liegt auf offener See östlich von Senayang. Ich habe sie „South China Sea (east of Senayang)“ genannt.
+    - 476 liegt bei Sanglar/Moro, vermutlich in der Selat Moro. Die Server von OpenStreetMap haben meine Anfragen blockiert, deshalb konnte ich das nicht bestätigen.
+
+  Table VI: Für Hatia Bar, Sandwip und Elisha habe ich den 14-tägigen Gang des Mittelwassers eingetragen.
+
+  HAT-Test gegen Table V Part 2: 546 Sätze geprüft, 4 fallen auf. Keiner davon ist ein belegter Fehler im Bestand, deshalb habe ich nichts ersetzt:
+  - Bei Elisha und Cua Soirap widerspricht sich das Buch selbst: Seine eigenen Konstanten ergeben rund 1 m weniger als der gedruckte HAT.
+  - Tanjung Kamis und Sungai Esengei sind Flussorte, die unsere Übertragung nur grob abbildet.
+
+  Außerdem waren in harmonics_att_np202_2027.txt kleine Koordinatenänderungen, vermutlich von deinen Verschiebungen auf der Karte. Die habe ich vorab getrennt committet (ba31a1b2).
+

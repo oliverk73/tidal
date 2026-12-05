@@ -1,0 +1,298 @@
+{
+ "model": "MET Norway MEPS (2.5 km)",
+ "source": "MET Norway MEPS (2.5 km), run 05.12.2026 06 UTC",
+ "date": "20261205",
+ "cycle": "06",
+ "generated": "2026-12-05T09:02:56+00:00",
+ "grid": {
+  "nx": 726,
+  "ny": 513,
+  "la1": 75.3,
+  "la2": 49.7,
+  "lo1": -18.2,
+  "lo2": 54.3,
+  "dx": 0.1,
+  "dy": 0.05,
+  "regional": true
+ },
+ "unit": "0.01 m/s",
+ "missing": -32768,
+ "layout": "u block then v block, int16 LE",
+ "frames": [
+  {
+   "file": "wind_f000.bin",
+   "hour": 0,
+   "label": "+0h"
+  },
+  {
+   "file": "wind_f001.bin",
+   "hour": 1,
+   "label": "+1h"
+  },
+  {
+   "file": "wind_f002.bin",
+   "hour": 2,
+   "label": "+2h"
+  },
+  {
+   "file": "wind_f003.bin",
+   "hour": 3,
+   "label": "+3h"
+  },
+  {
+   "file": "wind_f004.bin",
+   "hour": 4,
+   "label": "+4h"
+  },
+  {
+   "file": "wind_f005.bin",
+   "hour": 5,
+   "label": "+5h"
+  },
+  {
+   "file": "wind_f006.bin",
+   "hour": 6,
+   "label": "+6h"
+  },
+  {
+   "file": "wind_f007.bin",
+   "hour": 7,
+   "label": "+7h"
+  },
+  {
+   "file": "wind_f008.bin",
+   "hour": 8,
+   "label": "+8h"
+  },
+  {
+   "file": "wind_f009.bin",
+   "hour": 9,
+   "label": "+9h"
+  },
+  {
+   "file": "wind_f010.bin",
+   "hour": 10,
+   "label": "+10h"
+  },
+  {
+   "file": "wind_f011.bin",
+   "hour": 11,
+   "label": "+11h"
+  },
+  {
+   "file": "wind_f012.bin",
+   "hour": 12,
+   "label": "+12h"
+  },
+  {
+   "file": "wind_f013.bin",
+   "hour": 13,
+   "label": "+13h"
+  },
+  {
+   "file": "wind_f014.bin",
+   "hour": 14,
+   "label": "+14h"
+  },
+  {
+   "file": "wind_f015.bin",
+   "hour": 15,
+   "label": "+15h"
+  },
+  {
+   "file": "wind_f016.bin",
+   "hour": 16,
+   "label": "+16h"
+  },
+  {
+   "file": "wind_f017.bin",
+   "hour": 17,
+   "label": "+17h"
+  },
+  {
+   "file": "wind_f018.bin",
+   "hour": 18,
+   "label": "+18h"
+  },
+  {
+   "file": "wind_f019.bin",
+   "hour": 19,
+   "label": "+19h"
+  },
+  {
+   "file": "wind_f020.bin",
+   "hour": 20,
+   "label": "+20h"
+  },
+  {
+   "file": "wind_f021.bin",
+   "hour": 21,
+   "label": "+21h"
+  },
+  {
+   "file": "wind_f022.bin",
+   "hour": 22,
+   "label": "+22h"
+  },
+  {
+   "file": "wind_f023.bin",
+   "hour": 23,
+   "label": "+23h"
+  },
+  {
+   "file": "wind_f024.bin",
+   "hour": 24,
+   "label": "+24h"
+  },
+  {
+   "file": "wind_f025.bin",
+   "hour": 25,
+   "label": "+25h"
+  },
+  {
+   "file": "wind_f026.bin",
+   "hour": 26,
+   "label": "+26h"
+  },
+  {
+   "file": "wind_f027.bin",
+   "hour": 27,
+   "label": "+27h"
+  },
+  {
+   "file": "wind_f028.bin",
+   "hour": 28,
+   "label": "+28h"
+  },
+  {
+   "file": "wind_f029.bin",
+   "hour": 29,
+   "label": "+29h"
+  },
+  {
+   "file": "wind_f030.bin",
+   "hour": 30,
+   "label": "+30h"
+  },
+  {
+   "file": "wind_f031.bin",
+   "hour": 31,
+   "label": "+31h"
+  },
+  {
+   "file": "wind_f032.bin",
+   "hour": 32,
+   "label": "+32h"
+  },
+  {
+   "file": "wind_f033.bin",
+   "hour": 33,
+   "label": "+33h"
+  },
+  {
+   "file": "wind_f034.bin",
+   "hour": 34,
+   "label": "+34h"
+  },
+  {
+   "file": "wind_f035.bin",
+   "hour": 35,
+   "label": "+35h"
+  },
+  {
+   "file": "wind_f036.bin",
+   "hour": 36,
+   "label": "+36h"
+  },
+  {
+   "file": "wind_f037.bin",
+   "hour": 37,
+   "label": "+37h"
+  },
+  {
+   "file": "wind_f038.bin",
+   "hour": 38,
+   "label": "+38h"
+  },
+  {
+   "file": "wind_f039.bin",
+   "hour": 39,
+   "label": "+39h"
+  },
+  {
+   "file": "wind_f040.bin",
+   "hour": 40,
+   "label": "+40h"
+  },
+  {
+   "file": "wind_f041.bin",
+   "hour": 41,
+   "label": "+41h"
+  },
+  {
+   "file": "wind_f042.bin",
+   "hour": 42,
+   "label": "+42h"
+  },
+  {
+   "file": "wind_f043.bin",
+   "hour": 43,
+   "label": "+43h"
+  },
+  {
+   "file": "wind_f044.bin",
+   "hour": 44,
+   "label": "+44h"
+  },
+  {
+   "file": "wind_f045.bin",
+   "hour": 45,
+   "label": "+45h"
+  },
+  {
+   "file": "wind_f046.bin",
+   "hour": 46,
+   "label": "+46h"
+  },
+  {
+   "file": "wind_f047.bin",
+   "hour": 47,
+   "label": "+47h"
+  },
+  {
+   "file": "wind_f048.bin",
+   "hour": 48,
+   "label": "+48h"
+  },
+  {
+   "file": "wind_f051.bin",
+   "hour": 51,
+   "label": "+51h"
+  },
+  {
+   "file": "wind_f054.bin",
+   "hour": 54,
+   "label": "+54h"
+  },
+  {
+   "file": "wind_f057.bin",
+   "hour": 57,
+   "label": "+57h"
+  },
+  {
+   "file": "wind_f060.bin",
+   "hour": 60,
+   "label": "+60h"
+  },
+  {
+   "file": "wind_f063.bin",
+   "hour": 63,
+   "label": "+63h"
+  },
+  {
+   "file": "wind_f066.bin",
+   "hour": 66,
+   "label": "+66h"
+  }
+ ]
+}

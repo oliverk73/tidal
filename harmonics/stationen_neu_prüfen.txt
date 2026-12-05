@@ -1,0 +1,39 @@
+"Etienne Bay, Alaska" liegt laut GM und OSM bei Attu Island ( 52,9116050, 172,4819687), habe das Minus-Zeichen vor dem Längengrad entfernt. Dann ist der Satz ein Duplikat von der gleichnamigen Station aus harmonics_noaa_amtt.tcd. Welcher Satz ist besser
+"Perenosa Bay, Alaska" habe ich bereits verschoben. Laut GM liegt die Bucht eher bei 58.48221754016611, -152.40976411355823 und laut OSM bei  58.4208333, -152.4122222.
+"Tuxekan (0.5 mi S), Alaska" liegt ca. 500 m nordwestlich der Tuxekan Narrows. Das klingt wiedersprühclich.
+"Cape Ball, British Columbia, Canada" liegt ca. 9 km von Cape Ball entfernt.
+
+● Mit GeoNames und einem Abgleich von Hand bleiben von den 186 unbekannten Orten nur noch 35 übrig.
+
+  Unbekannte Orte
+  - GeoNames (119 verortet): Das kennt fast jede chilenische Bucht, jeden Pass in Neukaledonien und jedes Fidschi-Dorf, die OSM nicht hatte. Die Fehltreffer der ersten Probe (Archer River → Darwin, Campbell Island → ein Fluss, Carnley Harbour → South Auckland) sind mit den strengeren Regeln
+    verschwunden. Von Hand habe ich nur Santa Cruz (Galápagos) auf Puerto Ayora gesetzt.
+  - Entlegene Inseln (32 von Hand): Dazu gehören z. B. Funafuti, Kwajalein, die Osterinsel, Robinson Crusoe, Macquarie, Campbell, Raoul, Kanton und Dumont d'Urville. Die waren alle längst im Bestand gedeckt. Die Suche hatte sie nur verworfen, weil die nächsten Nummern hunderte Kilometer
+    entfernt liegen.
+  - Zwei Länderfehler korrigiert: Khawr Laffan liegt in Katar, nicht in den Emiraten, und Faleasau Bay in Amerikanisch-Samoa (Ta'u), nicht in Tonga.
+  - Die restlichen 35 sind vor allem Flussorte im Irak, kleine Orte in Indien und Mosambik, Kleinstorte auf Fidschi und Vanuatu sowie Antarktis-Punkte.
+ 
+  ┌───────┬─────────┬─────┬───────┬───────────┐
+  │ Band  │ gedeckt │ nah │ Lücke │ unbekannt │
+  ├───────┼─────────┼─────┼───────┼───────────┤
+  │ NP203 │ 630     │ 11  │ 9     │ 15        │
+  ├───────┼─────────┼─────┼───────┼───────────┤
+  │ NP204 │ 1002    │ 51  │ 150   │ 20        │
+  └───────┴─────────┴─────┴───────┴───────────┘
+ 
+  Die Zahl der echten Lücken ist dadurch deutlich gestiegen, in NP204 von 78 auf 150. Gut die Hälfte davon sind chilenische Fjorde. Die übrigen liegen in Fidschi, Vanuatu, Neukaledonien, PNG und auf den Salomonen. Hinzu kommen Einzelinseln wie Swains, Sala y Gómez, Hull, Morane und Arorae.
+ 
+  Die .ods hat deine Zeilenreihenfolge und deine fixierte Kopfzeile behalten. Das Skript ist um die GeoNames-Stufe erweitert. Alles ist committet, zuletzt in 81cb5754.
+ 
+  Deine Prüfung „Neu (prüfen)“
+  - Ich habe 49 Tidenstationen an der Golfküste und an der Atlantikküste von Florida bis North Carolina als geprüft ausgetragen. Sie stehen in neu_geprueft_20261205.csv (6d74bf6f), die Karte ist neu gebaut.
+  - Deine 22 Positionsverschiebungen und die Umbenennung in „Snook Haven (Myakka River)“ habe ich vorher separat committet (cffd2d05).
+  - Ocean Cay auf den Bahamas habe ich in der Liste gelassen.
+
+
+
+"Etienne Bay, Alaska" kann an seiner Position bleiben.
+Kann "Grahamville, South Carolina" an seiner Position am Waccamaw River liegen? Ich finde Grahamville nicht auf GM oder OSM.
+Kann "Sea Level, North Carolina" an seiner Position liegen? Laut GM ist es eher bei 34.856411124181726, -76.38680322415043.
+Kann "Roane Point, Virginia" an seiner Position liegen? Laut GM und OSM ist es bei 37.52569631497563, -76.37578782523552 am Piankatank River und nicht am York River (Poropotank Bay).
+Kann "Belleville, Virginia" an seiner Position liegen? GM und OSM finden es nicht.
