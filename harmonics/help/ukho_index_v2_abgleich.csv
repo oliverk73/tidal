@@ -130,7 +130,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,3960,Cargados Carajos,0,att,,-16.8167,59.5167,"Cargados Carajos Shoal, Mauritius",0.0,gedeckt
 203,4314,Chabahar,0,att,,25.2957,60.6009,"Chabahar, Iran",0.0,gedeckt
 203,4476,Chandbali,0,att,,20.7714,86.7393,"Chandbali (Dhamra River), Odisha, India",0.0,gedeckt
-203,4400g,"Chetlat Island, India",0,unbekannt,,,,,,unbekannt
+203,4400g,"Chetlat Island, India",0,geo,"Chetlat Island, Chetlat, Lakshadweep, India",11.6938,72.7134,"Kadmat (Cardamom Island, Laccadive Islands), Lakshadweep, India",52.6,luecke
 203,4452,CHENNAI(MADRAS),1,saat,"Chennai, Tamil Nadu, India",13.1000,80.3000,"Chennai, Tamil Nadu, India",0.0,gedeckt
 203,4399,Cherbaniani Reef,0,att,,12.3500,71.8830,"Cherbaniani Reef (Laccadive Islands), Lakshadweep, India",0.0,gedeckt
 203,4471,Chilka Mouth,0,att,,19.6780,85.5374,"Chilka Lake (Sea Mouth), Odisha, India",0.0,gedeckt
@@ -269,7 +269,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,4296,Jazireh--ye Sirri,0,att,,25.8946,54.5525,"Jazireh-ye Sirri, Iran",0.0,gedeckt
 203,4290,Jazireh--ye--Lavan,0,att,,26.7940,53.3875,"Jazireh-ye Lavan, Iran",0.0,gedeckt
 203,4150,Jazirital Hanish Al Kabir,0,att,,13.7030,42.7023,"Jazirat al Hanish Al Kabir, Yemen",0.0,gedeckt
-203,4207,"JEBEL ALI, UAE",1,unbekannt,,,,,,unbekannt
+203,4207,"JEBEL ALI, UAE",1,geo,"Jebel Ali Police Station, شارع اليلايس, جبل علي, المنطقة الحرة شمال جبل علي, دبي, الإمارات العربية المتحدة",25.0103,55.0878,"Mina Jebel Ali (Dubai), United Arab Emirates",3.8,gedeckt
 203,4135,Jeddah (Ghubbat Asharah),0,att,,21.5093,39.1312,"Jeddah (Ghubbat Asharah), Saudi Arabia",0.0,gedeckt
 203,4322e,Jhari Creek,0,att,,24.7333,67.3167,"Jhari Creek, Pakistan",0.0,gedeckt
 203,4142,Jizan,0,att,,16.8992,42.5365,"Jizan, Saudi Arabia",0.0,gedeckt
@@ -394,7 +394,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,4253,Minaal Manama,0,att,,26.2333,50.5667,"Mina al Manama, Bahrain",0.0,gedeckt
 203,4261,MINAAZZAWR(MINASAUD),1,name,"Mina Alzour (Mina Saud), Kuwait",28.7318,48.3916,"Mina Alzour (Mina Saud), Kuwait",0.0,gedeckt
 203,4259,Mina Ras Mish’ab,0,att,,28.1168,48.6157,"Ras Al Mishab, Saudi Arabia",0.0,gedeckt
-203,4168,"MINA SALALAH (PORT SALALAH), Oman",1,unbekannt,,,,,,unbekannt
+203,4168,"MINA SALALAH (PORT SALALAH), Oman",1,name,"Salalah, Oman",16.9350,54.0070,"Salalah, Oman",0.0,gedeckt
 203,4252,Mina Salman,0,saat,"Mina Salman, Manamah, Bahrain",26.2330,50.6000,"Mina Salman, Manamah, Bahrain",0.0,gedeckt
 203,4200,Mina Saqr (Saqr Port),0,att,,25.9801,56.0499,"Saqr Port (Mina Saqr), United Arab Emirates",0.0,gedeckt
 203,4210,MINAZAYID,1,att,,24.5132,54.3754,"Mina Zayid (Abu Dhabi), United Arab Emirates",0.0,gedeckt
@@ -487,16 +487,16 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,2007,Port Jeanned’ Arc,0,att,,-49.5518,69.8432,"Port-Jeanne-d'Arc, Kerguelen, French Southern Territories",0.0,gedeckt
 203,3945,Port Leven,0,att,,-12.8000,49.8167,"Port Leven (Mangerivy Bay), Madagascar",0.0,gedeckt
 203,3956,Port Louis,0,att,,-20.1500,57.4830,"Port Louis, Mauritius",0.0,gedeckt
-203,4322d,"PORT MUHAMMAD BIN QASIM, Pakistan",1,unbekannt,,,,,,unbekannt
+203,4322d,"PORT MUHAMMAD BIN QASIM, Pakistan",1,name,"Muhammed Bin Qasim Port (Pipri), Pakistan",24.7761,67.3480,"Muhammed Bin Qasim Port (Pipri), Pakistan",0.0,gedeckt
 203,3773,Port Nolloth,0,att,,-29.2500,16.8670,"Port Nolloth, South Africa",0.0,gedeckt
 203,4251,Portof Sitrah,0,att,,26.1667,50.6667,"Sitrah (Bapco Causeway), Bahrain",0.0,gedeckt
 203,3950,Port Reunion (Pointedes Galets),0,att,,-20.9357,55.2871,"Le Port (Pointe des Galets), Réunion",0.0,gedeckt
-203,4168,"PORT SALALAH (MINA SALALAH), Oman",1,unbekannt,,,,,,unbekannt
+203,4168,"PORT SALALAH (MINA SALALAH), Oman",1,name,"Salalah, Oman",16.9350,54.0070,"Salalah, Oman",0.0,gedeckt
 203,3852,Port Simuco,0,att,,-13.9833,40.6000,"Baía Simuco, Mozambique",0.0,gedeckt
 203,3797,Port S. John’s,0,att,,-31.6238,29.5477,"Port St. John's, South Africa",0.0,gedeckt
 203,4088,Port Sudan,0,att,,19.6128,37.2268,"Port Sudan, Sudan",0.0,gedeckt
-203,4186a,"PORT SULTAN QABOOS, Oman",1,unbekannt,,,,,,unbekannt
-203,3967,"PORT VICTORIA, Seychelles",1,unbekannt,,,,,,unbekannt
+203,4186a,"PORT SULTAN QABOOS, Oman",1,name,"Muscat (Sultan Qaboos Port), Oman",23.6280,58.5650,"Muscat (Sultan Qaboos Port), Oman",0.0,gedeckt
+203,3967,"PORT VICTORIA, Seychelles",1,name,"Victoria, Seychelles",-4.6200,55.4588,"Victoria, Seychelles",0.0,gedeckt
 203,2006,Port--aux--Francais,0,att,,-49.3521,70.2191,"Port-aux-Français, Kerguelen, French Southern Territories",0.0,gedeckt
 203,3844,Portode Angoche,0,att,,-16.2355,39.9007,"Angoche (António Enes), Mozambique",0.0,gedeckt
 203,3816,Portode Bartolomeu Dias,0,name,"Bartolomeu Dias, Mozambique",-21.1767,35.1217,"Bartolomeu Dias, Mozambique",0.0,gedeckt
@@ -550,7 +550,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,4163,Ras Sharmah,0,att,,14.8206,50.0220,"Ras Sharmah, Yemen",0.0,gedeckt
 203,4178,Ras Sheiblah,0,att,,20.9700,58.7963,"Ras Sheiblah, Oman",0.0,gedeckt
 203,4110,Ra’sas Za’ Faranah,0,att,,29.1115,32.6657,"Zafarana, Egypt",0.0,gedeckt
-203,4254,"RA’S TANNURAH, Saudi Arabia",1,unbekannt,,,,,,unbekannt
+203,4254,"RA’S TANNURAH, Saudi Arabia",1,name,"Ras Tanura North Pier, Saudi Arabia",26.6484,50.1665,"Ras Tanura North Pier, Saudi Arabia",0.0,gedeckt
 203,4313,Ras--ETang,0,att,,25.3567,59.8942,"Ras-e Tang, Iran",0.0,gedeckt
 203,4369,Ratnagiri,0,att,,16.9878,73.2835,"Ratnagiri, Maharashtra, India",0.0,gedeckt
 203,4376,Redi,0,saat,"Redi, Maharashtra, India",15.7483,73.6556,"Redi, Maharashtra, India",0.0,gedeckt
@@ -624,7 +624,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 203,4356a,Tarapur,0,att,,19.8647,72.6808,"Tarapur, Maharashtra, India",0.0,gedeckt
 203,4388,Tellicherry,0,att,,11.7443,75.4886,"Thalassery (Tellicherry), Kerala, India",0.0,gedeckt
 203,4361,Thana,0,att,,19.1976,72.9851,"Thane, Maharashtra, India",0.0,gedeckt
-203,4480,"THE SANDHEADS, India",1,unbekannt,,,,,,unbekannt
+203,4480,"THE SANDHEADS, India",1,name,"Sandhead (Matla River Approach), West Bengal, India",20.9667,88.5833,"Sandhead (Matla River Approach), West Bengal, India",0.0,gedeckt
 203,4144,Tiqfash,0,att,,15.7154,42.4829,"Jazirat Antufash / Tiqfash, Yemen",0.0,gedeckt
 203,3932,Toamasina,0,saat,"Toamasina (Tamatave), Madagascar",-18.1600,49.4267,"Toamasina (Tamatave), Madagascar",0.0,gedeckt
 203,3912,Toliara,0,saat,"Toliara, Madagascar",-23.3774,43.6641,"Toliara, Madagascar",0.0,gedeckt
@@ -714,7 +714,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,5768,"Aue Bay, New Caledonia",0,unbekannt,,,,,,unbekannt
 204,5692,Auki Harbour,0,saat,"Auki Harbor (Malaita Island), Solomon Islands",-8.7743,160.6958,"Auki Harbor (Malaita Island), Solomon Islands",0.0,gedeckt
 204,6345b,Auster Point,0,saat,"Auster Point (Marchinbar Island), Northern Territory, Australia",-11.1002,136.7020,"Auster Point (Marchinbar Island), Northern Territory, Australia",0.0,gedeckt
-204,6598,"Avatiu Harbour, Cook Islands",0,unbekannt,,,,,,unbekannt
+204,6598,"Avatiu Harbour, Cook Islands",0,geo,"Avatiu Harbour, Avatiu, Avarua, Rarotonga, Kūki ʻĀirani",-21.2034,-159.7851,"Avarua, Rarotonga, Cook Islands",1.1,gedeckt
 204,6243b,Badjirrajirra,0,saat,"Badjirrajirra, Western Australia, Australia",-22.1129,114.0950,"Badjirrajirra, Western Australia, Australia",0.0,gedeckt
 204,9962,Bahia Aguirre,0,name,"Bahía Aguirre, Tierra del Fuego, Argentina",-54.9098,-65.9935,"Bahía Aguirre, Tierra del Fuego, Argentina",0.0,gedeckt
 204,9979,"Bahia Allen Gardiner, Chile",0,unbekannt,,,,,,unbekannt
@@ -725,14 +725,14 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9852,Bahia Borja,0,saat,"Bahía Borja, Chile",-53.5342,-72.4994,"Bahía Borja, Chile",0.0,gedeckt
 204,9882,Bahia Catalina,0,name,"Punta Catalina, Santa Cruz, Argentina",-52.5333,-68.7667,"Punta Catalina, Santa Cruz, Argentina",0.0,gedeckt
 204,9699,Bahia Chincui,0,geo,"Bahía Chincui, Puerto Montt, Provincia de Llanquihue, Región de Los Lagos, Chile",-41.5270,-73.0251,"Puerto Montt, Chile",7.1,nah
-204,9517,"Bahia Darwin (Galapagos), Ecuador",0,unbekannt,,,,,,unbekannt
+204,9517,"Bahia Darwin (Galapagos), Ecuador",0,name,"Bahía de Darwin (Isla Genovesa), Galápagos, Ecuador",0.3170,-89.9500,"Bahía de Darwin (Isla Genovesa), Galápagos, Ecuador",0.0,gedeckt
 204,9680,Bahiade Ancud,0,name,"Ancud, Chile",-41.8674,-73.8329,"Ancud, Chile",0.0,gedeckt
 204,9534,Bahiade Caraquez,0,saat,"Bahía de Caráquez, Manabí, Ecuador",-0.6070,-80.4230,"Bahía de Caráquez, Manabí, Ecuador",0.0,gedeckt
-204,9522,"Bahia de Correo (Galapagos), Ecuador",0,unbekannt,,,,,,unbekannt
+204,9522,"Bahia de Correo (Galapagos), Ecuador",0,geo,"Barril de Correo, Sendero a Bahía Post Office, Parroquia Isla Santa María (Floreana) (Cab. en Pto. Velasco Ibarra), Cant",-1.2367,-90.4486,"Isla Floreana (Santa María), Galápagos, Ecuador",0.2,gedeckt
 204,9549,Bahiade Talara,0,name,"Talara, Peru",-4.5752,-81.2828,"Talara, Peru",0.0,gedeckt
-204,9868,"Bahia del Aguila, Chile",0,unbekannt,,,,,,unbekannt
+204,9868,"Bahia del Aguila, Chile",0,geo,"Bahía del Águila, Punta Arenas, Provincia de Magallanes, Región de Magallanes y de la Antártica Chilena, Chile",-53.7874,-70.9907,"Puerto San Antonio (Estrecho de Magallanes), Chile",14.1,nah
 204,9467,"Bahia del Rincon, Costa Rica",0,unbekannt,,,,,,unbekannt
-204,9901,"Bahia Dislocacion, Chile",0,unbekannt,,,,,,unbekannt
+204,9901,"Bahia Dislocacion, Chile",0,geo,"Bahía Dislocación, Punta Arenas, Provincia de Magallanes, Región de Magallanes y de la Antártica Chilena, Chile",-52.8938,-74.6035,"Bahía Tuesday, Chile",11.4,nah
 204,9889,Bahia Felipe,0,saat,"Bahía Felipe, Chile",-52.8393,-69.9033,"Bahía Felipe, Chile",0.0,gedeckt
 204,9564,"Bahia Ferrol, Peru",0,unbekannt,,,,,,unbekannt
 204,9861,Bahia Fortescue,0,geo,"Bahía Fortescue, Punta Arenas, Provincia de Magallanes, Región de Magallanes y de la Antártica Chilena, Chile",-53.6950,-71.9857,"Puerto Gallant, Chile",1.1,gedeckt
@@ -796,13 +796,13 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,5955,Bell Cay,0,saat,"Bell Cay, Queensland, Australia",-21.8167,151.2500,"Bell Cay, Queensland, Australia",0.0,gedeckt
 204,5569a,Bentley Island,0,geo,"Anagusa Island, Anagusa, Samarai-Murua District, Milne Bay, Southern Region, Papua Niugini",-10.7145,151.2410,"Mwahiu Bay (Basilaki Island), Milne Bay, Papua New Guinea",22.8,luecke
 204,6050,Bermagui,0,saat,"Bermagui, New South Wales, Australia",-36.4263,150.0715,"Bermagui, New South Wales, Australia",0.0,gedeckt
-204,6752,"Beru, Kiribati",0,unbekannt,,,,,,unbekannt
+204,6752,"Beru, Kiribati",0,geo,"Beru, Gilbert Islands, Kiribati",-1.3225,175.9954,"Nonouti Atoll (Nanibaba), Kiribati",186.8,luecke
 204,6113,Bicheno,0,saat,"Bicheno, Tasmania, Australia",-41.8738,148.3112,"Bicheno, Tasmania, Australia",0.0,gedeckt
 204,6103,Big River Cove,0,saat,"Big River Cove (Flinders Island), Tasmania, Australia",-40.2667,148.1000,"Big River Cove (Flinders Island), Tasmania, Australia",0.0,gedeckt
 204,5691,Bina Harbour,0,name,"Mbuma (Bina Harbour), Malaita, Solomon Islands",-8.9380,160.7539,"Mbuma (Bina Harbour), Malaita, Solomon Islands",0.0,gedeckt
-204,5647,"BLACKETT STRAIT, Solomon Islands",1,unbekannt,,,,,,unbekannt
+204,5647,"BLACKETT STRAIT, Solomon Islands",1,geo,"Blackett Strait, Ringgi, Western, Solomon Islands",-8.1294,157.0527,"Ringgi (Blackett Strait, Kolombangara), Solomon Islands",6.2,nah
 204,5945b,Blacksmith Island,0,saat,"Blacksmith Island, Queensland, Australia",-20.6199,149.0558,"Blacksmith Island, Queensland, Australia",0.0,gedeckt
-204,5642,"Blanche Harbour, Solomon Islands",0,unbekannt,,,,,,unbekannt
+204,5642,"Blanche Harbour, Solomon Islands",0,geo,"Blanche Harbor, Falamai, Western, Solomon Islands",-7.3982,155.5727,"Choiseul Bay (Tarekukure Wharf), Solomon Islands",121.0,luecke
 204,6198,Blanche Port,0,saat,"Blanche Port (Streaky Bay), South Australia, Australia",-32.7953,134.2111,"Blanche Port (Streaky Bay), South Australia, Australia",0.0,gedeckt
 204,6515,Bligh Sound,0,saat,"Bligh Sound, Southland, New Zealand",-44.8804,167.5315,"Bligh Sound, Southland, New Zealand",0.0,gedeckt
 204,6504,BLUFF,1,name,"Bluff, Southland, New Zealand",-46.5977,168.3454,"Bluff, Southland, New Zealand",0.0,gedeckt
@@ -826,7 +826,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,5997,Bribie,0,name,"Bongaree (Bribie Island), Queensland, Australia",-27.0841,153.1578,"Bongaree (Bribie Island), Queensland, Australia",0.0,gedeckt
 204,6159,Brighton,0,name,"Brighton, South Australia, Australia",-35.0175,138.5121,"Brighton, South Australia, Australia",0.0,gedeckt
 204,6000,Brisbane,0,name,"Brisbane Bar, Queensland, Australia",-27.4016,153.1574,"Brisbane Bar, Queensland, Australia",0.0,gedeckt
-204,5998,"BRISBANE RIVER BAR, Australia",1,unbekannt,,,,,,unbekannt
+204,5998,"BRISBANE RIVER BAR, Australia",1,name,"Brisbane Bar, Queensland, Australia",-27.4016,153.1574,"Brisbane Bar, Queensland, Australia",0.0,gedeckt
 204,5543,Bristow Island,0,name,"Bobo Island (Birstow Island), Papua New Guinea",-9.1036,143.2744,"Bobo Island (Birstow Island), Papua New Guinea",0.0,gedeckt
 204,6265,Broome,0,saat,"Broome, Western Australia, Australia",-18.0008,122.2186,"Broome, Western Australia, Australia",0.0,gedeckt
 204,6027,Broughton Island,0,name,"Broughton Island, New South Wales, Australia",-32.6168,152.3281,"Broughton Island, New South Wales, Australia",0.0,gedeckt
@@ -867,7 +867,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9597,Caleta Junin,0,saat,"Caleta Junín, Chile",-19.6600,-70.1714,"Caleta Junín, Chile",0.0,gedeckt
 204,9667,Caletala Hacienda,0,name,"Isla Mocha (Caleta La Hacienda), Chile",-38.3322,-73.9171,"Isla Mocha (Caleta La Hacienda), Chile",0.0,gedeckt
 204,9757,"Caleta Laguera, Chile",0,unbekannt,,,,,,unbekannt
-204,9987,"Caleta las Casas, Chile",0,unbekannt,,,,,,unbekannt
+204,9987,"Caleta las Casas, Chile",0,geo,"Caleta Las Casas, Cabo de Hornos, Provincia de la Antártica Chilena, Región de Magallanes y de la Antártica Chilena, Chi",-55.2703,-66.6431,"Paso Goree (Bahía Nassau), Chile",28.8,luecke
 204,9601,Caleta Lobos,0,saat,"Caleta Lobos, Chile",-21.0169,-70.1744,"Caleta Lobos, Chile",0.0,gedeckt
 204,9675,Caleta Mansa,0,name,"Bahía Mansa, Chile",-40.5800,-73.7440,"Bahía Mansa, Chile",0.0,gedeckt
 204,9989,Caleta Middle,0,geo,"Caleta Middle, Cabo de Hornos, Provincia de la Antártica Chilena, Región de Magallanes y de la Antártica Chilena, Chile",-55.5945,-67.3705,"Cabo de Hornos, Magallanes, Chile",29.1,luecke
@@ -948,7 +948,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6617,Christmas Island,0,name,"Kiritimati (Christmas Island), Kiribati",1.9823,-157.4714,"Kiritimati (Christmas Island), Kiribati",0.0,gedeckt
 204,4629,Christmas Island (Indian Ocean),0,att,,-10.4173,105.6668,"Christmas Island, Australia",1.4,gedeckt
 204,6510d,Christmas Village Bay,0,saat,"Christmas Village Bay, New Zealand",-46.7517,167.9830,"Christmas Village Bay, New Zealand",0.0,gedeckt
-204,6725a,"Cikobia, Fiji",0,unbekannt,,,,,,unbekannt
+204,6725a,"Cikobia, Fiji",0,geo,"Cikobia-i-Lau, Lau, Eastern, Viti",-17.2815,-178.7865,"Tubou (Lakeba), Eastern, Fiji",106.8,luecke
 204,5977,Clews Point,0,saat,"Clews Point, Queensland, Australia",-24.0021,151.7420,"Clews Point, Queensland, Australia",0.0,gedeckt
 204,5916,Clump Point,0,saat,"Clump Point (Mission Beach), Queensland, Australia",-17.8501,146.1071,"Clump Point (Mission Beach), Queensland, Australia",0.0,gedeckt
 204,5807,Coconut Island,0,name,"Coconut Island (Torres Strait), Queensland, Australia",-10.0493,143.0658,"Coconut Island (Torres Strait), Queensland, Australia",0.0,gedeckt
@@ -974,7 +974,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6341a,Cuthbert Point,0,saat,"Cuthbert Point, Northern Territory, Australia",-11.7495,133.7765,"Cuthbert Point, Northern Territory, Australia",0.0,gedeckt
 204,6388b,Dairy Factory Wharf,0,saat,"Dairy Factory Wharf, New Zealand",-35.0379,173.2566,"Dairy Factory Wharf, New Zealand",0.0,gedeckt
 204,9690,Dalcahue,0,saat,"Dalcahue, Los Lagos, Chile",-42.3820,-73.6555,"Dalcahue, Los Lagos, Chile",0.0,gedeckt
-204,6717a,"Dama, Fiji",0,unbekannt,,,,,,unbekannt
+204,6717a,"Dama, Fiji",0,geo,"Bua Central College, Dama, Nabouwalu Road, Douma, Bua, Northern, Viti",-16.8791,178.6563,"Nandi Bay (Vanua Levu Island), Fiji",15.4,luecke
 204,6254,Dampier (King Bay),0,saat,"Dampier (King Bay), Western Australia, Australia",-20.6236,116.7491,"Dampier (King Bay), Western Australia, Australia",0.0,gedeckt
 204,6033a,Dangar Island,0,saat,"Dangar Island (Hawkesbury River), New South Wales, Australia",-33.5362,151.2411,"Dangar Island (Hawkesbury River), New South Wales, Australia",0.0,gedeckt
 204,5794,Darnley Island Barge,0,name,"Darnley Island (Torres Strait), Queensland, Australia",-9.5987,143.7660,"Darnley Island (Torres Strait), Queensland, Australia",0.0,gedeckt
@@ -995,7 +995,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6724a,"Dogoro Creek, Fiji",0,unbekannt,,,,,,unbekannt
 204,5936,Double Bay,0,name,"Double Bay, Queensland, Australia",-20.1833,148.6333,"Double Bay, Queensland, Australia",0.0,gedeckt
 204,5599,Dreger Harbour (Dregerhafen),0,saat,"Dreger Harbour, Morobe, Papua New Guinea",-6.6360,147.8612,"Dreger Harbour, Morobe, Papua New Guinea",0.0,gedeckt
-204,6718b,"Dreketi, Fiji",0,unbekannt,,,,,,unbekannt
+204,6718b,"Dreketi, Fiji",0,geo,"Dreketi, Cakaudrove, Northern, Viti",-16.6960,179.2581,"Savusavu, Northern, Fiji",11.5,nah
 204,5571,Duchateau Islands,0,saat,"Duchateau Islands, Papua New Guinea",-11.2809,152.3688,"Duchateau Islands, Papua New Guinea",0.0,gedeckt
 204,2013,"Dumont d’Urville Base, Antarctica",0,unbekannt,,,,,,unbekannt
 204,6498,Dunedin,0,name,"Dunedin (Otago Harbour), New Zealand",-45.8787,170.5134,"Dunedin (Otago Harbour), New Zealand",0.0,gedeckt
@@ -1276,7 +1276,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6567,Makemo,0,name,"Makemo Atoll (Tuamotu), French Polynesia",-16.6270,-143.5692,"Makemo Atoll (Tuamotu), French Polynesia",0.0,gedeckt
 204,5703,Makira Harbour,0,saat,"Makira Harbour, Makira-Ulawa, Solomon Islands",-10.4310,161.4922,"Makira Harbour, Makira-Ulawa, Solomon Islands",0.0,gedeckt
 204,5682,Malaghara Island,0,saat,"Malaghara Island, Isabel, Solomon Islands",-7.3552,158.0643,"Malaghara Island, Isabel, Solomon Islands",0.0,gedeckt
-204,6720,"Malau, Fiji",0,unbekannt,,,,,,unbekannt
+204,6720,"Malau, Fiji",0,geo,"Malau (Labasa), OSM",-16.3640,179.3640,"Savusavu, Northern, Fiji",45.0,luecke
 204,5639a,Maleivona Island,0,saat,"Maleivona Island, Isabel, Solomon Islands",-7.4833,158.0500,"Maleivona Island, Isabel, Solomon Islands",0.0,gedeckt
 204,6347,Mallison Island,0,saat,"Mallison Island, Northern Territory, Australia",-12.1816,136.1056,"Mallison Island, Northern Territory, Australia",0.0,gedeckt
 204,5694,Malu’u Harbour,0,saat,"Malu'u Harbour, Malaita, Solomon Islands",-8.3474,160.6308,"Malu'u Harbour, Malaita, Solomon Islands",0.0,gedeckt
@@ -1291,7 +1291,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9535,Manta,0,saat,"Manta (Punta Murciélago), Ecuador",-0.9310,-80.7218,"Manta (Punta Murciélago), Ecuador",0.0,gedeckt
 204,6373,Manukau Harbour (Paratutae Island),0,saat,"Paratutae Island, New Zealand",-37.0461,174.5116,"Paratutae Island, New Zealand",0.0,gedeckt
 204,6708,"Manuqila Bay, Fiji",0,unbekannt,,,,,,unbekannt
-204,5613,"MANUS ISLAND (SEEADLER HARBOUR), Papua New Guinea",1,unbekannt,,,,,,unbekannt
+204,5613,"MANUS ISLAND (SEEADLER HARBOUR), Papua New Guinea",1,geo,"Seeadler Harbor, Lorengau, Manus, Islands Region, Papua Niugini",-2.0270,147.2742,"Seeadler Harbor (Manus, Admiralty Islands), Papua New Guinea",1.0,gedeckt
 204,6512,Many Islands,0,saat,"Many Islands (Dusky Sound), New Zealand",-45.7686,166.5192,"Many Islands (Dusky Sound), New Zealand",0.0,gedeckt
 204,5593,Mapamoiwa,0,geo,"Mapamoiwa, Esa'ala District, Milne Bay, Southern Region, Papua Niugini",-9.6107,150.4357,"Bwaioa (Gomwa Bay), Milne Bay, Papua New Guinea",45.8,luecke
 204,6455c,Mapua,0,saat,"Mapua, New Zealand",-41.2565,173.1022,"Mapua, New Zealand",0.0,gedeckt
@@ -1352,7 +1352,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6017,N. W. Solitary Island,0,geo,"North West Solitary Island, New South Wales, Australia",-30.0180,153.2715,"Northwest Solitary Island, New South Wales, Australia",0.2,gedeckt
 204,6717,"Naboulwalu, Fiji",0,unbekannt,,,,,,unbekannt
 204,6708a,Nabukeru,0,geo,"Nabukeru, Ba, Western, Viti",-16.8418,177.4675,"Soso (Naviti), Western, Fiji",41.2,luecke
-204,6719a,"Naduri, Fiji",0,unbekannt,,,,,,unbekannt
+204,6719a,"Naduri, Fiji",0,geo,"Naduri, Macuata, Northern, Viti",-16.4436,179.1462,"Savusavu, Northern, Fiji",41.3,luecke
 204,6406,Nagle Cove,0,saat,"Nagle Cove (Great Barrier Island), New Zealand",-36.1431,175.3196,"Nagle Cove (Great Barrier Island), New Zealand",0.0,gedeckt
 204,6710b,Naigani,0,geo,"Naigani, Naigani Village, Tailevu, Central, Viti",-17.5806,178.6735,"Tailevu, Fiji",12.3,nah
 204,6714,Nairai Island,0,saat,"Nairai Island, Fiji",-17.8097,179.3988,"Nairai Island, Fiji",0.0,gedeckt
@@ -1360,11 +1360,11 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6735a,"Namalata Bay, Fiji",0,unbekannt,,,,,,unbekannt
 204,6710a,Nanukuloa,0,geo,"Nanukuloa, Ra, Western, Viti",-17.4533,178.2295,"Vaileka (Rakiraki), Western, Fiji",14.6,nah
 204,6432,Napier,0,saat,"Napier (Hawke's Bay), New Zealand",-39.4756,176.9201,"Napier (Hawke's Bay), New Zealand",0.0,gedeckt
-204,6733,"Naroi, Fiji",0,unbekannt,,,,,,unbekannt
-204,6722,"Natewa, Fiji",0,unbekannt,,,,,,unbekannt
+204,6733,"Naroi, Fiji",0,geo,"Naroi, Lau, Eastern, Viti",-18.5604,179.9348,"Moala Island, Fiji",0.7,gedeckt
+204,6722,"Natewa, Fiji",0,geo,"Natewa Village, Cakaudrove, OSM",-16.5920,179.7340,"Korean Wharf (Taveuni), Northern, Fiji",36.6,luecke
 204,6764,Nauru,0,saat,"Nauru, Nauru",-0.5320,166.9100,"Nauru, Nauru",0.0,gedeckt
-204,6724b,"Navatu Island, Fiji",0,unbekannt,,,,,,unbekannt
-204,6719,"Navidamu, Fiji",0,unbekannt,,,,,,unbekannt
+204,6724b,"Navatu Island, Fiji",0,geo,"Navatu Community Hall, Kubulau, Cross Island Road, Bua, Northern, Viti",-16.9294,179.0124,"Nandi Bay (Vanua Levu Island), Fiji",26.0,luecke
+204,6719,"Navidamu, Fiji",0,geo,"Navidamu to Raviravi Road, Macuata, Northern, Viti",-16.4944,178.9295,"Savusavu, Northern, Fiji",52.9,luecke
 204,5713,Ndendo Island,0,name,"Lata Wharf (Nendö), Solomon Islands",-10.7209,165.8020,"Lata Wharf (Nendö), Solomon Islands",0.0,gedeckt
 204,6671,Neiafu,0,saat,"Neiafu, Vava'u Group, Tonga",-18.6500,-173.9833,"Neiafu, Vava'u Group, Tonga",0.0,gedeckt
 204,6458,Nelson,0,name,"Nelson, Nelson, New Zealand",-41.2618,173.2727,"Nelson, Nelson, New Zealand",0.0,gedeckt
@@ -1418,7 +1418,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,5766,Paagoumene Bay,0,saat,"Paagoumène, New Caledonia",-20.4836,164.1753,"Paagoumène, New Caledonia",0.0,gedeckt
 204,5830,Packe (Tarilag) Island,0,name,"Tarilag Island (Packe Island, Endeavour Strait), Queensland, Australia",-10.7459,142.2264,"Tarilag Island (Packe Island, Endeavour Strait), Queensland, Australia",0.0,gedeckt
 204,6677,PAGOPAGO,1,saat,"Pago Pago, American Samoa",-14.2769,-170.6877,"Pago Pago, American Samoa",0.0,gedeckt
-204,6620,"Palmyra Island, USA",0,unbekannt,,,,,,unbekannt
+204,6620,"Palmyra Island, USA",0,geo,"Palmyra Atoll, United States",5.8822,-162.0749,"Palmyra Atoll, United States Minor Outlying Islands",1.7,gedeckt
 204,5679,Palunuhukura Harbour,0,saat,"Palunuhukura, Isabel, Solomon Islands",-7.8413,158.7186,"Palunuhukura, Isabel, Solomon Islands",0.0,gedeckt
 204,5745,"Pam Bay, New Caledonia",0,unbekannt,,,,,,unbekannt
 204,6374a,Papakura Channel (LPGTerminal),0,saat,"Papakura Channel (LPG Terminal), New Zealand",-37.0366,174.8281,"Papakura Channel (LPG Terminal), New Zealand",0.0,gedeckt
@@ -1529,7 +1529,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9720,Puerto Americano,0,saat,"Puerto Americano (Isla Tangbac), Chile",-45.0328,-73.7002,"Puerto Americano (Isla Tangbac), Chile",0.0,gedeckt
 204,9848,Puerto Angosto,0,saat,"Puerto Angosto, Chile",-53.2218,-73.3676,"Puerto Angosto, Chile",0.0,gedeckt
 204,9471,Puerto Armuelles,0,saat,"Puerto Armuelles, Panama",8.2686,-82.8570,"Puerto Armuelles, Panama",0.0,gedeckt
-204,9724,"Puerto Ballena, Chile",0,unbekannt,,,,,,unbekannt
+204,9724,"Puerto Ballena, Chile",0,geo,"Puerto Ballena, Guaitecas, Provincia de Aysén, Región Aysén del General Carlos Ibáñez del Campo, Chile",-44.1355,-73.4549,"Puerto Melinka, Chile",35.2,luecke
 204,9553,Puerto Bayovar,0,saat,"Bayóvar, Piura, Peru",-5.8277,-81.0292,"Bayóvar, Piura, Peru",0.0,gedeckt
 204,9841,"Puerto Bobillier, Chile",0,unbekannt,,,,,,unbekannt
 204,9545,PUERTOBOLIVAR,1,saat,"Puerto Bolívar (El Oro), Ecuador",-3.2599,-80.0018,"Puerto Bolívar (El Oro), Ecuador",0.0,gedeckt
@@ -1560,7 +1560,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9917,"Puerto Hewett, Chile",0,unbekannt,,,,,,unbekannt
 204,9570,Puerto Huacho,0,saat,"Huacho, Peru",-11.1186,-77.6111,"Huacho, Peru",0.0,gedeckt
 204,9627,Puerto Huasco,0,saat,"Huasco, Chile",-28.4689,-71.2499,"Huasco, Chile",0.0,gedeckt
-204,9591,"PUERTO ILO, Peru",1,unbekannt,,,,,,unbekannt
+204,9591,"PUERTO ILO, Peru",1,name,"Ilo, Peru",-17.6447,-71.3496,"Ilo, Peru",0.0,gedeckt
 204,9716,Puerto Italiano,0,saat,"Puerto Italiano (Canal Darwin), Chile",-45.3657,-74.0827,"Puerto Italiano (Canal Darwin), Chile",0.0,gedeckt
 204,9931,"Puerto Langlois, Chile",0,unbekannt,,,,,,unbekannt
 204,9665,Puerto Lebu,0,saat,"Lebu, Chile",-37.5938,-73.6649,"Lebu, Chile",0.0,gedeckt
@@ -1590,7 +1590,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,9686,Puerto San Pedro,0,name,"Puerto San Pedro, Chile",-43.3425,-73.6865,"Puerto San Pedro, Chile",0.0,gedeckt
 204,9745,Puerto Slight,0,saat,"Puerto Slight (Golfo Tres Montes), Chile",-46.8033,-75.5567,"Puerto Slight (Golfo Tres Montes), Chile",0.0,gedeckt
 204,9925,"Puerto Soffia, Chile",0,unbekannt,,,,,,unbekannt
-204,9660,"PUERTO TALCAHUANO, Chile",1,unbekannt,,,,,,unbekannt
+204,9660,"PUERTO TALCAHUANO, Chile",1,name,"Talcahuano, Chile",-36.7008,-73.1061,"Talcahuano, Chile",0.0,gedeckt
 204,9615,Puerto Taltal,0,saat,"Taltal, Chile",-25.4073,-70.4898,"Taltal, Chile",0.0,gedeckt
 204,9658,Puerto Tome,0,geo,"Pasaje Puerto Montt, Caleta Chica, Cocholgüe, Tomé, Provincia de Concepción, Región del Biobío, 4160000, Chile",-36.5981,-72.9760,"Coliumo (Caleta del Medio), Chile",6.9,nah
 204,9984,Puerto Toro,0,saat,"Puerto Toro (Isla Navarino), Magallanes y de la Antártica Chilena, Chile",-55.0819,-67.0738,"Puerto Toro (Isla Navarino), Magallanes y de la Antártica Chilena, Chile",0.0,gedeckt
@@ -1605,7 +1605,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6610,Pukapuka,0,saat,"Pukapuka, Cook Islands",-10.8591,-165.8427,"Pukapuka, Cook Islands",0.0,gedeckt
 204,9543,Puna,0,saat,"Puná, Ecuador",-2.7344,-79.9119,"Puná, Ecuador",0.0,gedeckt
 204,9881,Punta Arenas,0,name,"Punta Arenas, Chile",-53.1200,-70.8600,"Punta Arenas, Chile",0.0,gedeckt
-204,9696,"Punta Barranco, Chile",0,unbekannt,,,,,,unbekannt
+204,9696,"Punta Barranco, Chile",0,geo,"Punta Barranco, Quellón, Provincia de Chiloé, Región de Los Lagos, Chile",-43.1182,-74.3324,"Quellón, Chile",57.4,luecke
 204,9709,Punta Caleta,0,geo,"Punta Caleta, Quellón, Provincia de Chiloé, Región de Los Lagos, Chile",-43.6264,-74.5571,"Isla Guafo, Chile",3.1,gedeckt
 204,9899,Punta Catalina,0,saat,"Punta Catalina, Santa Cruz, Argentina",-52.5333,-68.7667,"Punta Catalina, Santa Cruz, Argentina",0.0,gedeckt
 204,9505,"Punta Charambira, Colombia",0,unbekannt,,,,,,unbekannt
@@ -1786,7 +1786,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6423a,Tokomaru Bay,0,saat,"Tokomaru Bay, New Zealand",-38.1320,178.3181,"Tokomaru Bay, New Zealand",0.0,gedeckt
 204,6606,Tongareva (Penrhyn Island),0,saat,"Penrhyn (Tongareva Island), Cook Islands",-8.9770,-158.0530,"Penrhyn (Tongareva Island), Cook Islands",0.0,gedeckt
 204,5567b,"Tonoie Island, Papua New Guinea",0,unbekannt,,,,,,unbekannt
-204,5632,"Torokina, Papua New Guinea",0,unbekannt,,,,,,unbekannt
+204,5632,"Torokina, Papua New Guinea",0,geo,"Torokina, South Bougainville District, Autonomous Region of Bougainville, Islands Region, Papua Niugini",-6.2463,155.0422,"Anewa Bay, North Solomons, Papua New Guinea",55.9,luecke
 204,5748,Touho,0,saat,"Baie de Touho, New Caledonia",-20.7750,165.2358,"Baie de Touho, New Caledonia",0.0,gedeckt
 204,5925,TOWNSVILLE,1,saat,"Townsville, Queensland, Australia",-19.2506,146.8328,"Townsville, Queensland, Australia",0.0,gedeckt
 204,6250,Trimouille Island,0,saat,"Trimouille Island, Western Australia, Australia",-20.3852,115.5488,"Trimouille Island, Western Australia, Australia",0.0,gedeckt
@@ -1833,7 +1833,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6151,Vivonne Bay,0,saat,"Vivonne Bay (Kangaroo Island), South Australia, Australia",-35.9958,137.1847,"Vivonne Bay (Kangaroo Island), South Australia, Australia",0.0,gedeckt
 204,5831,Vrilya Pt,0,saat,"Vrilya Point, Queensland, Australia",-11.2249,142.1166,"Vrilya Point, Queensland, Australia",0.0,gedeckt
 204,6707a,Vuda Point,0,geo,"Vuda Gallery, Vuda Point Road, Lautoka, Ba, Western, Viti",-17.6806,177.3953,"Lautoka, Fiji",9.5,nah
-204,6723,"Vunikura, Fiji",0,unbekannt,,,,,,unbekannt
+204,6723,"Vunikura, Fiji",0,geo,"Vunikura Village FEO Shed, Buca Bay Road, Cakaudrove, Northern, Viti",-16.6770,179.8612,"Korean Wharf (Taveuni), Northern, Fiji",20.0,luecke
 204,5991,Waddy Point,0,saat,"Waddy Point (K'gari), Queensland, Australia",-24.9667,153.3500,"Waddy Point (K'gari), Queensland, Australia",0.0,gedeckt
 204,6390a,Waiiti Bay,0,saat,"Waiiti Bay (Motukawanui Island), New Zealand",-35.0074,173.9360,"Waiiti Bay (Motukawanui Island), New Zealand",0.0,gedeckt
 204,6715,"Waikama, Fiji",0,unbekannt,,,,,,unbekannt
@@ -1843,7 +1843,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6423,Waipiro Bay,0,saat,"Waipiro Bay, New Zealand",-38.0205,178.3352,"Waipiro Bay, New Zealand",0.0,gedeckt
 204,5689,"Waisisi Harbour, Solomon Islands",0,unbekannt,,,,,,unbekannt
 204,6367,Waitara River Entrance,0,saat,"Waitara River Entrance, New Zealand",-38.9878,174.2282,"Waitara River Entrance, New Zealand",0.0,gedeckt
-204,6726a,"Waiyevo, Fiji",0,unbekannt,,,,,,unbekannt
+204,6726a,"Waiyevo, Fiji",0,geo,"Waiyevo Hospital, Govt Station Road, Cakaudrove, Northern, Viti",-16.7985,-179.9970,"Korean Wharf (Taveuni), Northern, Fiji",2.3,gedeckt
 204,6178,WALLAROO,1,saat,"Wallaroo, South Australia, Australia",-33.9260,137.6152,"Wallaroo, South Australia, Australia",0.0,gedeckt
 204,6249,WAPETLANDING(BARROWISLAND),1,saat,"Barrow Island (Tanker Mooring), Western Australia, Australia",-20.8167,115.5500,"Barrow Island (Tanker Mooring), Western Australia, Australia",0.0,gedeckt
 204,6068,Waratah Bay,0,name,"Walkerville (Waratah Bay), Victoria, Australia",-38.8608,146.0004,"Walkerville (Waratah Bay), Victoria, Australia",0.0,gedeckt
@@ -1879,7 +1879,7 @@ np,nr,name,standard,methode,treffer,lat,lon,satz,satz_km,status
 204,6309,Wyndham,0,saat,"Wyndham, Western Australia, Australia",-15.4530,128.1010,"Wyndham, Western Australia, Australia",0.0,gedeckt
 204,6244,YIsland,0,saat,"Y Island, Western Australia, Australia",-21.9526,114.4238,"Y Island, Western Australia, Australia",0.0,gedeckt
 204,6344,Yabooma Island,0,saat,"Yabooma Island, Northern Territory, Australia",-12.0234,134.9163,"Yabooma Island, Northern Territory, Australia",0.0,gedeckt
-204,6718,"Yadua Island, Fiji",0,unbekannt,,,,,,unbekannt
+204,6718,"Yadua Island, Fiji",0,geo,"Yadua, Denimanu, Bua, Northern, Viti",-16.8137,178.3019,"Nandi Bay (Vanua Levu Island), Fiji",52.6,luecke
 204,5804,Yam Island,0,saat,"Yam Island, Queensland, Australia",-9.8996,142.7663,"Yam Island, Queensland, Australia",0.0,gedeckt
 204,6013,Yamba,0,saat,"Yamba, New South Wales, Australia",-29.4309,153.3617,"Yamba, New South Wales, Australia",0.0,gedeckt
 204,6286,Yampi Sound (Koolan Island),0,saat,"Yampi Sound (Koolan Island), Western Australia, Australia",-16.1389,123.7381,"Yampi Sound (Koolan Island), Western Australia, Australia",0.0,gedeckt
