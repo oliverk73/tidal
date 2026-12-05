@@ -18,7 +18,7 @@ kommen aus att_anreichern.py; hier nur andere Quellen:
                        36 von 36 besser (FES allein 4,7).
 
 Usage: python3 py/att_anreichern_quelle.py <liste.csv> [--schreiben]
-       venv/bin/python py/att_anreichern_quelle.py --fes-alle [--schreiben]
+       venv/bin/python py/att_anreichern_quelle.py --fes-alle [--nur np206_2027,np160] [--schreiben]
        liste.csv: datei,name,quelle
 """
 import csv
@@ -60,7 +60,7 @@ FES_NAMEN = {'2n2': '2N2', 'eps2': 'EPS2', 'j1': 'J1', 'k1': 'K1', 'k2': 'K2', '
              's2': 'S2', 's4': 'S4', 't2': 'T2'}
 
 
-def fes_alle(schreiben):
+def fes_alle(schreiben, nur=None):
     import collections
     import netCDF4 as nc
     import fes_kuestentyp as F
@@ -69,6 +69,8 @@ def fes_alle(schreiben):
     kand = []
     for r in H.load_records():
         if r['current'] or r['lat'] is None or '/att/' not in r['file'] or 'secondary' in r['file'] or 'current' in r['file']:
+            continue
+        if nur and not any(n in r['file'] for n in nur):           # --nur np206_2027,... (5.12.2026)
             continue
         z0, w, _, m = X.satz_lesen(os.path.join(ROOT, r['file']), r['name'])
         if sum(1 for v in w.values() if v[0] > 0) <= 8:
@@ -110,7 +112,8 @@ def fes_alle(schreiben):
 
 def main(argv):
     if '--fes-alle' in argv:
-        fes_alle('--schreiben' in argv)
+        nur = argv[argv.index('--nur') + 1].split(',') if '--nur' in argv else None
+        fes_alle('--schreiben' in argv, nur)
         return 0
     if not argv:
         print(__doc__)
