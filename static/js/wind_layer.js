@@ -95,6 +95,9 @@ class WindCanvasLayer {
     const resp = await fetch(url + '?t=' + Date.now());
     this.meta = await resp.json();
     this.frames = this.meta.frames;
+    // Model layers (py/wind_ebene_modelle.py, 5.12.2026) live in static/wind/<model>/; GFS in static/wind/
+    this.baseUrl = url.substring(0, url.lastIndexOf('/') + 1);
+    this.regional = !!(this.meta.grid && this.meta.grid.regional);
     this.gridCache = {};
     this._frameRenderCache = {};
     this._cacheBust = this.meta.generated ? '?t=' + encodeURIComponent(this.meta.generated) : '';
@@ -103,17 +106,49 @@ class WindCanvasLayer {
 
   async loadGrid(frameIdx) {
     if (this.gridCache[frameIdx]) return this.gridCache[frameIdx];
-    const resp = await fetch('/static/wind/' + this.frames[frameIdx].file + (this._cacheBust || ''));
+    const resp = await fetch((this.baseUrl || '/static/wind/') + this.frames[frameIdx].file + (this._cacheBust || ''));
     const buf = await resp.arrayBuffer();
     const n = this.meta.grid.nx * this.meta.grid.ny;
     const u = new Int16Array(buf, 0, n);
     const v = new Int16Array(buf, n * 2, n);
     const speed = new Uint16Array(n);
     for (let i = 0; i < n; i++) {
-      speed[i] = Math.min(1023, Math.sqrt(u[i] * u[i] + v[i] * v[i]) * 0.01 * MS_TO_KN * 10);
+      // -32768 = no value (outside a regional model's domain) -> 65535
+      speed[i] = u[i] === -32768 ? 65535 :
+        Math.min(1023, Math.sqrt(u[i] * u[i] + v[i] * v[i]) * 0.01 * MS_TO_KN * 10);
     }
     this.gridCache[frameIdx] = { u: u, v: v, speed: speed };
     return this.gridCache[frameIdx];
+  }
+
+  // Valid time (ms) of a frame, from run date/cycle + frame hour
+  frameTime(frameIdx) {
+    if (!this.meta || !this.frames[frameIdx]) return null;
+    const d = this.meta.date;
+    return Date.UTC(parseInt(d.slice(0, 4)), parseInt(d.slice(4, 6)) - 1, parseInt(d.slice(6, 8)),
+                    parseInt(this.meta.cycle)) + this.frames[frameIdx].hour * 3600000;
+  }
+
+  // Switch to another model (meta url); keeps the shown valid time where the new model has it.
+  async switchModel(url) {
+    const t = this.frameTime(this.currentFrame);
+    const wasActive = this.active, wasPlaying = !!this.animTimer;
+    if (wasActive) this.deactivate();
+    await this.loadMeta(url);
+    let best = 0, bestDiff = Infinity;
+    if (t !== null) {
+      this.frames.forEach((_, i) => {
+        const diff = Math.abs(this.frameTime(i) - t);
+        if (diff < bestDiff) { bestDiff = diff; best = i; }
+      });
+    }
+    this.currentFrame = best;
+    await this.loadGrid(best);
+    if (wasActive) {
+      this.activate();
+      if (wasPlaying) this.playAnim();
+    }
+    return this.meta;
   }
 
   async preloadAll() {
@@ -180,19 +215,32 @@ class WindCanvasLayer {
     this.updateUI();
   }
 
-  // --- Bilinear u/v sample (m/s) at a lat/lon, null outside the grid ---
+  // --- Fractional grid column for a longitude; -1 outside. Global grids (GFS, 0..360) wrap,
+  //     regional grids (meta.grid.regional, -180..180) do not.
+  _gx(lonRaw) {
+    const g = this.meta.grid;
+    if (this.regional) {
+      const lon = ((((lonRaw + 180) % 360) + 360) % 360) - 180;
+      const gx = (lon - g.lo1) / g.dx;
+      return (gx >= 0 && gx < g.nx - 1) ? gx : -1;
+    }
+    const gx = ((((lonRaw % 360) + 360) % 360) - g.lo1) / g.dx;
+    return gx >= 0 ? gx : -1;
+  }
+
+  // --- Bilinear u/v sample (m/s) at a lat/lon, null outside the grid or where a model has no value ---
   _sampleUV(data, lat, lonRaw) {
     const g = this.meta.grid;
     const gy = (g.la1 - lat) / g.dy;
     if (!(gy >= 0 && gy < g.ny - 1)) return null;
-    const lon = ((lonRaw % 360) + 360) % 360;
-    const gx = (lon - g.lo1) / g.dx;
+    const gx = this._gx(lonRaw);
     if (gx < 0) return null;
     const gy0 = gy | 0, fy = gy - gy0, fy1 = 1 - fy;
     const gx0 = gx | 0, gx1 = (gx0 + 1) % g.nx, fx = gx - gx0, fx1 = 1 - fx;
     const r0 = gy0 * g.nx, r1 = r0 + g.nx;
     const w00 = fx1 * fy1, w01 = fx * fy1, w10 = fx1 * fy, w11 = fx * fy;
     const u = data.u, v = data.v;
+    if (u[r0 + gx0] === -32768 || u[r0 + gx1] === -32768 || u[r1 + gx0] === -32768 || u[r1 + gx1] === -32768) return null;
     return [
       (u[r0 + gx0] * w00 + u[r0 + gx1] * w01 + u[r1 + gx0] * w10 + u[r1 + gx1] * w11) * 0.01,
       (v[r0 + gx0] * w00 + v[r0 + gx1] * w01 + v[r1 + gx0] * w10 + v[r1 + gx1] * w11) * 0.01
@@ -243,7 +291,7 @@ class WindCanvasLayer {
 
     const g = this.meta.grid;
     const gnx = g.nx, gny = g.ny;
-    const la1 = g.la1, lo1 = g.lo1, dx = g.dx, dy = g.dy;
+    const la1 = g.la1, dy = g.dy;
     const west = bounds.getWest();
     const invRw = (bounds.getEast() - west) / rw;
 
@@ -260,16 +308,15 @@ class WindCanvasLayer {
       const rowOff = py * rw;
 
       for (let px = 0; px < rw; px++) {
-        let lon = west + px * invRw;
-        lon = ((lon % 360) + 360) % 360;
-        const gx = (lon - lo1) / dx;
+        const gx = this._gx(west + px * invRw);
         if (gx < 0) continue;
         const gx0 = gx | 0;
         const gx1 = (gx0 + 1) % gnx;
         const fx = gx - gx0;
         const fx1 = 1 - fx;
-        const val = grid[row0 + gx0] * fx1 * fy1 + grid[row0 + gx1] * fx * fy1 +
-                    grid[row1 + gx0] * fx1 * fy  + grid[row1 + gx1] * fx * fy;
+        const a = grid[row0 + gx0], b = grid[row0 + gx1], c = grid[row1 + gx0], d = grid[row1 + gx1];
+        if (a === 65535 || b === 65535 || c === 65535 || d === 65535) continue;
+        const val = a * fx1 * fy1 + b * fx * fy1 + c * fx1 * fy + d * fx * fy;
         buf32[rowOff + px] = WIND_LUT32[val | 0];
       }
     }

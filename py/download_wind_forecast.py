@@ -211,6 +211,7 @@ def main():
     meta = {
         "date": date_str,
         "cycle": cycle,
+        "source": f"NOAA GFS, run {date_str[6:8]}.{date_str[4:6]}.{date_str[:4]} {cycle} UTC",
         "generated": datetime.now(timezone.utc).isoformat(),
         "grid": grid_info,
         "unit": "0.01 m/s",

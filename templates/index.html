@@ -884,10 +884,19 @@
         container.innerHTML =
           '<div style="margin-bottom:6px;font-weight:bold;">' +
             '<label style="cursor:pointer;">' +
-              '<input type="checkbox" id="wd-toggle" style="margin-right:5px;"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px;margin-right:4px;"><path d="M3 8h10a3 3 0 1 0-3-3" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3 12h15a3 3 0 1 1-3 3" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3 16h7" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></svg>Wind Forecast (GFS 10 m)' +
+              '<input type="checkbox" id="wd-toggle" style="margin-right:5px;"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px;margin-right:4px;"><path d="M3 8h10a3 3 0 1 0-3-3" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3 12h15a3 3 0 1 1-3 3" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M3 16h7" stroke="#555" stroke-width="2" fill="none" stroke-linecap="round" opacity=".5"/></svg>Wind Forecast (10 m)' +
             '</label>' +
           '</div>' +
           '<div id="wd-controls" style="display:none;flex-direction:column;align-items:center;gap:6px;">' +
+            // Model choice (5.12.2026): GFS global; ICON-D2/ICON-EU/MEPS + router mix from py/wind_ebene_modelle.py
+            '<select id="wd-model" style="font-size:12px;max-width:220px;">' +
+              '<option value="/static/wind/wind_meta.json">GFS (global, 0.5°)</option>' +
+              '<option value="/static/wind/mix/wind_meta.json">Router mix (ICON-D2 / MEPS / ICON-EU)</option>' +
+              '<option value="/static/wind/icon-d2/wind_meta.json">DWD ICON-D2 (2.2 km, Germany)</option>' +
+              '<option value="/static/wind/icon-eu/wind_meta.json">DWD ICON-EU (7 km, Europe)</option>' +
+              '<option value="/static/wind/meps/wind_meta.json">MET Norway MEPS (2.5 km, Nordic)</option>' +
+            '</select>' +
+            '<div id="wd-source" style="font-size:11px;color:#555;max-width:220px;text-align:center;"></div>' +
             '<div id="wd-loading" style="color:#888;">Loading data...</div>' +
             '<div id="wd-player" style="display:none;">' +
               '<div style="display:flex;align-items:center;gap:8px;">' +
@@ -911,7 +920,8 @@
               document.getElementById('wd-loading').style.display = 'block';
               document.getElementById('wd-player').style.display = 'none';
               try {
-                await windLayer.loadMeta('/static/wind/wind_meta.json');
+                await windLayer.loadMeta(document.getElementById('wd-model').value);
+                document.getElementById('wd-source').textContent = windLayer.meta.source || '';
                 // ~1 MB per frame: show the first frame right away, fetch the rest in the background
                 await windLayer.loadGrid(Math.min(windLayer.currentFrame, windLayer.frames.length - 1));
                 const progEl = document.getElementById('wd-progress');
@@ -927,6 +937,21 @@
             } else {
               document.getElementById('wd-controls').style.display = 'none';
               windLayer.deactivate();
+            }
+          });
+          document.getElementById('wd-model').addEventListener('change', async function () {
+            const src = document.getElementById('wd-source');
+            if (!document.getElementById('wd-toggle').checked) return;
+            src.textContent = 'Loading...';
+            try {
+              await windLayer.switchModel(this.value);
+              src.textContent = windLayer.meta.source || '';
+              document.getElementById('wd-progress').max = windLayer.frames.length - 1;
+              windLayer.updateUI();
+              windLayer.preloadAll().catch(function (e) { console.error('Wind preload error:', e); });
+            } catch (e) {
+              src.textContent = 'Error loading!';
+              console.error('Wind model error:', e);
             }
           });
           document.getElementById('wd-play-btn').addEventListener('click', function () {
